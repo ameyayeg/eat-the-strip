@@ -22,6 +22,9 @@ closed: false
 positives: 45.37593662924421
 negatives: -75.66768101114737
 image: /uploads/img_4156.jpeg
+youtube: https://www.youtube.com/shorts/SF4AcGXuCs0
+cbc: https://www.cbc.ca/listen/live-radio/1-100-ottawa-morning/clip/16252583-eat-strip-alhuda-restaurant
+cbcAudio: https://mp3.cbc.ca/radio/2026/12/02/dave-RAK477Sc-20261202.mp3
 ---
 Hidden inside the Alhuda complex on Bank Street is a Somali restaurant that feels like an oasis. As Sergio, a longtime friend and frequent collaborator on the blog, and I made our way through the building, passing shops selling scented oils and colourful textiles, we were greeted by Somali aunties who nodded and offered salaams. Tucked down the back laneway behind Canadian Tire, the restaurant isn't the easiest place to find. We continued down a hallway until we finally spotted its sign. For a moment, we wondered whether we had stumbled upon a mirage. But Alhuda Restaurant was very much real.
 
