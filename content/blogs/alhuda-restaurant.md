@@ -34,7 +34,7 @@ We arrived around 3 p.m., well past the lunch rush, but the restaurant was anyth
 
 At the counter, we approached Ahmed, who would soon become our unofficial guide to the menu. He suggested that we order two lamb and rice platters rather than just one. We took his advice, adding a plate of spicy beef sambusas and some tea to the order.
 
-The tea arrived first, and it was a beauty. Made with black tea and milk, it was wonderfully spiced and quite sweet. To be fair, Ahmed had warned us about this. As someone who takes his chai seriously, I was immediately sold. It had the warmth and depth of a good cup of chai, with enough sweetness to make you slow down and savour every sip. Sergio, meanwhile, was a little more taken aback by the sugar, although that didn't stop either of us from drinking it.
+The tea arrived first, and it was a beauty. A black tea, it was wonderfully spiced and quite sweet. To be fair, Ahmed had warned us about this. As someone who takes his chai seriously, I was immediately sold. It had the warmth and depth of a good cup of chai, with enough sweetness to make you slow down and savour every sip. Sergio, meanwhile, was a little more taken aback by the sugar, although that didn't stop either of us from drinking it.
 
 ![Tender lamb sits atop a generous serving of fragrant, perfectly spiced rice, dotted with sweet raisins for a beautifully balanced Somali meal](/uploads/img_4165.jpeg "Alhuda Restaurant lamb and rice")
 
