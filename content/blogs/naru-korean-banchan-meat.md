@@ -39,7 +39,7 @@ The carrots retain a lovely crunch, while the egg provides a soft, savoury contr
 
 The tonkatsu is another winner. The sauce coats the tender pork generously, with sesame oil running through it and fresh sesame seeds scattered over the top. There's a subtle sweetness to the meat that I particularly enjoy, and the whole dish has a lovely richness without feeling too heavy. At around $30 for everything we've ordered, the value is hard to ignore.
 
-One of the more interesting components of the bento is a little sausage-shaped piece that initially has us guessing. We mistake it for a carrot, but the first bite tells us otherwise. Its texture is considerably denser and richer than expected, with a distinctly savoury quality. We're not entirely sure what it is, so we ask Min, who later confirms it's fish cake. It's not overly fishy, just rich. There's also a noticeable presence of gochujang, the Korean fermented red pepper paste that brings a slow-building heat to the dish. The spice doesn't hit all at once. Instead, it creeps up gradually, with a warmth I particularly enjoy.
+One of the more interesting components of the bento is a little sausage-shaped piece that initially has us guessing. We mistake it for a carrot, but the first bite tells us otherwise. Its texture is considerably denser and richer than expected, with a distinctly savoury quality. We're not entirely sure what it is, so we ask the owner's son, Min, who later confirms it's fish cake. It's not overly fishy, just rich. There's also a noticeable presence of gochujang, the Korean fermented red pepper paste that brings a slow-building heat to the dish. The spice doesn't hit all at once. Instead, it creeps up gradually, with a warmth I particularly enjoy. 
 
 The bento gets us talking about the familiar format of the meal. Bento boxes are so closely associated with Japanese cuisine that it's easy to forget how naturally the format lends itself to Korean food, too. I ask Sergio how this version compares with the Japanese bento boxes he's familiar with.
 
@@ -53,7 +53,7 @@ It's a distinction worth making. At many restaurants, the sides are an afterthou
 
 The rice is equally well done, simply steamed without additional spices or seasoning. Sergio is particularly impressed, noting that he can still lift it easily with his chopsticks even after it's picked up some of the tonkatsu sauce. By this point, we're both thoroughly impressed. He even wonders how well the meal would pair with some soju or a beer.
 
-After lunch, I speak with Min, Sonhee's son, about the family business. Naru has been operating for around two years, with catering traditionally taking priority over takeout. Min says takeout is going pretty well, but catering remains a major part of the operation. They're busy with orders and had just finished a delivery that day.
+After lunch, I speak with Min about the family business. Naru has been operating for around two years, with catering traditionally taking priority over takeout. Min says takeout is going pretty well, but catering remains a major part of the operation. They're busy with orders and had just finished a delivery that day.
 
 Although Korean customers aren't necessarily the majority, Min says the family takes particular pride in its authenticity, especially since Korean people often prepare banchan themselves. "We're as authentic as it gets," he says.
 
@@ -65,4 +65,4 @@ They've experimented with increasing prices, but even modest adjustments can fee
 
 It's a level of care that's apparent throughout the meal, from the neatly assembled kimbap to the carefully prepared banchan and even the rice.
 
-Naru might be modest in its setup, but the food makes a compelling case for looking past the surroundings. We came in for a quick lunch and ended up discussing Korean side dishes and the differences between Japanese and Korean bento boxes. That's part of the joy of eating at places like Naru: a seemingly simple meal can open up an entirely new appreciation for the thought and effort behind the food. At around $30 for everything we ordered, it's remarkably good value, with plenty of reason to return. I'll certainly be keeping Naru in mind the next time I'm craving a little taste of Korea in Ottawa's west end.
+Naru might be modest in its setup, but the food makes a compelling case for looking past the surroundings. At around $30 for everything we ordered, it's remarkably good value, with plenty of reason to return. I'll certainly be keeping Naru in mind the next time I'm craving a little taste of Korea in Ottawa's west end.
