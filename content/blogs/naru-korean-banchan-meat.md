@@ -24,6 +24,7 @@ negatives: -75.70498181600337
 image: /uploads/img_4191.jpeg
 youtube: https://www.youtube.com/shorts/vvqoHDRV8lw
 cbc: https://www.cbc.ca/listen/live-radio/1-100-ottawa-morning/clip/16253987-eat-strip-naru-korean-banchan-and-meat
+cbcAudio: https://mp3.cbc.ca/radio/2026/12/09/dave-1dwHGsrc-20261209.mp3
 ---
 There's something particularly nice about getting out for lunch on a sunny December day, especially when the temperature feels more like early fall than the beginning of winter. I head out with my longtime friend and frequent collaborator Sergio, making our way to Naru Korean Banchan & Meat, a Korean takeout spot tucked away on Prince of Wales Drive in Ottawa's west end.
 
