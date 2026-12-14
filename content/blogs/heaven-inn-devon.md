@@ -2,7 +2,7 @@
 title: Heaven Inn Devon
 city: Fredericton
 layout: blog
-cuisine: Cafe
+cuisine: North American
 address: 119 St Marys St, Fredericton, NB E3A 2S1
 author: Ameya Charnalia
 date: June 4, 2026 4:00 PM

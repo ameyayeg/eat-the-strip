@@ -2,7 +2,7 @@
 title: Vars & Java Cafe
 city: Fredericton
 layout: blog
-cuisine: Cafe
+cuisine: North American
 address: 440 Kimble Dr, Fredericton, NB E3B 7G6
 author: Ameya Charnalia
 date: February 16, 2026 3:29 PM

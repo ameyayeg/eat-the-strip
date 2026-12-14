@@ -205,6 +205,21 @@ const CityListing = ({ cityId, blogs, page = 1 }) => {
                   ) : (
                     <h2>{blog.title}</h2>
                   )}
+                  {(blog.area || blog.price) && (
+                    <p className={styles.cardMeta}>
+                      {blog.area}
+                      {blog.area && blog.price && (
+                        <>
+                          <span aria-hidden="true"> · </span>
+                          <span className={styles.srOnly}>, </span>
+                        </>
+                      )}
+                      {blog.price}
+                      {blog.price && (
+                        <span className={styles.srOnly}> per person</span>
+                      )}
+                    </p>
+                  )}
                   <p>{blog.address}</p>
                 </div>
               </a>

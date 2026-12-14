@@ -2,7 +2,7 @@
 title: Pizzalicious
 city: Ottawa-Gatineau
 layout: blog
-cuisine: Pizza
+cuisine: North American
 address: 1009 Merivale Rd, Ottawa, ON K1Z 6A6
 area: West Ottawa
 price: $15–$25

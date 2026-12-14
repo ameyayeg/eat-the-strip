@@ -2,7 +2,7 @@
 title: Boulangerie Seoul
 city: Fredericton
 layout: blog
-cuisine: Cafe
+cuisine: French
 address: 3136 Woodstock Rd, Fredericton, NB E3C 1K9
 author: Ameya Charnalia
 date: February 27, 2026 12:33 PM

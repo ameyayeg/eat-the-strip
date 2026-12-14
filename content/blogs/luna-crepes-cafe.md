@@ -2,7 +2,7 @@
 title: Luna Crepes & Cafe
 city: Ottawa-Gatineau
 layout: blog
-cuisine: Cafe
+cuisine: French
 address: 329 March Rd Unit 202, Kanata, ON K2K 2E1
 area: Kanata
 price: Under $15

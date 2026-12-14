@@ -2,7 +2,7 @@
 title: Maki Sushi + Poke
 city: Ottawa-Gatineau
 layout: blog
-cuisine: Korean/Japanese
+cuisine: Japanese
 address: 5754 Hazeldean Rd unit 6, Stittsville, ON K2S 2R1
 area: Stittsville
 price: $15–$25
