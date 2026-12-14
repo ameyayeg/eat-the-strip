@@ -26,8 +26,8 @@ const FIGURES = {
   cancelNotice: '30 days',
   lowestPrice: '$35', // the lowest founding price below, for search results
   prices: {
-    newsletter: { standard: '$120 / month', founding: '$80' },
-    neighbourhood: { standard: '$75 / month', founding: '$50' },
+    newsletter: { standard: '$120 / month', founding: '$80 / month' },
+    neighbourhood: { standard: '$75 / month', founding: '$50 / month' },
     reel: { standard: '$125', founding: '$90' },
     story: { standard: '$50', founding: '$35' },
     partner: { standard: '$300', founding: '$200' },
