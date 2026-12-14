@@ -4,7 +4,7 @@ city: Ottawa-Gatineau
 layout: blog
 cuisine: Lebanese
 address: 2130 Robertson Rd Unit 10, Nepean, ON K2H 5Z1
-area: Nepean
+area: Bells Corners
 price: Under $15
 dietary:
   - Halal
