@@ -182,6 +182,28 @@
   line-height: 1.75;
 }
 
+/* Area and price, e.g. "Nepean · Under $15": one short line under the name. */
+.cardCopy .cardMeta {
+  margin: -0.35rem 0 0.25rem;
+  color: #111;
+  font-size: 0.9rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+/* Read by screen readers only. */
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
 .noResults {
   color: #5f6368;
   padding: 1rem 1.25rem;
