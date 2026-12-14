@@ -2,7 +2,7 @@
 title: "Laziz Broast & Mix Grill "
 city: Ottawa-Gatineau
 layout: blog
-cuisine: Halal
+cuisine: Afghan
 address: 1900 Innes Rd, Gloucester, ON K1B 1A9, Canada
 area: Gloucester
 price: $15–$25
