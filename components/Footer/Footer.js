@@ -5,6 +5,16 @@ import { MdRssFeed } from 'react-icons/md'
 import { FaInstagram, FaYoutube } from 'react-icons/fa'
 import navLinks from '../../utils/navLinks'
 
+// The menu's links without Home (the logo links there), plus Advertise, which
+// is only in the footer, after Contact.
+const footerLinks = navLinks
+  .filter(({ id }) => id !== 'home')
+  .flatMap((link) =>
+    link.id === 'contact'
+      ? [link, { id: 'advertise', label: 'Advertise', href: '/advertise' }]
+      : [link]
+  )
+
 const Footer = () => {
   const date = new Date()
 
@@ -15,15 +25,13 @@ const Footer = () => {
           <a className={styles.logo}>Eat the Strip</a>
         </Link>
         <ul>
-          {navLinks
-            .filter(({ id }) => id !== 'home')
-            .map(({ id, label, href, divider }) => (
-              <li key={id} className={divider ? styles.divider : undefined}>
-                <Link href={href}>
-                  <a>{label}</a>
-                </Link>
-              </li>
-            ))}
+          {footerLinks.map(({ id, label, href, divider }) => (
+            <li key={id} className={divider ? styles.divider : undefined}>
+              <Link href={href}>
+                <a>{label}</a>
+              </Link>
+            </li>
+          ))}
         </ul>
       </div>
       <div className={styles.copyright}>

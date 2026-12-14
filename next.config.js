@@ -17,6 +17,11 @@ module.exports = {
         destination: '/home',
         permanent: true,
       },
+      {
+        source: '/ad',
+        destination: '/advertise',
+        permanent: true,
+      },
     ]
   },
 }

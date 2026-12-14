@@ -14,6 +14,7 @@ const STATIC_PAGES = [
   '/privacy',
   '/terms',
   '/all',
+  '/advertise',
 ]
 
 const escapeXml = (value) =>
