@@ -2,7 +2,7 @@
 title: Maple Delight Pizza
 city: Ottawa-Gatineau
 layout: blog
-cuisine: Pizza
+cuisine: Indian
 address: 1012 Merivale Rd, Ottawa, ON K1Z 6A5
 area: West Ottawa
 author: Ameya Charnalia

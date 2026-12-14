@@ -2,7 +2,7 @@
 title: Freddy Bean Roasters
 city: Fredericton
 layout: blog
-cuisine: Cafe
+cuisine: North American
 address: 385 Wilsey Rd, Fredericton, NB E3B 5N6
 author: Ameya Charnalia
 date: November 4, 2025 10:25 AM

@@ -2,7 +2,7 @@
 title: Buttercream Dreams
 city: Fredericton
 layout: blog
-cuisine: Bakery
+cuisine: North American
 address: 510 Brookside Dr Unit E, Fredericton, NB E3A 8V2
 author: Ameya Charnalia
 date: May 5, 2026 2:50 PM
