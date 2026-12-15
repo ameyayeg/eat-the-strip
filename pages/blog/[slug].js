@@ -8,6 +8,7 @@ import ContactLine from '../../components/ContactLine'
 import SupportBox from '../../components/SupportBox'
 import PostHead from '../../components/PostHead'
 import ArchiveNote from '../../components/ArchiveNote'
+import PromoBox from '../../components/PromoBox/PromoBox'
 import {
   PostAddress,
   PostSummaryCard,
@@ -17,6 +18,7 @@ import {
 } from '../../components/PostSummary/PostSummary'
 import { getPostTitle, getPostDescription } from '../../utils/seo'
 import { cityForPost, defaultCity } from '../../utils/cities'
+import promos from '../../utils/promos'
 import Image from 'next/image'
 
 export async function getStaticPaths() {
@@ -155,6 +157,11 @@ export default function Blog({
           <hr />
         </div>
         <PostSummaryCard frontmatter={frontmatter} />
+        {cityForPost(frontmatter.city) === defaultCity && (
+          <div className={styles.promo}>
+            <PromoBox {...promos.post} placement="post" />
+          </div>
+        )}
         {parts ? (
           <>
             {article(parts[0])}

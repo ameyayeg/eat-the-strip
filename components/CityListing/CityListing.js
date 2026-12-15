@@ -7,11 +7,13 @@ import styles from './CityListing.module.css'
 import Pagination from '../Pagination/Pagination'
 import ArchiveNote from '../ArchiveNote'
 import FilterChips from '../FilterChips/FilterChips'
+import PromoBox from '../PromoBox/PromoBox'
 import { WritersPickIcon } from '../PostSummary/PostSummary'
 import { getCityById, cityPath } from '../../utils/cities'
 import { absoluteUrl, SITE_NAME } from '../../utils/seo'
 import { pageCount, pageItems, pagePath } from '../../utils/pagination'
 import { normalizeSearchText } from '../../utils/searchText'
+import promos from '../../utils/promos'
 
 // Cards in the first row (three columns on desktop) load right away;
 // the rest load lazily as the reader scrolls.
@@ -162,6 +164,13 @@ const CityListing = ({ cityId, blogs, page = 1 }) => {
           />
         </div>
       </section>
+
+      {/* The homepage only: not its later pages or other cities. */}
+      {city.isDefault && page === 1 && (
+        <div className={styles.promo}>
+          <PromoBox {...promos.home} placement="home" />
+        </div>
+      )}
 
       <section className={styles.container}>
         {restaurants.length === 0 && (

@@ -1,0 +1,92 @@
+.box {
+  padding: 1rem 1.25rem 1.25rem;
+  background: #fff;
+  border: 1px solid #ee802f;
+  border-radius: 24px;
+  font-family: var(--font-family-roboto);
+}
+
+.box .label {
+  margin-bottom: 0.5rem;
+  color: #666;
+  font-size: 0.75rem;
+  line-height: 1.4;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* The height is fixed, so nothing moves when a sponsor's image loads. */
+.image {
+  display: block;
+  width: 100%;
+  height: 5rem;
+  object-fit: contain;
+}
+
+.copy {
+  flex: 1;
+  min-width: 0;
+}
+
+.box .title {
+  color: #111;
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.box .text {
+  margin-top: 0.25rem;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.button {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0.75rem 1.5rem;
+  background: #ee802f;
+  border-radius: 999px;
+  color: #111;
+  font-family: 'Poppins', sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.button:focus-visible {
+  outline: 3px solid #111;
+  outline-offset: 3px;
+}
+
+/* Hidden visually, read by screen readers. */
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (min-width: 40rem) {
+  .content {
+    flex-direction: row;
+    align-items: center;
+    gap: 1.5rem;
+  }
+
+  .image {
+    width: 10rem;
+  }
+}
