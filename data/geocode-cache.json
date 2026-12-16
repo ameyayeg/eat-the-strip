@@ -389,6 +389,23 @@
       }
     ]
   },
+  "113 mann avenue, ottawa": {
+    "result": {
+      "lat": 45.4212576,
+      "lon": -75.6722581,
+      "houseNumber": "113",
+      "road": "Mann Avenue",
+      "type": "amenity/restaurant",
+      "displayName": "Asal Restaurant, 113, Mann Avenue, Sandy Hill, Rideau-Vanier, Ottawa, Eastern Ontario, Ontario, K1N 8P4, Canada",
+      "source": "openstreetmap"
+    },
+    "tried": [
+      {
+        "query": "113 Mann Ave, Ottawa, Ontario, K1N 5A4",
+        "date": "2026-12-16"
+      }
+    ]
+  },
   "1168 smythe street, fredericton": {
     "result": {
       "lat": 45.94323257717587,
@@ -931,6 +948,29 @@
     "tried": [
       {
         "query": "1335 Carling Ave, Ottawa, Ontario, Canada",
+        "date": "2026-12-16"
+      }
+    ]
+  },
+  "137 dugan road, fredericton": {
+    "accuracy": "approximate (nearest listed address)",
+    "result": {
+      "lat": 45.782120552289754,
+      "lon": -66.63369636788582,
+      "houseNumber": "137",
+      "road": "DUGAN Road",
+      "type": "civic address/Parcel",
+      "displayName": "137 DUGAN Road, Rusagonis, New Brunswick",
+      "source": "new-brunswick"
+    },
+    "tried": [
+      {
+        "query": "137 Dugan Rd, Fredericton, New Brunswick, E3B 7Y5",
+        "date": "2026-12-16",
+        "returned": null
+      },
+      {
+        "query": "new-brunswick: 137 dugan road",
         "date": "2026-12-16"
       }
     ]

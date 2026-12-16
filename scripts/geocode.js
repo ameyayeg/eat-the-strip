@@ -19,6 +19,7 @@
 // address, so editing an address in the CMS leaves the old result behind.
 // data/address-aliases.json can give a restaurant better-formed address TEXT
 // for the lookup only: { "<post slug>": "185 Rue Principale, Gatineau, QC" }.
+// An alias with another building number is marked approximate in the cache.
 //
 // Nominatim's policy: https://operations.osmfoundation.org/policies/nominatim/
 // At most one request a second, one at a time, an identifying User-Agent, and
@@ -37,6 +38,7 @@ const USER_AGENT =
 const DELAY = 1500 // ms after each reply; the policy's limit is 1000
 const TIMEOUT = 10000
 const BUILD_LIMIT = 5
+const APPROXIMATE = 'approximate (nearest listed address)'
 // Netlify's Next.js runtime keeps .next/cache between builds, so an address
 // looked up in one build isn't looked up again in the next.
 const BUILD_CACHE = path.join(ROOT, '.next/cache/geocode-cache.json')
@@ -350,10 +352,16 @@ function readPosts() {
     .map((file) => {
       const slug = file.slice(0, -3)
       const post = matter(fs.readFileSync(path.join(POSTS, file), 'utf8')).data
+      const parsed = parseAddress(aliases[slug] || post.address)
+      const written = parseAddress(post.address)
       return {
         ...post,
         slug,
-        parsed: parseAddress(aliases[slug] || post.address),
+        parsed,
+        // The alias stands in for a neighbouring building.
+        approximate: Boolean(
+          parsed && written && parsed.number !== written.number
+        ),
       }
     })
 }
@@ -362,9 +370,13 @@ function readPosts() {
 // an archive, so it goes last.
 function pending(posts, cache) {
   const todo = new Map()
-  posts.forEach(({ parsed }) => {
+  posts.forEach(({ parsed, approximate }) => {
     if (!parsed) return
-    const entry = cache[parsed.key] || { result: null, tried: [] }
+    const entry = cache[parsed.key] || {
+      ...(approximate && { accuracy: APPROXIMATE }),
+      result: null,
+      tried: [],
+    }
     const left = lookups(parsed).some(
       ({ query }) => !entry.tried.some((attempt) => attempt.query === query)
     )
