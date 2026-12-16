@@ -3,3 +3,30 @@
   width: 900px;
   max-width: 90%;
 }
+
+.toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-height: 44px;
+  margin: 0.75rem 0;
+  padding: 0.35rem 1rem;
+  background: #fff;
+  border: 1px solid #d9d4cc;
+  border-radius: 999px;
+  font-family: var(--font-family-roboto);
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.toggle input {
+  width: 20px;
+  height: 20px;
+  accent-color: #ee802f;
+  cursor: pointer;
+}
+
+.toggle:focus-within {
+  outline: 3px solid #111;
+  outline-offset: 2px;
+}
