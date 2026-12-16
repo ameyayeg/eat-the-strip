@@ -8,6 +8,17 @@
     flex: 1;
 }
 
+/* dvh follows a phone browser's bars as they come and go. */
+.fullScreen {
+    height: 100vh;
+    height: 100dvh;
+    min-height: 0;
+}
+
+.fullScreen .main {
+    min-height: 0;
+}
+
 /* Pages with the sticky 64px bar: anchor links and keyboard focus stop just
    below the bar instead of under it. */
 .underStickyBar main [id],

@@ -3,7 +3,8 @@
   opacity: 0.75;
 }
 
-.cluster {
+/* div: outweighs Leaflet's own display rule, whichever file loads first. */
+div.cluster {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -15,6 +16,17 @@
   font-family: var(--font-family-roboto);
   font-size: 1rem;
   font-weight: 700;
+}
+
+/* The pin or circle for the restaurant under the pointer in the list. */
+.highlight {
+  z-index: 10000 !important;
+  filter: drop-shadow(0 0 2px #111) drop-shadow(0 0 3px #111);
+}
+
+.grey.highlight {
+  filter: grayscale(1) drop-shadow(0 0 2px #111) drop-shadow(0 0 3px #111);
+  opacity: 1;
 }
 
 .hidden {

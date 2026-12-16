@@ -6,9 +6,7 @@ import { AiOutlineClose } from 'react-icons/ai'
 import styles from './MenuDrawer.module.css'
 import Subscribe from '../Subscribe'
 import navLinks from '../../utils/navLinks'
-
-const FOCUSABLE =
-  'a[href], button:not([disabled]), input:not([disabled]), select, textarea, [tabindex]:not([tabindex="-1"])'
+import trapFocus from '../../utils/trapFocus'
 
 // The site menu: a panel that slides in from the left over the page, pinned
 // to the top of the screen at any scroll position. While it's open the page
@@ -48,30 +46,9 @@ const MenuDrawer = ({ id, open, onClose, returnFocusTo }) => {
       const first = panel.current && panel.current.querySelector('nav a')
       if (first) first.focus()
 
-      const onKeyDown = (event) => {
-        if (event.key === 'Escape') {
-          event.preventDefault()
-          onClose()
-        } else if (event.key === 'Tab' && panel.current) {
-          const items = [...panel.current.querySelectorAll(FOCUSABLE)]
-          if (!items.length) return
-          const firstItem = items[0]
-          const lastItem = items[items.length - 1]
-          if (event.shiftKey && document.activeElement === firstItem) {
-            event.preventDefault()
-            lastItem.focus()
-          } else if (!event.shiftKey && document.activeElement === lastItem) {
-            event.preventDefault()
-            firstItem.focus()
-          } else if (!panel.current.contains(document.activeElement)) {
-            event.preventDefault()
-            firstItem.focus()
-          }
-        }
-      }
-      document.addEventListener('keydown', onKeyDown)
+      const release = trapFocus(panel.current, onClose)
       return () => {
-        document.removeEventListener('keydown', onKeyDown)
+        release()
         Object.assign(body, saved)
         window.scrollTo(0, scrollY)
       }
