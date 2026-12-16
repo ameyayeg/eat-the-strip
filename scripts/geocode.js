@@ -1,17 +1,22 @@
-// Looks up each Ottawa-Gatineau restaurant's address with Nominatim
-// (OpenStreetMap) and saves the result in data/geocode-cache.json. Run it by
-// hand; the site and its builds never call Nominatim.
+// Looks up each restaurant's address with Nominatim (OpenStreetMap) and saves
+// the result in data/geocode-cache.json. Run it by hand, then commit the cache.
 //
-//   node scripts/geocode.js --dry-run   show how addresses are read, no requests
-//   node scripts/geocode.js             look up new addresses, then report
+//   node scripts/geocode.js             look up what's missing, then report
 //   node scripts/geocode.js --report    report from the cache, no requests
+//   node scripts/geocode.js --dry-run   list the queries it would send
+//
+// Pins only ever come from address text. The restaurant's name is never sent,
+// and a result only counts if it has the right building number and street and
+// is inside the city's box below. Anything else gets no pin.
+//
+// data/geocode-cache.json is generated: never edit it by hand. It is stored by
+// address, so editing an address in the CMS leaves the old result behind.
+// data/address-aliases.json can give a restaurant better-formed address TEXT
+// for the lookup only: { "<post slug>": "185 Rue Principale, Gatineau, QC" }.
 //
 // Usage policy: https://operations.osmfoundation.org/policies/nominatim/
 // At most one request a second, one at a time, an identifying User-Agent, and
-// nothing in the cache is asked for again, including addresses with no result.
-//
-// data/geocode-overrides.json wins over the cache. Its keys are the ones shown
-// by --dry-run: { "<key>": { "lat": 45.1, "lon": -75.1, "note": "why" } }
+// no query is ever sent twice, including ones that found nothing.
 const fs = require('fs')
 const path = require('path')
 const matter = require('gray-matter')
@@ -20,15 +25,31 @@ const { parseAddress, streetWords } = require('../utils/address')
 const ROOT = path.join(__dirname, '..')
 const POSTS = path.join(ROOT, 'content/blogs')
 const CACHE = path.join(ROOT, 'data/geocode-cache.json')
-const OVERRIDES = path.join(ROOT, 'data/geocode-overrides.json')
+const ALIASES = path.join(ROOT, 'data/address-aliases.json')
 const USER_AGENT =
   'eat-the-strip-geocoder/1.0 (https://eatthestrip.com; contact@eatthestrip.com)'
-const DELAY = 1500 // ms after each reply; the policy's limit is 1000
-const AREA = { south: 44.95, north: 45.65, west: -76.4, east: -75.2 }
-const FAR = 300 // metres from the post's current pin
+const DELAY = 5000 // ms after each reply; the policy's limit is 1000
 
-const readJson = (file) =>
-  fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : {}
+const OTTAWA_GATINEAU = { south: 44.95, north: 45.65, west: -76.4, east: -75.2 }
+const BOUNDS = {
+  Ottawa: OTTAWA_GATINEAU,
+  Gatineau: OTTAWA_GATINEAU,
+  // Reaches south to Lincoln Parish.
+  Fredericton: { south: 45.74, north: 46.1, west: -66.95, east: -66.4 },
+}
+
+// Gatineau's older towns, by the first half of the postal code. Each had its
+// own streets, so some names repeat.
+const SECTORS = {
+  J8X: 'Hull',
+  J8Y: 'Hull',
+  J8Z: 'Hull',
+  J9A: 'Hull',
+  J9H: 'Aylmer',
+  J9J: 'Aylmer',
+}
+
+const readJson = (file) => JSON.parse(fs.readFileSync(file, 'utf8'))
 
 const saveCache = (cache) => {
   const sorted = Object.fromEntries(
@@ -39,10 +60,43 @@ const saveCache = (cache) => {
 
 const wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms))
 
+// The same address written different ways, best first.
+function variants({ number, street, fullStreet, town, city, province, postcode }) {
+  const short = `${number} ${street}`
+  const full = `${number} ${fullStreet}`
+  const list = [
+    postcode && { street: short, city, state: province, postalcode: postcode },
+    { street: short, city, state: province },
+    town !== city && { street: short, city: town, state: province },
+    { street: full, city, state: province },
+    postcode && { street: full, postalcode: postcode },
+    { q: `${full}, ${town}, ${province}${postcode ? ` ${postcode}` : ''}` },
+  ]
+  if (city === 'Gatineau') {
+    const words = fullStreet.split(' ')
+    const type = { street: 'Rue', avenue: 'Avenue', boulevard: 'Boulevard' }[
+      words[words.length - 1]
+    ]
+    const sector = SECTORS[(postcode || '').slice(0, 3)]
+    if (type) {
+      const french = `${number} ${type} ${words.slice(0, -1).join(' ')}`
+      list.push({ street: french, city, state: province })
+      if (sector) {
+        list.push({ street: french, city: sector, state: province })
+        list.push({ q: `${french}, ${sector}, Gatineau, ${province}` })
+      }
+    }
+  }
+  return list.filter(Boolean)
+}
+
+const label = (query) => query.q || Object.values(query).join(', ')
+
 // Any error stops the run. Replies so far are saved, so a rerun carries on.
 async function search(query) {
   const params = new URLSearchParams({
-    q: query,
+    ...query,
+    ...(query.q ? {} : { country: 'Canada' }),
     format: 'jsonv2',
     addressdetails: '1',
     countrycodes: 'ca',
@@ -52,146 +106,156 @@ async function search(query) {
     `https://nominatim.openstreetmap.org/search?${params}`,
     { headers: { 'User-Agent': USER_AGENT, 'Accept-Language': 'en' } }
   )
-  if (!response.ok) throw new Error(`Nominatim replied ${response.status}`)
+  if (!response.ok) {
+    const retry = response.headers.get('retry-after')
+    const body = (await response.text()).replace(/<[^>]*>|\s+/g, ' ').trim()
+    throw new Error(
+      `Nominatim replied ${response.status}${
+        retry ? `, retry after ${retry}` : ''
+      }: ${body.slice(0, 300)}\nStopped. Wait a while, then run it again.`
+    )
+  }
   const results = await response.json()
   await wait(DELAY)
-  return results
+  return results.map((result) => ({
+    lat: Number(result.lat),
+    lon: Number(result.lon),
+    houseNumber: result.address?.house_number || null,
+    road: result.address?.road || null,
+    type: `${result.category}/${result.type}`,
+    displayName: result.display_name,
+  }))
 }
 
-const sameNumber = (parsed, houseNumber) =>
-  String(houseNumber || '')
+const inBounds = ({ city }, { lat, lon }) => {
+  const box = BOUNDS[city]
+  return (
+    lat >= box.south && lat <= box.north && lon >= box.west && lon <= box.east
+  )
+}
+
+// "502" matches "502", "502;506" and the range "502-504".
+function sameNumber(number, houseNumber) {
+  return String(houseNumber)
     .replace(/\s/g, '') // "2186 B" is 2186B
     .toUpperCase()
     .split(/[;,]/)
-    .some((part) => part.trim() === parsed.number)
-
-const sameStreet = (parsed, road) =>
-  Boolean(road) && streetWords(road) === streetWords(parsed.street)
-
-// The first result with the right number and street, or else the first one.
-function pick(parsed, results) {
-  const best =
-    results.find(
-      ({ address = {} }) =>
-        sameNumber(parsed, address.house_number) &&
-        sameStreet(parsed, address.road)
-    ) || results[0]
-  if (!best) return null
-  return {
-    lat: Number(best.lat),
-    lon: Number(best.lon),
-    houseNumber: best.address?.house_number || null,
-    road: best.address?.road || null,
-    type: `${best.category}/${best.type}`,
-    displayName: best.display_name,
-  }
+    .some((part) => {
+      const range = part.match(/^(\d+)-(\d+)$/)
+      if (!range) return part === number
+      const [from, to] = [Number(range[1]), Number(range[2])]
+      // A wide gap is a unit and a number ("3-1940"), not a range.
+      return to - from <= 100 && number >= from && number <= to
+    })
 }
 
-async function lookUp(parsed) {
-  const { number, street, town, city, province, postcode } = parsed
-  const queries = [`${number} ${street}, ${city}, ${province}, Canada`]
-  // One more try, only when nothing at all came back.
-  queries.push(
-    town.toLowerCase() !== city.toLowerCase()
-      ? `${number} ${street}, ${town}, ${province}, Canada`
-      : `${number} ${street}, ${postcode || province}, Canada`
-  )
-  for (const [i, query] of queries.entries()) {
-    const result = pick(parsed, await search(query))
-    if (result || i === queries.length - 1) {
-      return {
-        query,
-        requests: i + 1,
-        date: new Date().toISOString().slice(0, 10),
-        result,
-      }
-    }
-  }
-}
-
-function metres(lat1, lon1, lat2, lon2) {
-  const rad = Math.PI / 180
-  const x = (lon2 - lon1) * rad * Math.cos(((lat1 + lat2) / 2) * rad)
-  return 6371000 * Math.hypot(x, (lat2 - lat1) * rad)
-}
-
-const distance = (post, { lat, lon }) =>
-  Math.round(metres(post.positives, post.negatives, lat, lon))
-
-function problems(post, result) {
-  if (!result) return ['no result']
+// Why a result can't be used, or an empty list if it can.
+function problems(parsed, result) {
   const found = []
-  const { lat, lon } = result
-  if (
-    lat < AREA.south ||
-    lat > AREA.north ||
-    lon < AREA.west ||
-    lon > AREA.east
-  ) {
-    found.push('outside Ottawa-Gatineau')
+  if (!result.houseNumber) found.push('street only, no building number')
+  else if (!sameNumber(parsed.number, result.houseNumber)) {
+    found.push(`different number (${result.houseNumber})`)
   }
-  if (!sameStreet(post.parsed, result.road)) {
+  if (!result.road || streetWords(result.road) !== parsed.fullStreet) {
     found.push(`different street (${result.road || 'none'})`)
   }
-  if (!sameNumber(post.parsed, result.houseNumber)) {
-    found.push(
-      result.houseNumber
-        ? `different number (${result.houseNumber})`
-        : 'low confidence: street only, no building number'
-    )
+  if (
+    !inBounds(parsed, result) ||
+    !result.displayName.includes(parsed.province)
+  ) {
+    found.push(`outside ${parsed.city}`)
   }
-  const away = distance(post, result)
-  if (away > FAR) found.push(`${away} m from the current pin`)
   return found
 }
 
-function report(posts, cache, overrides) {
-  const clean = []
-  const flagged = []
-  let overridden = 0
-  let missing = 0
-  posts.forEach((post) => {
-    if (post.parsed && overrides[post.parsed.key]) {
-      overridden += 1
-      return
-    }
-    const entry = post.parsed && cache[post.parsed.key]
-    if (post.parsed && !entry) {
-      missing += 1
-      return
-    }
-    const result = entry ? entry.result : null
-    const why = post.parsed ? problems(post, result) : ['address not readable']
-    if (why.length) flagged.push({ post, result, why })
-    else clean.push(distance(post, result))
-  })
-  flagged.forEach(({ post, result, why }) => {
-    console.log(`\n${post.title}${post.closed ? ' (closed)' : ''} [${post.slug}]`)
-    console.log(`  Address:  ${post.address}`)
-    console.log(
-      `  Returned: ${
-        result
-          ? `${result.displayName} (${result.lat}, ${result.lon}; ${
-              result.type
-            }; ${distance(post, result)} m from the current pin)`
-          : 'nothing'
-      }`
-    )
-    console.log(`  Flagged:  ${why.join('; ')}`)
-  })
-  clean.sort((a, b) => a - b)
-  console.log(
-    `\n${posts.length} restaurants: ${clean.length} clean, ${flagged.length} flagged, ${overridden} overridden, ${missing} not looked up yet`
+// Tries each variant not yet tried, until one gives the building.
+async function lookUp(parsed, entry, save) {
+  // An earlier answer may pass if the checks above have changed since.
+  const earlier = entry.tried.find(
+    ({ returned }) => returned && !problems(parsed, returned).length
   )
-  if (clean.length) {
+  if (earlier) {
+    entry.result = earlier.returned
+    delete earlier.returned
+    save()
+  }
+  for (const query of variants(parsed)) {
+    if (entry.result) return
+    if (entry.tried.some((attempt) => attempt.query === label(query))) continue
+    const results = await search(query)
+    const good = results.find((result) => !problems(parsed, result).length)
+    entry.tried.push({
+      query: label(query),
+      date: new Date().toISOString().slice(0, 10),
+      // What came back instead, for the "needs help" list.
+      ...(!good && { returned: results[0] || null }),
+    })
+    entry.result = good || null
+    save()
+  }
+}
+
+// Only for comparing with the coordinates in the posts, until those go.
+function fromOldPin({ positives, negatives }, { lat, lon }) {
+  if (positives == null || negatives == null) return null
+  const rad = Math.PI / 180
+  const x = (lon - negatives) * rad * Math.cos(((lat + positives) / 2) * rad)
+  return Math.round(6371000 * Math.hypot(x, (lat - positives) * rad))
+}
+
+function report(posts, cache) {
+  const help = []
+  const away = []
+  posts.forEach((post) => {
+    const entry = post.parsed && cache[post.parsed.key]
+    if (entry && entry.result) {
+      away.push({ post, entry, metres: fromOldPin(post, entry.result) })
+    } else help.push({ post, entry })
+  })
+
+  console.log('\nFAR FROM THE OLD PIN (over 150 m)')
+  away
+    .filter(({ metres }) => metres > 150)
+    .sort((a, b) => b.metres - a.metres)
+    .forEach(({ post, entry, metres }) =>
+      console.log(
+        `  ${metres} m  ${post.title} | ${post.address} | ${entry.result.displayName} (${entry.result.lat}, ${entry.result.lon})`
+      )
+    )
+
+  console.log('\nNEEDS HELP (no pin)')
+  help.forEach(({ post, entry }) => {
     console.log(
-      `Clean matches, metres from the current pin: median ${
-        clean[Math.floor(clean.length / 2)]
-      }, 90th percentile ${clean[Math.floor(clean.length * 0.9)]}, most ${
-        clean[clean.length - 1]
+      `\n  ${post.title}${post.closed ? ' (closed)' : ''} [${post.slug}]\n    ${
+        post.address
       }`
     )
-  }
+    if (!post.parsed) console.log('    The address could not be read')
+    else if (!entry) console.log('    Not looked up yet')
+    else {
+      entry.tried.forEach(({ query, returned }) =>
+        console.log(
+          `    "${query}" -> ${
+            returned
+              ? `${returned.displayName} [${problems(
+                  post.parsed,
+                  returned
+                ).join('; ')}]`
+              : 'nothing'
+          }`
+        )
+      )
+    }
+  })
+
+  const metres = away.map((item) => item.metres).sort((a, b) => a - b)
+  console.log(
+    `\n${posts.length} restaurants: ${away.length} with a pin, ${
+      help.length
+    } need help. From the old pin: median ${
+      metres[Math.floor(metres.length / 2)]
+    } m, 90th percentile ${metres[Math.floor(metres.length * 0.9)]} m`
+  )
 }
 
 async function main() {
@@ -199,42 +263,41 @@ async function main() {
   if (mode && !['--dry-run', '--report'].includes(mode)) {
     throw new Error(`Unknown option ${mode}`)
   }
+  const aliases = readJson(ALIASES)
+  const cache = readJson(CACHE)
   const posts = fs
     .readdirSync(POSTS)
     .filter((file) => file.endsWith('.md'))
-    .map((file) => ({
-      slug: file.slice(0, -3),
-      ...matter(fs.readFileSync(path.join(POSTS, file), 'utf8')).data,
-    }))
-    .filter((post) => !/fredericton/i.test(post.city || ''))
-    .map((post) => ({ ...post, parsed: parseAddress(post.address) }))
-
-  if (mode === '--dry-run') {
-    posts.forEach(({ address, parsed }) =>
-      console.log(`${address}  =>  ${parsed ? parsed.key : 'NOT READABLE'}`)
-    )
-    return
-  }
-
-  const cache = readJson(CACHE)
-  const overrides = readJson(OVERRIDES)
-  if (!mode) {
-    const todo = new Map()
-    posts.forEach(({ parsed }) => {
-      if (parsed && !cache[parsed.key] && !overrides[parsed.key]) {
-        todo.set(parsed.key, parsed)
+    .map((file) => {
+      const slug = file.slice(0, -3)
+      const post = matter(fs.readFileSync(path.join(POSTS, file), 'utf8')).data
+      return {
+        ...post,
+        slug,
+        parsed: parseAddress(aliases[slug] || post.address),
       }
     })
-    console.log(`${todo.size} addresses to look up`)
-    let requests = 0
-    for (const [key, parsed] of todo) {
-      cache[key] = await lookUp(parsed)
-      requests += cache[key].requests
-      saveCache(cache)
+
+  if (mode !== '--report') {
+    // Fredericton is an archive, so its addresses go last.
+    const last = ({ parsed }) => (parsed?.city === 'Fredericton' ? 1 : 0)
+    for (const { parsed } of [...posts].sort((a, b) => last(a) - last(b))) {
+      if (!parsed) continue
+      const entry = cache[parsed.key] || { result: null, tried: [] }
+      if (entry.result) continue
+      if (mode === '--dry-run') {
+        variants(parsed).forEach((query) =>
+          console.log(`${parsed.key}  =>  ${label(query)}`)
+        )
+        continue
+      }
+      await lookUp(parsed, entry, () => {
+        cache[parsed.key] = entry
+        saveCache(cache)
+      })
     }
-    console.log(`${requests} requests sent`)
   }
-  report(posts, cache, overrides)
+  if (mode !== '--dry-run') report(posts, cache)
 }
 
 main().catch((error) => {

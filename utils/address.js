@@ -36,7 +36,7 @@ const ENGLISH = new RegExp(
 )
 const FRENCH = /^((?:Boulevard|Boul|Bd|Avenue|Av|Rue)\b\.?\s+[^\s,]+)/i
 const TOWNS =
-  /\b(Ottawa|Nepean|Kanata|Gloucester|Orl[ée]ans|Vanier|Stittsville|Richmond|Carp|Manotick|Barrhaven|Gatineau)\b/gi
+  /\b(Ottawa|Nepean|Kanata|Gloucester|Orl[ée]ans|Vanier|Stittsville|Richmond|Carp|Manotick|Barrhaven|Gatineau|Fredericton|Lincoln Parish)\b/gi
 
 const plain = (text) =>
   text
@@ -64,9 +64,19 @@ function streetWords(street) {
   return [...name, ...types, ...directions].join(' ')
 }
 
-// { number, street, town, province, postcode, key }, or null if it can't be
-// read. Units are dropped. `key` is the same for every restaurant at one street
-// address; the geocode cache and overrides are stored under it.
+// The city each town belongs to now, which is how OpenStreetMap files it.
+// Nepean, Kanata and the rest joined Ottawa in 2001.
+const CITIES = {
+  gatineau: { city: 'Gatineau', province: 'Quebec' },
+  fredericton: { city: 'Fredericton', province: 'New Brunswick' },
+  'lincoln parish': { city: 'Fredericton', province: 'New Brunswick' },
+}
+const OTTAWA = { city: 'Ottawa', province: 'Ontario' }
+
+// { number, street, fullStreet, town, city, province, postcode, key }, or null
+// if it can't be read. Units are dropped. `key` is the same for every
+// restaurant at one street address, and changes when the number, street or
+// city does; the geocode cache is stored under it.
 function parseAddress(address) {
   const text = String(address || '').trim()
   // "3-1940 Bank St" is unit 3; "101 A Schneider Rd" is number 101, unit A.
@@ -81,20 +91,17 @@ function parseAddress(address) {
   const towns = rest.slice(match[0].length).match(TOWNS)
   if (!towns) return null
   const town = towns[towns.length - 1]
-  const quebec = /gatineau/i.test(town)
+  const { city, province } = CITIES[town.toLowerCase()] || OTTAWA
   const postcode = text.match(/\b([A-Z]\d[A-Z])\s?(\d[A-Z]\d)\b/i)
   return {
     number: number.toUpperCase(),
     street,
+    fullStreet: streetWords(street),
     town,
-    // Nepean, Kanata and the rest have been part of the City of Ottawa since
-    // 2001, which is how OpenStreetMap files them.
-    city: quebec ? 'Gatineau' : 'Ottawa',
-    province: quebec ? 'Quebec' : 'Ontario',
+    city,
+    province,
     postcode: postcode ? `${postcode[1]} ${postcode[2]}`.toUpperCase() : null,
-    key: `${number.toLowerCase()} ${streetWords(street)}, ${
-      quebec ? 'gatineau' : 'ottawa'
-    }`,
+    key: `${number.toLowerCase()} ${streetWords(street)}, ${city.toLowerCase()}`,
   }
 }
 
