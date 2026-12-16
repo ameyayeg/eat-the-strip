@@ -4,8 +4,9 @@
 // To add a city:
 // 1. Add an entry here (with a lowercase `slug`, and `name` in its `values`).
 // 2. Add its `name` to the City options in public/admin/config.yml.
-// Its listing pages, pagination, menu and footer link, map button, post
-// titles, map centre and sitemap entries all follow from this entry.
+// Its listing pages, pagination, menu and footer link, post titles and
+// sitemap entries all follow from this entry. Its posts also need map lookups:
+// add the city to utils/address.js and scripts/geocode.js.
 //
 // `values` are the front matter `city` values that belong to the city
 // (compared case-insensitively). Posts with no city (blank or null) belong
@@ -23,7 +24,6 @@ const cities = [
       'Search by name, cuisine or street to discover the latest Ottawa-Gatineau spots.',
     noResults:
       'No restaurants matched that search. Try another cuisine or reset the search.',
-    mapCenter: [45.4215, -75.6972],
     // Show the Price filter on its listing, once every open post has a price.
     filters: true,
   },
@@ -37,7 +37,6 @@ const cities = [
       'Search by name, cuisine or street to find Fredericton’s hidden gems.',
     noResults:
       'No Fredericton restaurants matched that search. Try something broader.',
-    mapCenter: [45.9636, -66.6431],
     // No longer updated: the listing and posts show an archive note
     // (components/ArchiveNote.js). The range of the posts' dates.
     archive: { from: 'August 2025', to: 'June 2026' },

@@ -49,25 +49,3 @@ h1 {
 p {
   color: #4b4b4b;
 }
-
-.cityToggleLink {
-  background: none;
-  border: none;
-  color: inherit;
-  font-family: inherit;
-  font-size: 1rem;
-  cursor: pointer;
-  text-decoration: none;
-  font-weight: normal;
-  transition: border-bottom 0.2s;
-  border-bottom: 2px solid transparent;
-  padding: 0 0.25rem;
-}
-
-.cityToggleLink.active,
-.cityToggleLink:hover,
-.cityToggleLink:focus {
-  border-bottom: 2px solid #ee802f; /* Use your accent color */
-  font-weight: bold;
-  text-decoration: none;
-}

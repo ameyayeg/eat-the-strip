@@ -5,7 +5,8 @@
   "scripts": {
     "dev": "next",
     "build": "next build",
-    "ci-build": "node ./scripts/optimize-images.js && next build",
+    "ci-build": "node ./scripts/optimize-images.js && node ./scripts/geocode.js --build && next build",
+    "geocode": "node ./scripts/geocode.js",
     "start": "next start",
     "export": "npm run build && next export"
   },
@@ -18,9 +19,11 @@
     "@emotion/react": "^11.10.6",
     "@emotion/styled": "^11.10.6",
     "@mui/joy": "^5.0.0-alpha.75",
+    "@react-leaflet/core": "^2.1.0",
     "feed": "^4.2.2",
     "gray-matter": "^4.0.3",
     "leaflet": "^1.9.3",
+    "leaflet.markercluster": "1.5.3",
     "next": "^12.3.1",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",

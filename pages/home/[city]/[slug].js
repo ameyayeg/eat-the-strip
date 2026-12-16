@@ -18,7 +18,8 @@ import {
 import { getPostTitle, getPostDescription } from '../../../utils/seo'
 import Image from 'next/image'
 import { getPostSummaries } from '../../../utils/mdx'
-import { cityForPost, defaultCity } from '../../../utils/cities'
+import { cityForPost } from '../../../utils/cities'
+import { getLocation } from '../../../utils/location'
 
 const MapWithNoSSR = dynamic(() => import('../../../components/Map'), {
   ssr: false,
@@ -46,15 +47,10 @@ export async function getStaticProps({ params: { slug } }) {
   const markdown = fileContent.content
   const title = getPostTitle(frontmatter)
   const description = getPostDescription(frontmatter, markdown)
+  const location = getLocation({ slug, address: frontmatter.address })
 
   return {
-    props: {
-      frontmatter,
-      markdown,
-      slug,
-      title,
-      description,
-    },
+    props: { frontmatter, markdown, slug, title, description, location },
   }
 }
 
@@ -64,6 +60,7 @@ export default function Blog({
   slug,
   title,
   description,
+  location,
 }) {
   // The article. On a post with a YouTube or CBC link it renders in two halves
   // with "Watch and listen" between them (components/PostSummary).
@@ -169,19 +166,14 @@ export default function Blog({
         ) : (
           article(markdown)
         )}
-        <div className={styles.map}>
-          <MapWithNoSSR
-            coordinates={[
-              {
-                name: frontmatter.title,
-                coordinates: [frontmatter.positives, frontmatter.negatives],
-                slug: slug,
-              },
-            ]}
-            defaultZoom={11}
-            defaultCenter={(cityForPost(frontmatter.city) || defaultCity).mapCenter}
-          />
-        </div>
+        {location && (
+          <div className={styles.map}>
+            <MapWithNoSSR
+              key={slug}
+              places={[{ slug, name: frontmatter.title, ...location }]}
+            />
+          </div>
+        )}
         <SupportBox />
         <ContactLine title={frontmatter.title} className={styles.contact} />
       </div>

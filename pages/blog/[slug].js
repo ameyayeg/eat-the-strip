@@ -18,6 +18,7 @@ import {
 } from '../../components/PostSummary/PostSummary'
 import { getPostTitle, getPostDescription } from '../../utils/seo'
 import { cityForPost, defaultCity } from '../../utils/cities'
+import { getLocation } from '../../utils/location'
 import promos from '../../utils/promos'
 import Image from 'next/image'
 
@@ -46,9 +47,10 @@ export async function getStaticProps({ params: { slug } }) {
   const markdown = fileContent.content
   const title = getPostTitle(frontmatter)
   const description = getPostDescription(frontmatter, markdown)
+  const location = getLocation({ slug, address: frontmatter.address })
 
   return {
-    props: { frontmatter, markdown, slug, title, description },
+    props: { frontmatter, markdown, slug, title, description, location },
   }
 }
 
@@ -58,6 +60,7 @@ export default function Blog({
   slug,
   title,
   description,
+  location,
 }) {
   function showSettings() {
     e.preventDefault()
@@ -171,19 +174,14 @@ export default function Blog({
         ) : (
           article(markdown)
         )}
-        <div className={styles.map}>
-          <MapWithNoSSR
-            coordinates={[
-              {
-                name: frontmatter.title,
-                coordinates: [frontmatter.positives, frontmatter.negatives],
-                slug: slug,
-              },
-            ]}
-            defaultZoom={11}
-            defaultCenter={(cityForPost(frontmatter.city) || defaultCity).mapCenter}
-          />
-        </div>
+        {location && (
+          <div className={styles.map}>
+            <MapWithNoSSR
+              key={slug}
+              places={[{ slug, name: frontmatter.title, ...location }]}
+            />
+          </div>
+        )}
         <SupportBox />
         <ContactLine title={frontmatter.title} className={styles.contact} />
       </div>

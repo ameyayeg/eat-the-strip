@@ -1,5 +1,117 @@
-.container {
-  margin: 1rem auto;
-  width: 900px;
-  max-width: 90%;
+/* Fills the space the layout leaves below the header. */
+.page {
+  display: flex;
+  height: 100%;
+}
+
+/* Below 1024px the heading is for screen readers only, and the filters are a
+   sheet (components/MapFilters). */
+.sidebar {
+  display: contents;
+}
+
+.heading {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.mapSide {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.map {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  background: #ddd;
+}
+
+.filtersButton {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 44px;
+  padding: 0 1rem;
+  background: #fff;
+  border: 1px solid #d9d4cc;
+  border-radius: 999px;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.4);
+  color: #111;
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.strip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0 0.75rem env(safe-area-inset-bottom);
+  background: #f3f3f3;
+}
+
+.strip p {
+  margin: 0.3rem 0;
+}
+
+.advertise {
+  display: flex;
+  flex: none;
+  align-items: center;
+  max-width: 6.5rem;
+  min-height: 44px;
+  color: #4b4b4b;
+  font-family: var(--font-family-roboto);
+  font-size: 0.75rem;
+  line-height: 1.5;
+  text-align: right;
+  text-decoration: underline;
+}
+
+.filtersButton:focus-visible,
+.strip a:focus-visible {
+  outline: 3px solid #111;
+  outline-offset: 2px;
+}
+
+@media (min-width: 1024px) {
+  .sidebar {
+    display: flex;
+    flex: none;
+    flex-direction: column;
+    width: 340px;
+    overflow-y: auto;
+    background: #fff;
+    border-right: 1px solid #d9d4cc;
+  }
+
+  .heading {
+    position: static;
+    width: auto;
+    height: auto;
+    padding: 1rem 1rem 0.25rem;
+    clip-path: none;
+    font-size: 1.7rem;
+  }
+
+  .filtersButton {
+    display: none;
+  }
+
+  .advertise {
+    max-width: none;
+    min-height: 28px;
+  }
 }
