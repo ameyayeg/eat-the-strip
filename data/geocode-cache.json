@@ -1,6 +1,14 @@
 {
   "1 rideaucrest drive, ottawa": {
-    "result": null,
+    "result": {
+      "lat": 45.28485329520727,
+      "lon": -75.72283541211944,
+      "houseNumber": "1",
+      "road": "Rideaucrest Dr",
+      "type": "address point/Subordinate",
+      "displayName": "1 Rideaucrest Dr, Nepean, Ottawa, Ontario",
+      "source": "ottawa"
+    },
     "tried": [
       {
         "query": "1 Rideaucrest Dr, Ottawa, Ontario, Canada",
@@ -11,7 +19,8 @@
           "houseNumber": null,
           "road": "Rideaucrest Drive",
           "type": "highway/tertiary",
-          "displayName": "Rideaucrest Drive, Davidson Heights, Barrhaven East, Nepean, Ottawa, Eastern Ontario, Ontario, K2G 6A2, Canada"
+          "displayName": "Rideaucrest Drive, Davidson Heights, Barrhaven East, Nepean, Ottawa, Eastern Ontario, Ontario, K2G 6A2, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -23,7 +32,8 @@
           "houseNumber": null,
           "road": "Rideaucrest Drive",
           "type": "highway/tertiary",
-          "displayName": "Rideaucrest Drive, Davidson Heights, Barrhaven East, Nepean, Ottawa, Eastern Ontario, Ontario, K2G 6A4, Canada"
+          "displayName": "Rideaucrest Drive, Davidson Heights, Barrhaven East, Nepean, Ottawa, Eastern Ontario, Ontario, K2G 6A4, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -35,7 +45,8 @@
           "houseNumber": null,
           "road": "Rideaucrest Drive",
           "type": "highway/tertiary",
-          "displayName": "Rideaucrest Drive, Davidson Heights, Barrhaven East, Nepean, Ottawa, Eastern Ontario, Ontario, K2G 6A2, Canada"
+          "displayName": "Rideaucrest Drive, Davidson Heights, Barrhaven East, Nepean, Ottawa, Eastern Ontario, Ontario, K2G 6A2, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -47,7 +58,8 @@
           "houseNumber": null,
           "road": "Rideaucrest Drive",
           "type": "highway/tertiary",
-          "displayName": "Rideaucrest Drive, Davidson Heights, Barrhaven East, Nepean, Ottawa, Eastern Ontario, Ontario, K2G 6A2, Canada"
+          "displayName": "Rideaucrest Drive, Davidson Heights, Barrhaven East, Nepean, Ottawa, Eastern Ontario, Ontario, K2G 6A2, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -59,7 +71,8 @@
           "houseNumber": null,
           "road": "Rideaucrest Drive",
           "type": "highway/tertiary",
-          "displayName": "Rideaucrest Drive, Davidson Heights, Barrhaven East, Nepean, Ottawa, Eastern Ontario, Ontario, K2G 6A4, Canada"
+          "displayName": "Rideaucrest Drive, Davidson Heights, Barrhaven East, Nepean, Ottawa, Eastern Ontario, Ontario, K2G 6A4, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -71,8 +84,13 @@
           "houseNumber": null,
           "road": "Rideaucrest Drive",
           "type": "highway/tertiary",
-          "displayName": "Rideaucrest Drive, Davidson Heights, Barrhaven East, Nepean, Ottawa, Eastern Ontario, Ontario, K2G 6A4, Canada"
+          "displayName": "Rideaucrest Drive, Davidson Heights, Barrhaven East, Nepean, Ottawa, Eastern Ontario, Ontario, K2G 6A4, Canada",
+          "source": "openstreetmap"
         }
+      },
+      {
+        "query": "ottawa: 1 rideaucrest drive",
+        "date": "2026-12-16"
       }
     ]
   },
@@ -83,7 +101,8 @@
       "houseNumber": "10",
       "road": "Trinity Avenue",
       "type": "amenity/restaurant",
-      "displayName": "Yoo China - Currie House, 10, Trinity Avenue, Corbett Centre, Knowledge Park, Uptown, Fredericton, City of Fredericton, York County, New Brunswick, E3C 1A3, Canada"
+      "displayName": "Yoo China - Currie House, 10, Trinity Avenue, Corbett Centre, Knowledge Park, Uptown, Fredericton, City of Fredericton, York County, New Brunswick, E3C 1A3, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -99,7 +118,8 @@
       "houseNumber": "1009",
       "road": "Merivale Road",
       "type": "amenity/fast_food",
-      "displayName": "Pizzalicious, 1009, Merivale Road, Carlington, River, Ottawa, Eastern Ontario, Ontario, K1Z 6A5, Canada"
+      "displayName": "Pizzalicious, 1009, Merivale Road, Carlington, River, Ottawa, Eastern Ontario, Ontario, K1Z 6A5, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -115,7 +135,8 @@
       "houseNumber": "101",
       "road": "Schneider Road",
       "type": "building/industrial",
-      "displayName": "101, Schneider Road, Kanata, Kanata North, Ottawa, Eastern Ontario, Ontario, K2K 1Y3, Canada"
+      "displayName": "101, Schneider Road, Kanata, Kanata North, Ottawa, Eastern Ontario, Ontario, K2K 1Y3, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -131,7 +152,8 @@
       "houseNumber": "1010",
       "road": "Hanwell Road",
       "type": "building/yes",
-      "displayName": "1010, Hanwell Road, Bishop Heights, Hanwell, Fredericton, City of Fredericton, York County, New Brunswick, E3C 0A2, Canada"
+      "displayName": "1010, Hanwell Road, Bishop Heights, Hanwell, Fredericton, City of Fredericton, York County, New Brunswick, E3C 0A2, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -147,7 +169,8 @@
       "houseNumber": "1012",
       "road": "Merivale Road",
       "type": "amenity/fast_food",
-      "displayName": "Maple Delight Pizza, 1012, Merivale Road, Carlington, River, Ottawa, Eastern Ontario, Ontario, K1Z 6A5, Canada"
+      "displayName": "Maple Delight Pizza, 1012, Merivale Road, Carlington, River, Ottawa, Eastern Ontario, Ontario, K1Z 6A5, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -163,7 +186,8 @@
       "houseNumber": "1034",
       "road": "Pleasant Park Road",
       "type": "shop/convenience",
-      "displayName": "Quickie, 1034, Pleasant Park Road, Hawthorne Meadows, Alta Vista, Ottawa, Eastern Ontario, Ontario, K1G 3P8, Canada"
+      "displayName": "Quickie, 1034, Pleasant Park Road, Hawthorne Meadows, Alta Vista, Ottawa, Eastern Ontario, Ontario, K1G 3P8, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -173,7 +197,15 @@
     ]
   },
   "1077 cyrville road, ottawa": {
-    "result": null,
+    "result": {
+      "lat": 45.4247992375532,
+      "lon": -75.63442279156338,
+      "houseNumber": "1077",
+      "road": "Cyrville Rd",
+      "type": "address point/Main",
+      "displayName": "1077 Cyrville Rd, Gloucester, Ottawa, Ontario",
+      "source": "ottawa"
+    },
     "tried": [
       {
         "query": "1077 Cyrville Rd, Ottawa, Ontario, Canada",
@@ -184,7 +216,8 @@
           "houseNumber": null,
           "road": "Cyrville Road",
           "type": "highway/secondary",
-          "displayName": "Cyrville Road, Cyrville Industrial Area, Gloucester, Beacon Hill-Cyrville, Ottawa, Eastern Ontario, Ontario, K1B 3L9, Canada"
+          "displayName": "Cyrville Road, Cyrville Industrial Area, Gloucester, Beacon Hill-Cyrville, Ottawa, Eastern Ontario, Ontario, K1B 3L9, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -196,7 +229,8 @@
           "houseNumber": null,
           "road": "Cyrville Road",
           "type": "highway/unclassified",
-          "displayName": "Cyrville Road, Cyrville Depot, Beacon Hill-Cyrville, Ottawa, Eastern Ontario, Ontario, K1B 1C5, Canada"
+          "displayName": "Cyrville Road, Cyrville Depot, Beacon Hill-Cyrville, Ottawa, Eastern Ontario, Ontario, K1B 1C5, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -208,7 +242,8 @@
           "houseNumber": null,
           "road": "Cyrville Road",
           "type": "highway/secondary",
-          "displayName": "Cyrville Road, Cyrville Industrial Area, Gloucester, Beacon Hill-Cyrville, Ottawa, Eastern Ontario, Ontario, K1B 3L7, Canada"
+          "displayName": "Cyrville Road, Cyrville Industrial Area, Gloucester, Beacon Hill-Cyrville, Ottawa, Eastern Ontario, Ontario, K1B 3L7, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -220,7 +255,8 @@
           "houseNumber": null,
           "road": "Cyrville Road",
           "type": "highway/secondary",
-          "displayName": "Cyrville Road, Cyrville Industrial Area, Gloucester, Beacon Hill-Cyrville, Ottawa, Eastern Ontario, Ontario, K1B 3L9, Canada"
+          "displayName": "Cyrville Road, Cyrville Industrial Area, Gloucester, Beacon Hill-Cyrville, Ottawa, Eastern Ontario, Ontario, K1B 3L9, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -232,7 +268,8 @@
           "houseNumber": null,
           "road": "Cyrville Road",
           "type": "highway/unclassified",
-          "displayName": "Cyrville Road, Cyrville Depot, Beacon Hill-Cyrville, Ottawa, Eastern Ontario, Ontario, K1B 1C5, Canada"
+          "displayName": "Cyrville Road, Cyrville Depot, Beacon Hill-Cyrville, Ottawa, Eastern Ontario, Ontario, K1B 1C5, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -244,7 +281,8 @@
           "houseNumber": null,
           "road": "Cyrville Road",
           "type": "highway/secondary",
-          "displayName": "Cyrville Road, Cyrville Industrial Area, Gloucester, Beacon Hill-Cyrville, Ottawa, Eastern Ontario, Ontario, K1B 3L9, Canada"
+          "displayName": "Cyrville Road, Cyrville Industrial Area, Gloucester, Beacon Hill-Cyrville, Ottawa, Eastern Ontario, Ontario, K1B 3L9, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -256,8 +294,13 @@
           "houseNumber": null,
           "road": "Cyrville Road",
           "type": "highway/secondary",
-          "displayName": "Cyrville Road, Cyrville, Gloucester, Beacon Hill-Cyrville, Ottawa, Eastern Ontario, Ontario, K1J 7T4, Canada"
+          "displayName": "Cyrville Road, Cyrville, Gloucester, Beacon Hill-Cyrville, Ottawa, Eastern Ontario, Ontario, K1J 7T4, Canada",
+          "source": "openstreetmap"
         }
+      },
+      {
+        "query": "ottawa: 1077 cyrville road",
+        "date": "2026-12-16"
       }
     ]
   },
@@ -268,7 +311,8 @@
       "houseNumber": "1081",
       "road": "Carling Avenue",
       "type": "building/commercial",
-      "displayName": "Parkdale Medical Centre, 1081, Carling Avenue, Hintonburg, Kitchissippi, Ottawa, Eastern Ontario, Ontario, K1Y 4P6, Canada"
+      "displayName": "Parkdale Medical Centre, 1081, Carling Avenue, Hintonburg, Kitchissippi, Ottawa, Eastern Ontario, Ontario, K1Y 4P6, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -284,7 +328,8 @@
       "houseNumber": "1101",
       "road": "Prince Of Wales Drive",
       "type": "building/commercial",
-      "displayName": "1101, Prince Of Wales Drive, River, Ottawa, Eastern Ontario, Ontario, K2C 3V4, Canada"
+      "displayName": "1101, Prince Of Wales Drive, River, Ottawa, Eastern Ontario, Ontario, K2C 3V4, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -300,7 +345,8 @@
       "houseNumber": "1104",
       "road": "Klondike Road",
       "type": "amenity/dentist",
-      "displayName": "Anata Dental Clinic, 1104, Klondike Road, Morgan's Grant, Kanata, Kanata North, Ottawa, Eastern Ontario, Ontario, K2K 0G1, Canada"
+      "displayName": "Anata Dental Clinic, 1104, Klondike Road, Morgan's Grant, Kanata, Kanata North, Ottawa, Eastern Ontario, Ontario, K2K 0G1, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -316,7 +362,8 @@
       "houseNumber": "111",
       "road": "Sherwood Drive",
       "type": "amenity/doctors",
-      "displayName": "Dr. L. Robinson, 111, Sherwood Drive, Civic Hospital, Hintonburg, Kitchissippi, Ottawa, Eastern Ontario, Ontario, K1V 1R6, Canada"
+      "displayName": "Dr. L. Robinson, 111, Sherwood Drive, Civic Hospital, Hintonburg, Kitchissippi, Ottawa, Eastern Ontario, Ontario, K1V 1R6, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -332,7 +379,8 @@
       "houseNumber": "1111",
       "road": "Regent Street",
       "type": "shop/mall",
-      "displayName": "The Village Centre, 1111, Regent Street, Village Centre, Prospect, Uptown, Fredericton, City of Fredericton, York County, New Brunswick, E3B 3Z2, Canada"
+      "displayName": "The Village Centre, 1111, Regent Street, Village Centre, Prospect, Uptown, Fredericton, City of Fredericton, York County, New Brunswick, E3B 3Z2, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -342,7 +390,15 @@
     ]
   },
   "1168 smythe street, fredericton": {
-    "result": null,
+    "result": {
+      "lat": 45.94323257717587,
+      "lon": -66.66885945377985,
+      "houseNumber": "1168",
+      "road": "SMYTHE Street",
+      "type": "civic address/Parcel",
+      "displayName": "1168 SMYTHE Street, Fredericton, New Brunswick",
+      "source": "new-brunswick"
+    },
     "tried": [
       {
         "query": "1168 Smythe St, Fredericton, New Brunswick, E3B 3H5",
@@ -353,7 +409,8 @@
           "houseNumber": null,
           "road": "Smythe Street",
           "type": "highway/secondary",
-          "displayName": "Smythe Street, Prospect, Uptown, Fredericton, City of Fredericton, York County, New Brunswick, E3B 3H5, Canada"
+          "displayName": "Smythe Street, Prospect, Uptown, Fredericton, City of Fredericton, York County, New Brunswick, E3B 3H5, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -365,7 +422,8 @@
           "houseNumber": null,
           "road": "Smythe Street",
           "type": "highway/secondary",
-          "displayName": "Smythe Street, Willingdon, Sunshine Gardens, Town Plat, Fredericton, City of Fredericton, York County, New Brunswick, E3B 1G5, Canada"
+          "displayName": "Smythe Street, Willingdon, Sunshine Gardens, Town Plat, Fredericton, City of Fredericton, York County, New Brunswick, E3B 1G5, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -377,7 +435,8 @@
           "houseNumber": null,
           "road": "Smythe Street",
           "type": "highway/secondary",
-          "displayName": "Smythe Street, Willingdon, Sunshine Gardens, Town Plat, Fredericton, City of Fredericton, York County, New Brunswick, E3B 1G5, Canada"
+          "displayName": "Smythe Street, Willingdon, Sunshine Gardens, Town Plat, Fredericton, City of Fredericton, York County, New Brunswick, E3B 1G5, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -389,7 +448,8 @@
           "houseNumber": null,
           "road": "Smythe Street",
           "type": "highway/secondary",
-          "displayName": "Smythe Street, Prospect, Uptown, Fredericton, City of Fredericton, York County, New Brunswick, E3B 3H5, Canada"
+          "displayName": "Smythe Street, Prospect, Uptown, Fredericton, City of Fredericton, York County, New Brunswick, E3B 3H5, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -401,8 +461,13 @@
           "houseNumber": null,
           "road": "Smythe Street",
           "type": "highway/secondary",
-          "displayName": "Smythe Street, Prospect, Uptown, Fredericton, City of Fredericton, York County, New Brunswick, E3B 3H5, Canada"
+          "displayName": "Smythe Street, Prospect, Uptown, Fredericton, City of Fredericton, York County, New Brunswick, E3B 3H5, Canada",
+          "source": "openstreetmap"
         }
+      },
+      {
+        "query": "new-brunswick: 1168 smythe street",
+        "date": "2026-12-16"
       }
     ]
   },
@@ -413,7 +478,8 @@
       "houseNumber": "1170",
       "road": "Carling Avenue",
       "type": "amenity/pub",
-      "displayName": "Bowman 's Bar & Grill, 1170, Carling Avenue, River, Ottawa, Eastern Ontario, Ontario, K1Z 7K5, Canada"
+      "displayName": "Bowman 's Bar & Grill, 1170, Carling Avenue, River, Ottawa, Eastern Ontario, Ontario, K1Z 7K5, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -429,7 +495,8 @@
       "houseNumber": "1183",
       "road": "Hunt Club Road",
       "type": "amenity/restaurant",
-      "displayName": "Sona the Indian Kitchen, 1183, Hunt Club Road, South Keys, Gloucester-Southgate, Ottawa, Eastern Ontario, Ontario, L1V 8S4, Canada"
+      "displayName": "Sona the Indian Kitchen, 1183, Hunt Club Road, South Keys, Gloucester-Southgate, Ottawa, Eastern Ontario, Ontario, L1V 8S4, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -439,7 +506,15 @@
     ]
   },
   "119 saint marys street, fredericton": {
-    "result": null,
+    "result": {
+      "lat": 45.9722148,
+      "lon": -66.6351415,
+      "houseNumber": "119",
+      "road": "Saint Mary's Street",
+      "type": "amenity/cafe",
+      "displayName": "Heaven Inn Devon, 119, Saint Mary's Street, Saint Mary's Ferry Landing, North Devon, Downtown, Fredericton, City of Fredericton, York County, New Brunswick, E3A 3M8, Canada",
+      "source": "openstreetmap"
+    },
     "tried": [
       {
         "query": "119 St Marys St, Fredericton, New Brunswick, E3A 2S1",
@@ -465,6 +540,10 @@
         "query": "119 saint marys street, Fredericton, New Brunswick E3A 2S1",
         "date": "2026-12-16",
         "returned": null
+      },
+      {
+        "query": "119 St. Mary's St, Fredericton, New Brunswick, E3A 2S1",
+        "date": "2026-12-16"
       }
     ]
   },
@@ -475,7 +554,8 @@
       "houseNumber": "1200",
       "road": "Baseline Road",
       "type": "shop/car",
-      "displayName": "Myers Chevrolet Buick GMC, 1200, Baseline Road, Skyline, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2E 5Z7, Canada"
+      "displayName": "Myers Chevrolet Buick GMC, 1200, Baseline Road, Skyline, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2E 5Z7, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -491,7 +571,8 @@
       "houseNumber": "122",
       "road": "Rue Eddy",
       "type": "amenity/restaurant",
-      "displayName": "Chez Barbe, 122, Rue Eddy, Hull, Gatineau, Outaouais, Quebec, J8X 2W5, Canada"
+      "displayName": "Chez Barbe, 122, Rue Eddy, Hull, Gatineau, Outaouais, Quebec, J8X 2W5, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -503,7 +584,8 @@
           "houseNumber": null,
           "road": "Eddy Street",
           "type": "highway/secondary",
-          "displayName": "Eddy Street, Hull, Gatineau, Outaouais, Quebec, K1A 0N9, Canada"
+          "displayName": "Eddy Street, Hull, Gatineau, Outaouais, Quebec, K1A 0N9, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -515,7 +597,8 @@
           "houseNumber": null,
           "road": "Eddy Street",
           "type": "highway/secondary",
-          "displayName": "Eddy Street, Hull, Gatineau, Outaouais, Quebec, K1A 0N9, Canada"
+          "displayName": "Eddy Street, Hull, Gatineau, Outaouais, Quebec, K1A 0N9, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -527,7 +610,8 @@
           "houseNumber": null,
           "road": "Eddy Street",
           "type": "highway/secondary",
-          "displayName": "Eddy Street, Hull, Gatineau, Outaouais, Quebec, K1A 0N9, Canada"
+          "displayName": "Eddy Street, Hull, Gatineau, Outaouais, Quebec, K1A 0N9, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -539,7 +623,8 @@
           "houseNumber": null,
           "road": "Eddy Street",
           "type": "highway/secondary",
-          "displayName": "Eddy Street, Hull, Gatineau, Outaouais, Quebec, K1A 0N9, Canada"
+          "displayName": "Eddy Street, Hull, Gatineau, Outaouais, Quebec, K1A 0N9, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -551,7 +636,8 @@
           "houseNumber": null,
           "road": "Eddy Street",
           "type": "highway/secondary",
-          "displayName": "Eddy Street, Hull, Gatineau, Outaouais, Quebec, K1A 0N9, Canada"
+          "displayName": "Eddy Street, Hull, Gatineau, Outaouais, Quebec, K1A 0N9, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -563,7 +649,8 @@
           "houseNumber": null,
           "road": "Eddy Street",
           "type": "highway/secondary",
-          "displayName": "Eddy Street, Hull, Gatineau, Outaouais, Quebec, K1A 0N9, Canada"
+          "displayName": "Eddy Street, Hull, Gatineau, Outaouais, Quebec, K1A 0N9, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -579,7 +666,8 @@
       "houseNumber": "1224",
       "road": "Shillington Avenue",
       "type": "shop/convenience",
-      "displayName": "King Confectionary, 1224, Shillington Avenue, Carlington, River, Ottawa, Eastern Ontario, Ontario, K1Z 7Z4, Canada"
+      "displayName": "King Confectionary, 1224, Shillington Avenue, Carlington, River, Ottawa, Eastern Ontario, Ontario, K1Z 7Z4, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -589,7 +677,15 @@
     ]
   },
   "1234 merivale road, ottawa": {
-    "result": null,
+    "result": {
+      "lat": 45.37053403052978,
+      "lon": -75.73327036193571,
+      "houseNumber": "1234",
+      "road": "Merivale Rd",
+      "type": "address point/Main",
+      "displayName": "1234 Merivale Rd, Old Ottawa, Ottawa, Ontario",
+      "source": "ottawa"
+    },
     "tried": [
       {
         "query": "1234 Merivale Rd, Ottawa, Ontario, Canada",
@@ -600,7 +696,8 @@
           "houseNumber": null,
           "road": "Merivale Road",
           "type": "highway/secondary",
-          "displayName": "Merivale Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2E 7J8, Canada"
+          "displayName": "Merivale Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2E 7J8, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -612,7 +709,8 @@
           "houseNumber": null,
           "road": "Merivale Road",
           "type": "highway/secondary",
-          "displayName": "Merivale Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2E 7J8, Canada"
+          "displayName": "Merivale Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2E 7J8, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -624,7 +722,8 @@
           "houseNumber": null,
           "road": "Merivale Road",
           "type": "highway/secondary",
-          "displayName": "Merivale Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2E 7J8, Canada"
+          "displayName": "Merivale Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2E 7J8, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -636,7 +735,8 @@
           "houseNumber": null,
           "road": "Merivale Road",
           "type": "highway/secondary",
-          "displayName": "Merivale Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2E 7J8, Canada"
+          "displayName": "Merivale Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2E 7J8, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -648,7 +748,8 @@
           "houseNumber": null,
           "road": "Merivale Road",
           "type": "highway/secondary",
-          "displayName": "Merivale Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2E 7J8, Canada"
+          "displayName": "Merivale Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2E 7J8, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -660,8 +761,13 @@
           "houseNumber": null,
           "road": "Merivale Road",
           "type": "highway/secondary",
-          "displayName": "Merivale Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2E 7J8, Canada"
+          "displayName": "Merivale Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2E 7J8, Canada",
+          "source": "openstreetmap"
         }
+      },
+      {
+        "query": "ottawa: 1234 merivale road",
+        "date": "2026-12-16"
       }
     ]
   },
@@ -672,7 +778,8 @@
       "houseNumber": "126",
       "road": "Avenue Gatineau",
       "type": "shop/bakery",
-      "displayName": "La Balade des Douceurs, 126, Avenue Gatineau, Gatineau, Outaouais, Quebec, J8T 4J6, Canada"
+      "displayName": "La Balade des Douceurs, 126, Avenue Gatineau, Gatineau, Outaouais, Quebec, J8T 4J6, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -693,7 +800,8 @@
           "houseNumber": null,
           "road": "Mann Avenue",
           "type": "highway/tertiary",
-          "displayName": "Mann Avenue, Sandy Hill, Rideau-Vanier, Ottawa, Eastern Ontario, Ontario, K1N 7Z9, Canada"
+          "displayName": "Mann Avenue, Sandy Hill, Rideau-Vanier, Ottawa, Eastern Ontario, Ontario, K1N 7Z9, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -705,7 +813,8 @@
           "houseNumber": null,
           "road": "Mann Avenue",
           "type": "highway/tertiary",
-          "displayName": "Mann Avenue, Sandy Hill, Rideau-Vanier, Ottawa, Eastern Ontario, Ontario, K1N 7Z9, Canada"
+          "displayName": "Mann Avenue, Sandy Hill, Rideau-Vanier, Ottawa, Eastern Ontario, Ontario, K1N 7Z9, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -717,7 +826,8 @@
           "houseNumber": null,
           "road": "Mann Avenue",
           "type": "highway/tertiary",
-          "displayName": "Mann Avenue, Sandy Hill, Rideau-Vanier, Ottawa, Eastern Ontario, Ontario, K1N 7Z9, Canada"
+          "displayName": "Mann Avenue, Sandy Hill, Rideau-Vanier, Ottawa, Eastern Ontario, Ontario, K1N 7Z9, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -729,7 +839,8 @@
           "houseNumber": null,
           "road": "Mann Avenue",
           "type": "highway/tertiary",
-          "displayName": "Mann Avenue, Sandy Hill, Rideau-Vanier, Ottawa, Eastern Ontario, Ontario, K1N 7Z9, Canada"
+          "displayName": "Mann Avenue, Sandy Hill, Rideau-Vanier, Ottawa, Eastern Ontario, Ontario, K1N 7Z9, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -741,7 +852,8 @@
           "houseNumber": "13",
           "road": "Mann Avenue",
           "type": "place/house",
-          "displayName": "13, Mann Avenue, Simcoe, Norfolk County, Southwestern Ontario, Ontario, N3Y 5G7, Canada"
+          "displayName": "13, Mann Avenue, Simcoe, Norfolk County, Southwestern Ontario, Ontario, N3Y 5G7, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -753,7 +865,21 @@
           "houseNumber": null,
           "road": "Mann Avenue",
           "type": "highway/tertiary",
-          "displayName": "Mann Avenue, Sandy Hill, Rideau-Vanier, Ottawa, Eastern Ontario, Ontario, K1N 7Z9, Canada"
+          "displayName": "Mann Avenue, Sandy Hill, Rideau-Vanier, Ottawa, Eastern Ontario, Ontario, K1N 7Z9, Canada",
+          "source": "openstreetmap"
+        }
+      },
+      {
+        "query": "ottawa: 13 mann avenue",
+        "date": "2026-12-16",
+        "returned": {
+          "lat": 45.32548322462336,
+          "lon": -75.92778882807038,
+          "houseNumber": "13",
+          "road": "Manning Crt",
+          "type": "address point/Main",
+          "displayName": "13 Manning Crt, Kanata, Ottawa, Ontario",
+          "source": "ottawa"
         }
       }
     ]
@@ -765,7 +891,8 @@
       "houseNumber": "1309",
       "road": "Carling Avenue",
       "type": "building/apartments",
-      "displayName": "Rhythm, 1309, Carling Avenue, River, Ottawa, Eastern Ontario, Ontario, K1Z 1A2, Canada"
+      "displayName": "Rhythm, 1309, Carling Avenue, River, Ottawa, Eastern Ontario, Ontario, K1Z 1A2, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -781,7 +908,8 @@
       "houseNumber": "1325",
       "road": "Humber Place",
       "type": "building/industrial",
-      "displayName": "1325, Humber Place, Sheffield Glen, Alta Vista, Ottawa, Eastern Ontario, Ontario, K1B 5K9, Canada"
+      "displayName": "1325, Humber Place, Sheffield Glen, Alta Vista, Ottawa, Eastern Ontario, Ontario, K1B 5K9, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -797,7 +925,8 @@
       "houseNumber": "1335",
       "road": "Carling Avenue",
       "type": "building/commercial",
-      "displayName": "1335, Carling Avenue, River, Ottawa, Eastern Ontario, Ontario, K1Y 2G5, Canada"
+      "displayName": "1335, Carling Avenue, River, Ottawa, Eastern Ontario, Ontario, K1Y 2G5, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -813,7 +942,8 @@
       "houseNumber": "1374",
       "road": "Baseline Road",
       "type": "amenity/restaurant",
-      "displayName": "Green Papaya, 1374, Baseline Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2C 3G1, Canada"
+      "displayName": "Green Papaya, 1374, Baseline Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2C 3G1, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -829,7 +959,8 @@
       "houseNumber": "138",
       "road": "Dundonald Street",
       "type": "building/yes",
-      "displayName": "138, Dundonald Street, Rabbit Town, Sunshine Gardens, Hill, Fredericton, City of Fredericton, York County, New Brunswick, E3B 3E6, Canada"
+      "displayName": "138, Dundonald Street, Rabbit Town, Sunshine Gardens, Hill, Fredericton, City of Fredericton, York County, New Brunswick, E3B 3E6, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -845,7 +976,8 @@
       "houseNumber": "1387",
       "road": "Carling Avenue",
       "type": "amenity/fast_food",
-      "displayName": "Misto Find Food Shop & Eatery, 1387, Carling Avenue, Laurentian View, Westboro, Kitchissippi, Ottawa, Eastern Ontario, Ontario, K1Z 7L9, Canada"
+      "displayName": "Misto Find Food Shop & Eatery, 1387, Carling Avenue, Laurentian View, Westboro, Kitchissippi, Ottawa, Eastern Ontario, Ontario, K1Z 7L9, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -876,7 +1008,8 @@
           "houseNumber": null,
           "road": "Dugan Road",
           "type": "highway/unclassified",
-          "displayName": "Dugan Road, Rusagonis, Lincoln Parish, Sunbury-York South Rural Community, Sunbury County, New Brunswick, Canada"
+          "displayName": "Dugan Road, Rusagonis, Lincoln Parish, Sunbury-York South Rural Community, Sunbury County, New Brunswick, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -893,7 +1026,8 @@
           "houseNumber": null,
           "road": "Dugan Road",
           "type": "highway/residential",
-          "displayName": "Dugan Road, Minden Hills, Haliburton County, Central Ontario, Ontario, Canada"
+          "displayName": "Dugan Road, Minden Hills, Haliburton County, Central Ontario, Ontario, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -905,8 +1039,14 @@
           "houseNumber": null,
           "road": "Dugan Road",
           "type": "highway/unclassified",
-          "displayName": "Dugan Road, Rusagonis, Lincoln Parish, Sunbury-York South Rural Community, Sunbury County, New Brunswick, Canada"
+          "displayName": "Dugan Road, Rusagonis, Lincoln Parish, Sunbury-York South Rural Community, Sunbury County, New Brunswick, Canada",
+          "source": "openstreetmap"
         }
+      },
+      {
+        "query": "new-brunswick: 139 dugan road",
+        "date": "2026-12-16",
+        "returned": null
       }
     ]
   },
@@ -917,7 +1057,8 @@
       "houseNumber": "1400",
       "road": "Cyrville Road",
       "type": "amenity/restaurant",
-      "displayName": "Schnitzel Works, 1400, Cyrville Road, Cyrville Industrial Area, Gloucester, Beacon Hill-Cyrville, Ottawa, Eastern Ontario, Ontario, K1B 3L9, Canada"
+      "displayName": "Schnitzel Works, 1400, Cyrville Road, Cyrville Industrial Area, Gloucester, Beacon Hill-Cyrville, Ottawa, Eastern Ontario, Ontario, K1B 3L9, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -933,7 +1074,8 @@
       "houseNumber": "1430",
       "road": "Prince Of Wales Drive",
       "type": "amenity/dentist",
-      "displayName": "Dr. Serene Yu Family & Cosmetic Dentistry, 1430, Prince Of Wales Drive, Rideauview, River, Ottawa, Eastern Ontario, Ontario, K2C 1N6, Canada"
+      "displayName": "Dr. Serene Yu Family & Cosmetic Dentistry, 1430, Prince Of Wales Drive, Rideauview, River, Ottawa, Eastern Ontario, Ontario, K2C 1N6, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -949,7 +1091,8 @@
       "houseNumber": "1437",
       "road": "Michael Street",
       "type": "shop/butcher",
-      "displayName": "Adam's Sausages & Meat Products Inc, 1437, Michael Street, Cyrville Industrial Area, Beacon Hill-Cyrville, Ottawa, Eastern Ontario, Ontario, K1B 3R3, Canada"
+      "displayName": "Adam's Sausages & Meat Products Inc, 1437, Michael Street, Cyrville Industrial Area, Beacon Hill-Cyrville, Ottawa, Eastern Ontario, Ontario, K1B 3R3, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -965,7 +1108,8 @@
       "houseNumber": "1465",
       "road": "Merivale Road",
       "type": "shop/supermarket",
-      "displayName": "Food Basics, 1465, Merivale Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2E 5N9, Canada"
+      "displayName": "Food Basics, 1465, Merivale Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2E 5N9, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -981,7 +1125,8 @@
       "houseNumber": "1487",
       "road": "Merivale Road",
       "type": "amenity/restaurant",
-      "displayName": "Sundari's Cuisine, 1487, Merivale Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2E 6Z5, Canada"
+      "displayName": "Sundari's Cuisine, 1487, Merivale Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2E 6Z5, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -991,7 +1136,15 @@
     ]
   },
   "1491 merivale road, ottawa": {
-    "result": null,
+    "result": {
+      "lat": 45.35904800671201,
+      "lon": -75.73567280824672,
+      "houseNumber": "1491",
+      "road": "Merivale Rd",
+      "type": "address point/Subordinate",
+      "displayName": "1491 Merivale Rd, Nepean, Ottawa, Ontario",
+      "source": "ottawa"
+    },
     "tried": [
       {
         "query": "1491 Merivale Rd, Ottawa, Ontario, Canada",
@@ -1002,7 +1155,8 @@
           "houseNumber": null,
           "road": "Merivale Road",
           "type": "highway/secondary",
-          "displayName": "Merivale Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2E 7J8, Canada"
+          "displayName": "Merivale Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2E 7J8, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -1014,7 +1168,8 @@
           "houseNumber": null,
           "road": "Merivale Road",
           "type": "highway/secondary",
-          "displayName": "Merivale Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2E 5P3, Canada"
+          "displayName": "Merivale Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2E 5P3, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -1026,7 +1181,8 @@
           "houseNumber": null,
           "road": "Merivale Road",
           "type": "highway/secondary",
-          "displayName": "Merivale Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2E 7J8, Canada"
+          "displayName": "Merivale Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2E 7J8, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -1038,7 +1194,8 @@
           "houseNumber": null,
           "road": "Merivale Road",
           "type": "highway/secondary",
-          "displayName": "Merivale Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2E 7J8, Canada"
+          "displayName": "Merivale Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2E 7J8, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -1050,7 +1207,8 @@
           "houseNumber": null,
           "road": "Merivale Road",
           "type": "highway/secondary",
-          "displayName": "Merivale Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2E 7J8, Canada"
+          "displayName": "Merivale Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2E 7J8, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -1062,7 +1220,8 @@
           "houseNumber": null,
           "road": "Merivale Road",
           "type": "highway/secondary",
-          "displayName": "Merivale Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2E 5P3, Canada"
+          "displayName": "Merivale Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2E 5P3, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -1074,8 +1233,13 @@
           "houseNumber": null,
           "road": "Merivale Road",
           "type": "highway/secondary",
-          "displayName": "Merivale Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2E 5P3, Canada"
+          "displayName": "Merivale Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2E 5P3, Canada",
+          "source": "openstreetmap"
         }
+      },
+      {
+        "query": "ottawa: 1491 merivale road",
+        "date": "2026-12-16"
       }
     ]
   },
@@ -1086,7 +1250,8 @@
       "houseNumber": "1499",
       "road": "Merivale Road",
       "type": "amenity/restaurant",
-      "displayName": "Ng's Cuisine, 1499, Merivale Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2E 5P3, Canada"
+      "displayName": "Ng's Cuisine, 1499, Merivale Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2E 5P3, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -1102,7 +1267,8 @@
       "houseNumber": "15",
       "road": "Capella Court",
       "type": "building/commercial",
-      "displayName": "15, Capella Court, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2E 7Z6, Canada"
+      "displayName": "15, Capella Court, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2E 7Z6, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -1118,7 +1284,8 @@
       "houseNumber": "150",
       "road": "Katimavik Road",
       "type": "building/retail",
-      "displayName": "150, Katimavik Road, Katimavik, Kanata, Kanata South, Ottawa, Eastern Ontario, Ontario, K2K 2N2, Canada"
+      "displayName": "150, Katimavik Road, Katimavik, Kanata, Kanata South, Ottawa, Eastern Ontario, Ontario, K2K 2N2, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -1134,7 +1301,8 @@
       "houseNumber": "1516",
       "road": "Merivale Road",
       "type": "leisure/amusement_arcade",
-      "displayName": "Crazy Bear, 1516, Merivale Road, City View, College, Nepean, Ottawa, Eastern Ontario, Ontario, K2G 3J6, Canada"
+      "displayName": "Crazy Bear, 1516, Merivale Road, City View, College, Nepean, Ottawa, Eastern Ontario, Ontario, K2G 3J6, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -1150,7 +1318,8 @@
       "houseNumber": "1523",
       "road": "Stittsville Main Street",
       "type": "amenity/cafe",
-      "displayName": "Brews and Blues, 1523, Stittsville Main Street, Stittsville, Ottawa, Eastern Ontario, Ontario, K2S 1N4, Canada"
+      "displayName": "Brews and Blues, 1523, Stittsville Main Street, Stittsville, Ottawa, Eastern Ontario, Ontario, K2S 1N4, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -1166,7 +1335,8 @@
       "houseNumber": "154",
       "road": "Main Street",
       "type": "building/yes",
-      "displayName": "154, Main Street, Royal Road, Nashwaaksis, Fredericton, City of Fredericton, York County, New Brunswick, E3A 1C6, Canada"
+      "displayName": "154, Main Street, Royal Road, Nashwaaksis, Fredericton, City of Fredericton, York County, New Brunswick, E3A 1C6, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -1182,7 +1352,8 @@
       "houseNumber": "1545",
       "road": "Carling Avenue",
       "type": "building/commercial",
-      "displayName": "1545, Carling Avenue, Westboro, Kitchissippi, Ottawa, Eastern Ontario, Ontario, K1Z 8R9, Canada"
+      "displayName": "1545, Carling Avenue, Westboro, Kitchissippi, Ottawa, Eastern Ontario, Ontario, K1Z 8R9, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -1198,7 +1369,8 @@
       "houseNumber": "1549",
       "road": "Bank Street",
       "type": "amenity/fast_food",
-      "displayName": "Alnawaeer Sweets, 1549, Bank Street, Heron Park, Alta Vista, Ottawa, Eastern Ontario, Ontario, K1H 7Z6, Canada"
+      "displayName": "Alnawaeer Sweets, 1549, Bank Street, Heron Park, Alta Vista, Ottawa, Eastern Ontario, Ontario, K1H 7Z6, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -1214,7 +1386,8 @@
       "houseNumber": "1559",
       "road": "Bank Street",
       "type": "amenity/fast_food",
-      "displayName": "Yemen Gate, 1559, Bank Street, Heron Park, Alta Vista, Ottawa, Eastern Ontario, Ontario, K1H 7Z6, Canada"
+      "displayName": "Yemen Gate, 1559, Bank Street, Heron Park, Alta Vista, Ottawa, Eastern Ontario, Ontario, K1H 7Z6, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -1230,7 +1403,8 @@
       "houseNumber": "1563",
       "road": "Bank Street",
       "type": "amenity/fast_food",
-      "displayName": "Margo Express, 1563, Bank Street, Heron Park, Alta Vista, Ottawa, Eastern Ontario, Ontario, K1H 7Z6, Canada"
+      "displayName": "Margo Express, 1563, Bank Street, Heron Park, Alta Vista, Ottawa, Eastern Ontario, Ontario, K1H 7Z6, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -1246,7 +1420,8 @@
       "houseNumber": "1572",
       "road": "Michael Street",
       "type": "amenity/restaurant",
-      "displayName": "Cozy's Express, 1572, Michael Street, Alta Vista, Ottawa, Eastern Ontario, Ontario, K1B 3T3, Canada"
+      "displayName": "Cozy's Express, 1572, Michael Street, Alta Vista, Ottawa, Eastern Ontario, Ontario, K1B 3T3, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -1262,7 +1437,8 @@
       "houseNumber": "1574",
       "road": "Walkley Road",
       "type": "building/commercial",
-      "displayName": "Walkley Square, 1574, Walkley Road, South Keys, Gloucester-Southgate, Ottawa, Eastern Ontario, Ontario, K1V 2P6, Canada"
+      "displayName": "Walkley Square, 1574, Walkley Road, South Keys, Gloucester-Southgate, Ottawa, Eastern Ontario, Ontario, K1V 2P6, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -1278,7 +1454,8 @@
       "houseNumber": "1581",
       "road": "Bank Street",
       "type": "building/commercial",
-      "displayName": "1581, Bank Street, Ridgemont, Alta Vista, Ottawa, Eastern Ontario, Ontario, K1H 7Z6, Canada"
+      "displayName": "1581, Bank Street, Ridgemont, Alta Vista, Ottawa, Eastern Ontario, Ontario, K1H 7Z6, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -1294,7 +1471,8 @@
       "houseNumber": "1600",
       "road": "Merivale Road",
       "type": "building/retail",
-      "displayName": "1600, Merivale Road, College, Nepean, Ottawa, Eastern Ontario, Ontario, K2G 5J8, Canada"
+      "displayName": "1600, Merivale Road, College, Nepean, Ottawa, Eastern Ontario, Ontario, K2G 5J8, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -1310,7 +1488,8 @@
       "houseNumber": "1600",
       "road": "Walkley Road",
       "type": "amenity/fast_food",
-      "displayName": "Subtown, 1600, Walkley Road, South Keys, Gloucester-Southgate, Ottawa, Eastern Ontario, Ontario, K1V 2P6, Canada"
+      "displayName": "Subtown, 1600, Walkley Road, South Keys, Gloucester-Southgate, Ottawa, Eastern Ontario, Ontario, K1V 2P6, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -1320,7 +1499,15 @@
     ]
   },
   "1618 merivale road, ottawa": {
-    "result": null,
+    "result": {
+      "lat": 45.34739113705989,
+      "lon": -75.73245471681055,
+      "houseNumber": "1618",
+      "road": "Merivale Rd",
+      "type": "address point/Subordinate",
+      "displayName": "1618 Merivale Rd, Nepean, Ottawa, Ontario",
+      "source": "ottawa"
+    },
     "tried": [
       {
         "query": "1618 Merivale Rd, Ottawa, Ontario, Canada",
@@ -1331,7 +1518,8 @@
           "houseNumber": null,
           "road": "Merivale Road",
           "type": "highway/secondary",
-          "displayName": "Merivale Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2G 1G6, Canada"
+          "displayName": "Merivale Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2G 1G6, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -1343,7 +1531,8 @@
           "houseNumber": null,
           "road": "Merivale Road",
           "type": "highway/secondary",
-          "displayName": "Merivale Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2G 1G6, Canada"
+          "displayName": "Merivale Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2G 1G6, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -1355,7 +1544,8 @@
           "houseNumber": null,
           "road": "Merivale Road",
           "type": "highway/secondary",
-          "displayName": "Merivale Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2G 1G6, Canada"
+          "displayName": "Merivale Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2G 1G6, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -1367,7 +1557,8 @@
           "houseNumber": null,
           "road": "Merivale Road",
           "type": "highway/secondary",
-          "displayName": "Merivale Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2G 1G6, Canada"
+          "displayName": "Merivale Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2G 1G6, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -1379,7 +1570,8 @@
           "houseNumber": null,
           "road": "Merivale Road",
           "type": "highway/secondary",
-          "displayName": "Merivale Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2G 1G6, Canada"
+          "displayName": "Merivale Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2G 1G6, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -1391,7 +1583,8 @@
           "houseNumber": null,
           "road": "Merivale Road",
           "type": "highway/secondary",
-          "displayName": "Merivale Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2G 1G6, Canada"
+          "displayName": "Merivale Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2G 1G6, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -1403,8 +1596,13 @@
           "houseNumber": null,
           "road": "Merivale Road",
           "type": "highway/secondary",
-          "displayName": "Merivale Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2G 1G6, Canada"
+          "displayName": "Merivale Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2G 1G6, Canada",
+          "source": "openstreetmap"
         }
+      },
+      {
+        "query": "ottawa: 1618 merivale road",
+        "date": "2026-12-16"
       }
     ]
   },
@@ -1415,7 +1613,8 @@
       "houseNumber": "1638",
       "road": "Bank Street",
       "type": "amenity/restaurant",
-      "displayName": "Alhalabi Restaurant, 1638, Bank Street, Brookfield Gardens, Capital, Ottawa, Eastern Ontario, Ontario, K1V 6G1, Canada"
+      "displayName": "Alhalabi Restaurant, 1638, Bank Street, Brookfield Gardens, Capital, Ottawa, Eastern Ontario, Ontario, K1V 6G1, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -1431,7 +1630,8 @@
       "houseNumber": "1644",
       "road": "Bank Street",
       "type": "building/commercial",
-      "displayName": "1644, Bank Street, Brookfield Gardens, Capital, Ottawa, Eastern Ontario, Ontario, K1V 6G1, Canada"
+      "displayName": "1644, Bank Street, Brookfield Gardens, Capital, Ottawa, Eastern Ontario, Ontario, K1V 6G1, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -1447,7 +1647,8 @@
       "houseNumber": "1690",
       "road": "Montréal Road",
       "type": "amenity/restaurant",
-      "displayName": "King's Palace, 1690, Montréal Road, Rothwell Village, Gloucester, Beacon Hill-Cyrville, Ottawa, Eastern Ontario, Ontario, K1J 6N5, Canada"
+      "displayName": "King's Palace, 1690, Montréal Road, Rothwell Village, Gloucester, Beacon Hill-Cyrville, Ottawa, Eastern Ontario, Ontario, K1J 6N5, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -1463,7 +1664,8 @@
       "houseNumber": "1696",
       "road": "Carling Avenue",
       "type": "amenity/fast_food",
-      "displayName": "Pita Bell Kebab, 1696, Carling Avenue, McKellar Heights, Bay, Westboro, Ottawa, Eastern Ontario, Ontario, K2A 1C7, Canada"
+      "displayName": "Pita Bell Kebab, 1696, Carling Avenue, McKellar Heights, Bay, Westboro, Ottawa, Eastern Ontario, Ontario, K2A 1C7, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -1479,7 +1681,8 @@
       "houseNumber": "170",
       "road": "Urquhart Crescent",
       "type": "building/yes",
-      "displayName": "170, Urquhart Crescent, Lincoln Heights, Lincoln, Lincoln Parish, City of Fredericton, Sunbury County, New Brunswick, E3B 0E3, Canada"
+      "displayName": "170, Urquhart Crescent, Lincoln Heights, Lincoln, Lincoln Parish, City of Fredericton, Sunbury County, New Brunswick, E3B 0E3, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -1495,7 +1698,8 @@
       "houseNumber": "1711",
       "road": "St-Laurent Boulevard",
       "type": "shop/convenience",
-      "displayName": "Bienvenidos Latin Market, 1711, St-Laurent Boulevard, Alta Vista, Ottawa, Eastern Ontario, Ontario, K1G 3V4, Canada"
+      "displayName": "Bienvenidos Latin Market, 1711, St-Laurent Boulevard, Alta Vista, Ottawa, Eastern Ontario, Ontario, K1G 3V4, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -1511,7 +1715,8 @@
       "houseNumber": "1729",
       "road": "Bank Street",
       "type": "building/commercial",
-      "displayName": "1729, Bank Street, Brookfield Gardens, Alta Vista, Ottawa, Eastern Ontario, Ontario, K1V 7Z4, Canada"
+      "displayName": "1729, Bank Street, Brookfield Gardens, Alta Vista, Ottawa, Eastern Ontario, Ontario, K1V 7Z4, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -1527,7 +1732,8 @@
       "houseNumber": "174",
       "road": "Colonnade Road South",
       "type": "amenity/fast_food",
-      "displayName": "Noodle's Invitation, 174, Colonnade Road South, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2E 7J6, Canada"
+      "displayName": "Noodle's Invitation, 174, Colonnade Road South, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2E 7J6, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -1543,7 +1749,8 @@
       "houseNumber": "1766",
       "road": "Carling Avenue",
       "type": "amenity/restaurant",
-      "displayName": "Mr Khaman, 1766, Carling Avenue, McKellar Heights, Bay, Westboro, Ottawa, Eastern Ontario, Ontario, K2A 1C7, Canada"
+      "displayName": "Mr Khaman, 1766, Carling Avenue, McKellar Heights, Bay, Westboro, Ottawa, Eastern Ontario, Ontario, K2A 1C7, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -1559,7 +1766,8 @@
       "houseNumber": "178",
       "road": "Meadowlands Drive West",
       "type": "building/commercial",
-      "displayName": "178, Meadowlands Drive West, College, Nepean, Ottawa, Eastern Ontario, Ontario, K2G 2S3, Canada"
+      "displayName": "178, Meadowlands Drive West, College, Nepean, Ottawa, Eastern Ontario, Ontario, K2G 2S3, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -1575,7 +1783,8 @@
       "houseNumber": "182",
       "road": "Main Street",
       "type": "place/house",
-      "displayName": "182, Main Street, Royal Road, Nashwaaksis, Fredericton, City of Fredericton, York County, New Brunswick, E3A 1C6, Canada"
+      "displayName": "182, Main Street, Royal Road, Nashwaaksis, Fredericton, City of Fredericton, York County, New Brunswick, E3A 1C6, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -1591,7 +1800,8 @@
       "houseNumber": "1846",
       "road": "Carling Avenue",
       "type": "amenity/restaurant",
-      "displayName": "Everest Cuisine, 1846, Carling Avenue, McKellar Heights, Bay, Westboro, Ottawa, Eastern Ontario, Ontario, K2A 2M3, Canada"
+      "displayName": "Everest Cuisine, 1846, Carling Avenue, McKellar Heights, Bay, Westboro, Ottawa, Eastern Ontario, Ontario, K2A 2M3, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -1607,7 +1817,8 @@
       "houseNumber": "185",
       "road": "Rue Principale",
       "type": "amenity/bank",
-      "displayName": "Desjardins, 185, Rue Principale, Aylmer, Gatineau, Outaouais, Quebec, J9H 3N2, Canada"
+      "displayName": "Desjardins, 185, Rue Principale, Aylmer, Gatineau, Outaouais, Quebec, J9H 3N2, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -1619,7 +1830,8 @@
           "houseNumber": null,
           "road": "Principale Street",
           "type": "highway/secondary",
-          "displayName": "Principale Street, St. Albert, The Nation, Prescott and Russell Counties, Eastern Ontario, Ontario, K0E 0E5, Canada"
+          "displayName": "Principale Street, St. Albert, The Nation, Prescott and Russell Counties, Eastern Ontario, Ontario, K0E 0E5, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -1646,7 +1858,8 @@
           "houseNumber": null,
           "road": "Principale Street",
           "type": "highway/secondary",
-          "displayName": "Principale Street, St. Albert, The Nation, Prescott and Russell Counties, Eastern Ontario, Ontario, K0E 0E5, Canada"
+          "displayName": "Principale Street, St. Albert, The Nation, Prescott and Russell Counties, Eastern Ontario, Ontario, K0E 0E5, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -1667,7 +1880,8 @@
       "houseNumber": "1850",
       "road": "Lincoln Road",
       "type": "building/yes",
-      "displayName": "1850, Lincoln Road, Lincoln Heights, Lincoln, Lincoln Parish, City of Fredericton, Sunbury County, New Brunswick, E3B 8M7, Canada"
+      "displayName": "1850, Lincoln Road, Lincoln Heights, Lincoln, Lincoln Parish, City of Fredericton, Sunbury County, New Brunswick, E3B 8M7, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -1683,7 +1897,8 @@
       "houseNumber": "1884",
       "road": "Merivale Road",
       "type": "leisure/amusement_arcade",
-      "displayName": "Swinging Sticks, 1884, Merivale Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2G 1E6, Canada"
+      "displayName": "Swinging Sticks, 1884, Merivale Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2G 1E6, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -1699,7 +1914,8 @@
       "houseNumber": "1896",
       "road": "Prince Of Wales Drive",
       "type": "amenity/restaurant",
-      "displayName": "Broadway Bar&Grill, 1896, Prince Of Wales Drive, River, Ottawa, Eastern Ontario, Ontario, K2E 0B6, Canada"
+      "displayName": "Broadway Bar&Grill, 1896, Prince Of Wales Drive, River, Ottawa, Eastern Ontario, Ontario, K2E 0B6, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -1715,7 +1931,8 @@
       "houseNumber": "19",
       "road": "Grenfell Crescent",
       "type": "building/commercial",
-      "displayName": "19, Grenfell Crescent, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2G 1G6, Canada"
+      "displayName": "19, Grenfell Crescent, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2G 1G6, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -1731,7 +1948,8 @@
       "houseNumber": "1900",
       "road": "Innes Road",
       "type": "shop/houseware",
-      "displayName": "Chef's Depot, 1900, Innes Road, Gloucester, Beacon Hill-Cyrville, Ottawa, Eastern Ontario, Ontario, K1B 3R9, Canada"
+      "displayName": "Chef's Depot, 1900, Innes Road, Gloucester, Beacon Hill-Cyrville, Ottawa, Eastern Ontario, Ontario, K1B 3R9, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -1747,7 +1965,8 @@
       "houseNumber": "1940",
       "road": "Bank Street",
       "type": "building/commercial",
-      "displayName": "1940, Bank Street, Ellwood, River, Ottawa, Eastern Ontario, Ontario, K1V 8A3, Canada"
+      "displayName": "1940, Bank Street, Ellwood, River, Ottawa, Eastern Ontario, Ontario, K1V 8A3, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -1763,7 +1982,8 @@
       "houseNumber": "1950",
       "road": "Merivale Road",
       "type": "building/commercial",
-      "displayName": "1950, Merivale Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2G 1E9, Canada"
+      "displayName": "1950, Merivale Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2G 1E9, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -1779,7 +1999,8 @@
       "houseNumber": "2",
       "road": "Ullswater Drive",
       "type": "amenity/dentist",
-      "displayName": "Crystal Beach Dental, 2, Ullswater Drive, Rocky Point, Bay, Nepean, Ottawa, Eastern Ontario, Ontario, K2H 8G1, Canada"
+      "displayName": "Crystal Beach Dental, 2, Ullswater Drive, Rocky Point, Bay, Nepean, Ottawa, Eastern Ontario, Ontario, K2H 8G1, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -1795,7 +2016,8 @@
       "houseNumber": "200",
       "road": "Vanguard Drive",
       "type": "amenity/restaurant",
-      "displayName": "Li's Fusion, 200, Vanguard Drive, Avalon, Orléans South-Navan, Ottawa, Eastern Ontario, Ontario, K4A 4X4, Canada"
+      "displayName": "Li's Fusion, 200, Vanguard Drive, Avalon, Orléans South-Navan, Ottawa, Eastern Ontario, Ontario, K4A 4X4, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -1811,7 +2033,8 @@
       "houseNumber": "2003",
       "road": "St. Joseph Boulevard",
       "type": "building/commercial",
-      "displayName": "2003, St. Joseph Boulevard, Convent Glen South, Orléans, Orléans West-Innes, Ottawa, Eastern Ontario, Ontario, K1C 1E7, Canada"
+      "displayName": "2003, St. Joseph Boulevard, Convent Glen South, Orléans, Orléans West-Innes, Ottawa, Eastern Ontario, Ontario, K1C 1E7, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -1827,7 +2050,8 @@
       "houseNumber": "2012",
       "road": "Tenth Line Road",
       "type": "shop/swimming_pool",
-      "displayName": "Mermaid Pools and Hot Tubs, 2012, Tenth Line Road, Avalon, Orléans South-Navan, Ottawa, Eastern Ontario, Ontario, K4A 4X4, Canada"
+      "displayName": "Mermaid Pools and Hot Tubs, 2012, Tenth Line Road, Avalon, Orléans South-Navan, Ottawa, Eastern Ontario, Ontario, K4A 4X4, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -1843,7 +2067,8 @@
       "houseNumber": "2020",
       "road": "Lanthier Drive",
       "type": "shop/supermarket",
-      "displayName": "Bulk Barn, 2020, Lanthier Drive, Avalon, Orléans South-Navan, Ottawa, Eastern Ontario, Ontario, K4A 3V4, Canada"
+      "displayName": "Bulk Barn, 2020, Lanthier Drive, Avalon, Orléans South-Navan, Ottawa, Eastern Ontario, Ontario, K4A 3V4, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -1859,7 +2084,8 @@
       "houseNumber": "2130",
       "road": "Robertson Road",
       "type": "shop/bakery",
-      "displayName": "Lebanese Food Centre & Bakery, 2130, Robertson Road, Westcliffe Estates, College, Nepean, Ottawa, Eastern Ontario, Ontario, K2H 5Z2, Canada"
+      "displayName": "Lebanese Food Centre & Bakery, 2130, Robertson Road, Westcliffe Estates, College, Nepean, Ottawa, Eastern Ontario, Ontario, K2H 5Z2, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -1875,7 +2101,8 @@
       "houseNumber": "2136",
       "road": "St. Joseph Boulevard",
       "type": "amenity/restaurant",
-      "displayName": "Saigon Bistro, 2136, St. Joseph Boulevard, Chapel Hill North, Orléans, Orléans West-Innes, Ottawa, Eastern Ontario, Ontario, K1C 1E7, Canada"
+      "displayName": "Saigon Bistro, 2136, St. Joseph Boulevard, Chapel Hill North, Orléans, Orléans West-Innes, Ottawa, Eastern Ontario, Ontario, K1C 1E7, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -1891,7 +2118,8 @@
       "houseNumber": "2186 B",
       "road": "Lamira Street",
       "type": "shop/bakery",
-      "displayName": "Alsafi Bakery, 2186 B, Lamira Street, Billings Bridge, Alta Vista, Ottawa, Eastern Ontario, Ontario, K1H 8N1, Canada"
+      "displayName": "Alsafi Bakery, 2186 B, Lamira Street, Billings Bridge, Alta Vista, Ottawa, Eastern Ontario, Ontario, K1H 8N1, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -1907,7 +2135,8 @@
       "houseNumber": "2208",
       "road": "St. Joseph Boulevard",
       "type": "shop/beauty",
-      "displayName": "Deddee Fresh, 2208, St. Joseph Boulevard, Orléans Village - Châteauneuf, Orléans, Orléans West-Innes, Ottawa, Eastern Ontario, Ontario, K1C 1C3, Canada"
+      "displayName": "Deddee Fresh, 2208, St. Joseph Boulevard, Orléans Village - Châteauneuf, Orléans, Orléans West-Innes, Ottawa, Eastern Ontario, Ontario, K1C 1C3, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -1923,7 +2152,8 @@
       "houseNumber": "2241",
       "road": "St-Laurent Boulevard",
       "type": "amenity/fast_food",
-      "displayName": "Milano Pizzeria, 2241, St-Laurent Boulevard, Alta Vista, Ottawa, Eastern Ontario, Ontario, K1G 5L2, Canada"
+      "displayName": "Milano Pizzeria, 2241, St-Laurent Boulevard, Alta Vista, Ottawa, Eastern Ontario, Ontario, K1G 5L2, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -1939,7 +2169,8 @@
       "houseNumber": "2255",
       "road": "Carling Avenue",
       "type": "building/commercial",
-      "displayName": "2255, Carling Avenue, Woodpark, Bay, Ottawa, Eastern Ontario, Ontario, K2B 7G3, Canada"
+      "displayName": "2255, Carling Avenue, Woodpark, Bay, Ottawa, Eastern Ontario, Ontario, K2B 7G3, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -1955,7 +2186,8 @@
       "houseNumber": "2280",
       "road": "Carling Avenue",
       "type": "shop/deli",
-      "displayName": "Stolichni Deli, 2280, Carling Avenue, Bay, Ottawa, Eastern Ontario, Ontario, K2B 7G3, Canada"
+      "displayName": "Stolichni Deli, 2280, Carling Avenue, Bay, Ottawa, Eastern Ontario, Ontario, K2B 7G3, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -1971,7 +2203,8 @@
       "houseNumber": "2285",
       "road": "St-Laurent Boulevard",
       "type": "shop/car_repair",
-      "displayName": "New City Garage, 2285, St-Laurent Boulevard, Gloucester-Southgate, Ottawa, Eastern Ontario, Ontario, K1G 5L2, Canada"
+      "displayName": "New City Garage, 2285, St-Laurent Boulevard, Gloucester-Southgate, Ottawa, Eastern Ontario, Ontario, K1G 5L2, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -1987,7 +2220,8 @@
       "houseNumber": "2297",
       "road": "St. Joseph Boulevard",
       "type": "building/commercial",
-      "displayName": "2297, St. Joseph Boulevard, Convent Glen South, Orléans, Orléans West-Innes, Ottawa, Eastern Ontario, Ontario, K1C 1C3, Canada"
+      "displayName": "2297, St. Joseph Boulevard, Convent Glen South, Orléans, Orléans West-Innes, Ottawa, Eastern Ontario, Ontario, K1C 1C3, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -2003,7 +2237,8 @@
       "houseNumber": "232",
       "road": "Rookwood Avenue",
       "type": "club/sport",
-      "displayName": "Capital Winter Club, 232, Rookwood Avenue, Sunshine Gardens, Hill, Fredericton, City of Fredericton, York County, New Brunswick, E3B 2M2, Canada"
+      "displayName": "Capital Winter Club, 232, Rookwood Avenue, Sunshine Gardens, Hill, Fredericton, City of Fredericton, York County, New Brunswick, E3B 2M2, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -2019,7 +2254,8 @@
       "houseNumber": "2335",
       "road": "St-Laurent Boulevard",
       "type": "amenity/place_of_worship",
-      "displayName": "Ottawa Islamic Centre & Assalam Mosque, 2335, St-Laurent Boulevard, Gloucester-Southgate, Ottawa, Eastern Ontario, Ontario, K1G 5L2, Canada"
+      "displayName": "Ottawa Islamic Centre & Assalam Mosque, 2335, St-Laurent Boulevard, Gloucester-Southgate, Ottawa, Eastern Ontario, Ontario, K1G 5L2, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -2035,7 +2271,8 @@
       "houseNumber": "2350",
       "road": "Stevenage Drive",
       "type": "building/industrial",
-      "displayName": "2350, Stevenage Drive, Hunt Club Park, Gloucester-Southgate, Ottawa, Eastern Ontario, Ontario, K1G 3W3, Canada"
+      "displayName": "2350, Stevenage Drive, Hunt Club Park, Gloucester-Southgate, Ottawa, Eastern Ontario, Ontario, K1G 3W3, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -2051,7 +2288,8 @@
       "houseNumber": "2401",
       "road": "Bank Street",
       "type": "building/commercial",
-      "displayName": "2401, Bank Street, South Keys, Gloucester-Southgate, Ottawa, Eastern Ontario, Ontario, K1V 8S1, Canada"
+      "displayName": "2401, Bank Street, South Keys, Gloucester-Southgate, Ottawa, Eastern Ontario, Ontario, K1V 8S1, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -2067,7 +2305,8 @@
       "houseNumber": "2430",
       "road": "Bank Street",
       "type": "amenity/clinic",
-      "displayName": "Southbank Medical Centre, 2430, Bank Street, South Keys, Gloucester-Southgate, Ottawa, Eastern Ontario, Ontario, K1V 8S1, Canada"
+      "displayName": "Southbank Medical Centre, 2430, Bank Street, South Keys, Gloucester-Southgate, Ottawa, Eastern Ontario, Ontario, K1V 8S1, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -2083,7 +2322,8 @@
       "houseNumber": "2446",
       "road": "Bank Street",
       "type": "shop/greengrocer",
-      "displayName": "Produce Depot, 2446, Bank Street, South Keys, Gloucester-Southgate, Ottawa, Eastern Ontario, Ontario, K1V 1A4, Canada"
+      "displayName": "Produce Depot, 2446, Bank Street, South Keys, Gloucester-Southgate, Ottawa, Eastern Ontario, Ontario, K1V 1A4, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -2099,7 +2339,8 @@
       "houseNumber": "2450",
       "road": "Lancaster Road",
       "type": "building/commercial",
-      "displayName": "2450, Lancaster Road, Sheffield Glen, Alta Vista, Ottawa, Eastern Ontario, Ontario, K1G 3P8, Canada"
+      "displayName": "2450, Lancaster Road, Sheffield Glen, Alta Vista, Ottawa, Eastern Ontario, Ontario, K1G 3P8, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -2115,7 +2356,8 @@
       "houseNumber": "25",
       "road": "Hubbard Road",
       "type": "building/yes",
-      "displayName": "25, Hubbard Road, Southwood Park, Fredericton, City of Fredericton, York County, New Brunswick, E3B 5N6, Canada"
+      "displayName": "25, Hubbard Road, Southwood Park, Fredericton, City of Fredericton, York County, New Brunswick, E3B 5N6, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -2131,7 +2373,8 @@
       "houseNumber": "2544",
       "road": "Bank Street",
       "type": "building/commercial",
-      "displayName": "2544, Bank Street, South Keys, Gloucester-Southgate, Ottawa, Eastern Ontario, Ontario, K1T 1M8, Canada"
+      "displayName": "2544, Bank Street, South Keys, Gloucester-Southgate, Ottawa, Eastern Ontario, Ontario, K1T 1M8, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -2147,7 +2390,8 @@
       "houseNumber": "2590",
       "road": "Carp Road",
       "type": "building/yes",
-      "displayName": "2590, Carp Road, West Carleton-March, Ottawa, Eastern Ontario, Ontario, K2T 0N2, Canada"
+      "displayName": "2590, Carp Road, West Carleton-March, Ottawa, Eastern Ontario, Ontario, K2T 0N2, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -2163,7 +2407,8 @@
       "houseNumber": "261",
       "road": "Centrepointe Drive",
       "type": "amenity/veterinary",
-      "displayName": "Centrepointe Animal Hospital, 261, Centrepointe Drive, Centrepointe, College, Nepean, Ottawa, Eastern Ontario, Ontario, K2G 6E8, Canada"
+      "displayName": "Centrepointe Animal Hospital, 261, Centrepointe Drive, Centrepointe, College, Nepean, Ottawa, Eastern Ontario, Ontario, K2G 6E8, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -2179,7 +2424,8 @@
       "houseNumber": "2662",
       "road": "Innes Road",
       "type": "amenity/fast_food",
-      "displayName": "Sushi 29, 2662, Innes Road, Blackburn Hamlet, Orléans West-Innes, Ottawa, Eastern Ontario, Ontario, K1B 3J7, Canada"
+      "displayName": "Sushi 29, 2662, Innes Road, Blackburn Hamlet, Orléans West-Innes, Ottawa, Eastern Ontario, Ontario, K1B 3J7, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -2195,7 +2441,8 @@
       "houseNumber": "2730",
       "road": "Iris Street",
       "type": "amenity/fast_food",
-      "displayName": "Supreme Kabob House, 2730, Iris Street, College, Ottawa, Eastern Ontario, Ontario, K2C 1E6, Canada"
+      "displayName": "Supreme Kabob House, 2730, Iris Street, College, Ottawa, Eastern Ontario, Ontario, K2C 1E6, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -2211,7 +2458,8 @@
       "houseNumber": "2786",
       "road": "Lancaster Road",
       "type": "shop/cannabis",
-      "displayName": "Pakalolo Cannabis, 2786, Lancaster Road, Alta Vista, Ottawa, Eastern Ontario, Ontario, K1B 4Z4, Canada"
+      "displayName": "Pakalolo Cannabis, 2786, Lancaster Road, Alta Vista, Ottawa, Eastern Ontario, Ontario, K1B 4Z4, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -2227,7 +2475,8 @@
       "houseNumber": "287",
       "road": "Queen Mary Street",
       "type": "amenity/fast_food",
-      "displayName": "Soleil des Iles, 287, Queen Mary Street, Overbrook, Rideau-Rockcliffe, Ottawa, Eastern Ontario, Ontario, K1J 9L9, Canada"
+      "displayName": "Soleil des Iles, 287, Queen Mary Street, Overbrook, Rideau-Rockcliffe, Ottawa, Eastern Ontario, Ontario, K1J 9L9, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -2243,7 +2492,8 @@
       "houseNumber": "2900",
       "road": "Gibford Drive",
       "type": "amenity/doctors",
-      "displayName": "Dr. Khaled Mahmoud Dahche, 2900, Gibford Drive, South Keys, Gloucester-Southgate, Ottawa, Eastern Ontario, Ontario, K1V 2L9, Canada"
+      "displayName": "Dr. Khaled Mahmoud Dahche, 2900, Gibford Drive, South Keys, Gloucester-Southgate, Ottawa, Eastern Ontario, Ontario, K1V 2L9, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -2259,7 +2509,8 @@
       "houseNumber": "2916",
       "road": "Carling Avenue",
       "type": "amenity/fast_food",
-      "displayName": "Grab N' Eat, 2916, Carling Avenue, Fairfield Heights, Bay, Ottawa, Eastern Ontario, Ontario, K2B 6G2, Canada"
+      "displayName": "Grab N' Eat, 2916, Carling Avenue, Fairfield Heights, Bay, Ottawa, Eastern Ontario, Ontario, K2B 6G2, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -2275,7 +2526,8 @@
       "houseNumber": "2924",
       "road": "Carling Avenue",
       "type": "amenity/restaurant",
-      "displayName": "Thilaks, 2924, Carling Avenue, Fairfield Heights, Bay, Ottawa, Eastern Ontario, Ontario, K2B 7K1, Canada"
+      "displayName": "Thilaks, 2924, Carling Avenue, Fairfield Heights, Bay, Ottawa, Eastern Ontario, Ontario, K2B 7K1, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -2291,7 +2543,8 @@
       "houseNumber": "301",
       "road": "Main Street",
       "type": "leisure/bowling_alley",
-      "displayName": "The Drome, 301, Main Street, Saint Mary's Ferry Landing, North Devon, Nashwaaksis, Fredericton, City of Fredericton, York County, New Brunswick, E3A 8G2, Canada"
+      "displayName": "The Drome, 301, Main Street, Saint Mary's Ferry Landing, North Devon, Nashwaaksis, Fredericton, City of Fredericton, York County, New Brunswick, E3A 8G2, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -2307,7 +2560,8 @@
       "houseNumber": "3059",
       "road": "Carling Avenue",
       "type": "building/retail",
-      "displayName": "3059, Carling Avenue, Fairfield Heights, Bay, Ottawa, Eastern Ontario, Ontario, K2B 7K4, Canada"
+      "displayName": "3059, Carling Avenue, Fairfield Heights, Bay, Ottawa, Eastern Ontario, Ontario, K2B 7K4, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -2323,7 +2577,8 @@
       "houseNumber": "3098",
       "road": "Carling Avenue",
       "type": "building/retail",
-      "displayName": "LifeLabs, 3098, Carling Avenue, Fairfield Heights, Bay, Nepean, Ottawa, Eastern Ontario, Ontario, K2B 7K2, Canada"
+      "displayName": "LifeLabs, 3098, Carling Avenue, Fairfield Heights, Bay, Nepean, Ottawa, Eastern Ontario, Ontario, K2B 7K2, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -2339,7 +2594,8 @@
       "houseNumber": "3136",
       "road": "Woodstock Road",
       "type": "tourism/motel",
-      "displayName": "Silverwood Motel, 3136, Woodstock Road, Silverwood, Fredericton, City of Fredericton, York County, New Brunswick, E3G 7V5, Canada"
+      "displayName": "Silverwood Motel, 3136, Woodstock Road, Silverwood, Fredericton, City of Fredericton, York County, New Brunswick, E3G 7V5, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -2355,7 +2611,8 @@
       "houseNumber": "319",
       "road": "St-Laurent Boulevard",
       "type": "amenity/restaurant",
-      "displayName": "Idriss Mediterranean Restaurant, 319, St-Laurent Boulevard, Rideau-Rockcliffe, Ottawa, Eastern Ontario, Ontario, K1K 4J6, Canada"
+      "displayName": "Idriss Mediterranean Restaurant, 319, St-Laurent Boulevard, Rideau-Rockcliffe, Ottawa, Eastern Ontario, Ontario, K1K 4J6, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -2371,7 +2628,8 @@
       "houseNumber": "329",
       "road": "March Road",
       "type": "building/retail",
-      "displayName": "329, March Road, Kanata, Kanata North, Ottawa, Eastern Ontario, Ontario, K2K 2E1, Canada"
+      "displayName": "329, March Road, Kanata, Kanata North, Ottawa, Eastern Ontario, Ontario, K2K 2E1, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -2387,7 +2645,8 @@
       "houseNumber": "332",
       "road": "Boulevard Gréber",
       "type": "building/retail",
-      "displayName": "332, Boulevard Gréber, Gatineau, Outaouais, Quebec, J8T 8H4, Canada"
+      "displayName": "332, Boulevard Gréber, Gatineau, Outaouais, Quebec, J8T 8H4, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -2403,7 +2662,8 @@
       "houseNumber": "34",
       "road": "Highbury Park Drive",
       "type": "building/retail",
-      "displayName": "34, Highbury Park Drive, Barrhaven East, Nepean, Ottawa, Eastern Ontario, Ontario, K2J 5V7, Canada"
+      "displayName": "34, Highbury Park Drive, Barrhaven East, Nepean, Ottawa, Eastern Ontario, Ontario, K2J 5V7, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -2413,7 +2673,15 @@
     ]
   },
   "361 smythe street, fredericton": {
-    "result": null,
+    "result": {
+      "lat": 45.96042846036142,
+      "lon": -66.65494012888729,
+      "houseNumber": "361",
+      "road": "SMYTHE Street",
+      "type": "civic address/Parcel",
+      "displayName": "361 SMYTHE Street, Fredericton, New Brunswick",
+      "source": "new-brunswick"
+    },
     "tried": [
       {
         "query": "361 Smythe St, Fredericton, New Brunswick, E3B 4Y9",
@@ -2424,7 +2692,8 @@
           "houseNumber": null,
           "road": "Smythe Street",
           "type": "highway/secondary",
-          "displayName": "Smythe Street, Rabbit Town, Sunshine Gardens, Hill, Fredericton, City of Fredericton, York County, New Brunswick, E3B 3E6, Canada"
+          "displayName": "Smythe Street, Rabbit Town, Sunshine Gardens, Hill, Fredericton, City of Fredericton, York County, New Brunswick, E3B 3E6, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -2436,7 +2705,8 @@
           "houseNumber": null,
           "road": "Smythe Street",
           "type": "highway/secondary",
-          "displayName": "Smythe Street, Willingdon, Sunshine Gardens, Town Plat, Fredericton, City of Fredericton, York County, New Brunswick, E3B 1G5, Canada"
+          "displayName": "Smythe Street, Willingdon, Sunshine Gardens, Town Plat, Fredericton, City of Fredericton, York County, New Brunswick, E3B 1G5, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -2448,7 +2718,8 @@
           "houseNumber": null,
           "road": "Smythe Street",
           "type": "highway/secondary",
-          "displayName": "Smythe Street, Willingdon, Sunshine Gardens, Town Plat, Fredericton, City of Fredericton, York County, New Brunswick, E3B 1G5, Canada"
+          "displayName": "Smythe Street, Willingdon, Sunshine Gardens, Town Plat, Fredericton, City of Fredericton, York County, New Brunswick, E3B 1G5, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -2460,7 +2731,8 @@
           "houseNumber": null,
           "road": "Smythe Street",
           "type": "highway/secondary",
-          "displayName": "Smythe Street, Willingdon, Sunshine Gardens, Town Plat, Fredericton, City of Fredericton, York County, New Brunswick, E3B 1G5, Canada"
+          "displayName": "Smythe Street, Willingdon, Sunshine Gardens, Town Plat, Fredericton, City of Fredericton, York County, New Brunswick, E3B 1G5, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -2472,7 +2744,8 @@
           "houseNumber": null,
           "road": "Smythe Street",
           "type": "highway/secondary",
-          "displayName": "Smythe Street, Rabbit Town, Sunshine Gardens, Hill, Fredericton, City of Fredericton, York County, New Brunswick, E3B 3E6, Canada"
+          "displayName": "Smythe Street, Rabbit Town, Sunshine Gardens, Hill, Fredericton, City of Fredericton, York County, New Brunswick, E3B 3E6, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -2484,7 +2757,8 @@
           "houseNumber": null,
           "road": "Smythe Street",
           "type": "highway/secondary",
-          "displayName": "Smythe Street, Rabbit Town, Sunshine Gardens, Hill, Fredericton, City of Fredericton, York County, New Brunswick, E3B 3E6, Canada"
+          "displayName": "Smythe Street, Rabbit Town, Sunshine Gardens, Hill, Fredericton, City of Fredericton, York County, New Brunswick, E3B 3E6, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -2496,7 +2770,8 @@
           "houseNumber": null,
           "road": "Smythe Street",
           "type": "highway/secondary",
-          "displayName": "Smythe Street, Willingdon, Sunshine Gardens, Town Plat, Fredericton, City of Fredericton, York County, New Brunswick, E3B 1G5, Canada"
+          "displayName": "Smythe Street, Willingdon, Sunshine Gardens, Town Plat, Fredericton, City of Fredericton, York County, New Brunswick, E3B 1G5, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -2508,8 +2783,13 @@
           "houseNumber": null,
           "road": "Smythe Street",
           "type": "highway/secondary",
-          "displayName": "Smythe Street, Willingdon, Sunshine Gardens, Town Plat, Fredericton, City of Fredericton, York County, New Brunswick, E3B 1G5, Canada"
+          "displayName": "Smythe Street, Willingdon, Sunshine Gardens, Town Plat, Fredericton, City of Fredericton, York County, New Brunswick, E3B 1G5, Canada",
+          "source": "openstreetmap"
         }
+      },
+      {
+        "query": "new-brunswick: 361 smythe street",
+        "date": "2026-12-16"
       }
     ]
   },
@@ -2520,7 +2800,8 @@
       "houseNumber": "3625",
       "road": "Rivergate Way",
       "type": "amenity/restaurant",
-      "displayName": "Vittoria Trattoria, 3625, Rivergate Way, River, Ottawa, Eastern Ontario, Ontario, K1V 1Z9, Canada"
+      "displayName": "Vittoria Trattoria, 3625, Rivergate Way, River, Ottawa, Eastern Ontario, Ontario, K1V 1Z9, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -2536,7 +2817,8 @@
       "houseNumber": "368",
       "road": "Forest Hill Road",
       "type": "building/university",
-      "displayName": "Rigby Hall, 368, Forest Hill Road, Forest Hill, Skyline Acres, Fredericton, City of Fredericton, York County, New Brunswick, E3B 2A4, Canada"
+      "displayName": "Rigby Hall, 368, Forest Hill Road, Forest Hill, Skyline Acres, Fredericton, City of Fredericton, York County, New Brunswick, E3B 2A4, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -2552,7 +2834,8 @@
       "houseNumber": "38",
       "road": "Main Street",
       "type": "building/yes",
-      "displayName": "38, Main Street, Royal Road, Nashwaaksis, Fredericton, City of Fredericton, York County, New Brunswick, E3A 1B8, Canada"
+      "displayName": "38, Main Street, Royal Road, Nashwaaksis, Fredericton, City of Fredericton, York County, New Brunswick, E3A 1B8, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -2568,7 +2851,8 @@
       "houseNumber": "385",
       "road": "Wilsey Road",
       "type": "building/yes",
-      "displayName": "Bates Building, 385, Wilsey Road, Southwood Park, Fredericton, City of Fredericton, York County, New Brunswick, E3B 5N6, Canada"
+      "displayName": "Bates Building, 385, Wilsey Road, Southwood Park, Fredericton, City of Fredericton, York County, New Brunswick, E3B 5N6, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -2584,7 +2868,8 @@
       "houseNumber": "407",
       "road": "Laurier Avenue West",
       "type": "amenity/food_court",
-      "displayName": "Minto Place Food Court, 407, Laurier Avenue West, Centretown, Somerset, Ottawa, Eastern Ontario, Ontario, K1R 5C1, Canada"
+      "displayName": "Minto Place Food Court, 407, Laurier Avenue West, Centretown, Somerset, Ottawa, Eastern Ontario, Ontario, K1R 5C1, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -2600,7 +2885,8 @@
       "houseNumber": "440",
       "road": "Kimble Drive",
       "type": "building/retail",
-      "displayName": "440, Kimble Drive, Dunn's Crossing, Forest Hill, Southwood Park, Fredericton, City of Fredericton, York County, New Brunswick, E3B 6X5, Canada"
+      "displayName": "440, Kimble Drive, Dunn's Crossing, Forest Hill, Southwood Park, Fredericton, City of Fredericton, York County, New Brunswick, E3B 6X5, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -2616,7 +2902,8 @@
       "houseNumber": "440",
       "road": "York Street",
       "type": "healthcare/counselling",
-      "displayName": "Sherry Law Consulting, 440, York Street, Railyards, Town Plat, Fredericton, City of Fredericton, York County, New Brunswick, E3B 1X4, Canada"
+      "displayName": "Sherry Law Consulting, 440, York Street, Railyards, Town Plat, Fredericton, City of Fredericton, York County, New Brunswick, E3B 1X4, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -2632,7 +2919,8 @@
       "houseNumber": "471",
       "road": "Terry Fox Drive",
       "type": "building/retail",
-      "displayName": "471, Terry Fox Drive, Kanata, Kanata North, Ottawa, Eastern Ontario, Ontario, K2T 0A4, Canada"
+      "displayName": "471, Terry Fox Drive, Kanata, Kanata North, Ottawa, Eastern Ontario, Ontario, K2T 0A4, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -2648,7 +2936,8 @@
       "houseNumber": "474",
       "road": "Hazeldean Road",
       "type": "amenity/kindergarten",
-      "displayName": "The PlaySpace, 474, Hazeldean Road, Kanata, Kanata South, Ottawa, Eastern Ontario, Ontario, K2L 4E5, Canada"
+      "displayName": "The PlaySpace, 474, Hazeldean Road, Kanata, Kanata South, Ottawa, Eastern Ontario, Ontario, K2L 4E5, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -2664,7 +2953,8 @@
       "houseNumber": "500",
       "road": "Terminal Avenue",
       "type": "shop/department_store",
-      "displayName": "Winners, 500, Terminal Avenue, Eastway Gardens, Alta Vista, Ottawa, Eastern Ontario, Ontario, K1G 0Z3, Canada"
+      "displayName": "Winners, 500, Terminal Avenue, Eastway Gardens, Alta Vista, Ottawa, Eastern Ontario, Ontario, K1G 0Z3, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -2680,7 +2970,8 @@
       "houseNumber": "502-504",
       "road": "Forest Hill Road",
       "type": "building/yes",
-      "displayName": "502-504, Forest Hill Road, Dunn's Crossing, Forest Hill, Skyline Acres, Fredericton, City of Fredericton, York County, New Brunswick, E3B 4K9, Canada"
+      "displayName": "502-504, Forest Hill Road, Dunn's Crossing, Forest Hill, Skyline Acres, Fredericton, City of Fredericton, York County, New Brunswick, E3B 4K9, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -2696,7 +2987,8 @@
           "houseNumber": "502-504",
           "road": "Forest Hill Road",
           "type": "building/yes",
-          "displayName": "502-504, Forest Hill Road, Dunn's Crossing, Forest Hill, Skyline Acres, Fredericton, City of Fredericton, York County, New Brunswick, E3B 4K9, Canada"
+          "displayName": "502-504, Forest Hill Road, Dunn's Crossing, Forest Hill, Skyline Acres, Fredericton, City of Fredericton, York County, New Brunswick, E3B 4K9, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -2708,7 +3000,8 @@
           "houseNumber": "502-504",
           "road": "Forest Hill Road",
           "type": "building/yes",
-          "displayName": "502-504, Forest Hill Road, Dunn's Crossing, Forest Hill, Skyline Acres, Fredericton, City of Fredericton, York County, New Brunswick, E3B 4K9, Canada"
+          "displayName": "502-504, Forest Hill Road, Dunn's Crossing, Forest Hill, Skyline Acres, Fredericton, City of Fredericton, York County, New Brunswick, E3B 4K9, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -2720,7 +3013,8 @@
           "houseNumber": "502-504",
           "road": "Forest Hill Road",
           "type": "building/yes",
-          "displayName": "502-504, Forest Hill Road, Dunn's Crossing, Forest Hill, Skyline Acres, Fredericton, City of Fredericton, York County, New Brunswick, E3B 4K9, Canada"
+          "displayName": "502-504, Forest Hill Road, Dunn's Crossing, Forest Hill, Skyline Acres, Fredericton, City of Fredericton, York County, New Brunswick, E3B 4K9, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -2732,13 +3026,22 @@
           "houseNumber": "502-504",
           "road": "Forest Hill Road",
           "type": "building/yes",
-          "displayName": "502-504, Forest Hill Road, Dunn's Crossing, Forest Hill, Skyline Acres, Fredericton, City of Fredericton, York County, New Brunswick, E3B 4K9, Canada"
+          "displayName": "502-504, Forest Hill Road, Dunn's Crossing, Forest Hill, Skyline Acres, Fredericton, City of Fredericton, York County, New Brunswick, E3B 4K9, Canada",
+          "source": "openstreetmap"
         }
       }
     ]
   },
   "5031 bank street, ottawa": {
-    "result": null,
+    "result": {
+      "lat": 45.297376938804724,
+      "lon": -75.57974487975632,
+      "houseNumber": "5031",
+      "road": "Bank St",
+      "type": "address point/Subordinate",
+      "displayName": "5031 Bank St, Gloucester, Ottawa, Ontario",
+      "source": "ottawa"
+    },
     "tried": [
       {
         "query": "5031 Bank St, Ottawa, Ontario, Canada",
@@ -2749,7 +3052,8 @@
           "houseNumber": null,
           "road": "Bank Street",
           "type": "highway/primary",
-          "displayName": "Bank Street, Old Ottawa South, Capital, Ottawa, Eastern Ontario, Ontario, K1H 7X5, Canada"
+          "displayName": "Bank Street, Old Ottawa South, Capital, Ottawa, Eastern Ontario, Ontario, K1H 7X5, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -2761,7 +3065,8 @@
           "houseNumber": null,
           "road": "Bank Street",
           "type": "highway/primary",
-          "displayName": "Bank Street, South Gloucester, Osgoode, Ottawa, Eastern Ontario, Ontario, K1X 1G8, Canada"
+          "displayName": "Bank Street, South Gloucester, Osgoode, Ottawa, Eastern Ontario, Ontario, K1X 1G8, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -2773,7 +3078,8 @@
           "houseNumber": null,
           "road": "Bank Street",
           "type": "highway/primary",
-          "displayName": "Bank Street, Old Ottawa South, Capital, Ottawa, Eastern Ontario, Ontario, K1H 7X5, Canada"
+          "displayName": "Bank Street, Old Ottawa South, Capital, Ottawa, Eastern Ontario, Ontario, K1H 7X5, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -2785,7 +3091,8 @@
           "houseNumber": null,
           "road": "Bank Street",
           "type": "highway/primary",
-          "displayName": "Bank Street, Leitrim, Gloucester-Southgate, Ottawa, Eastern Ontario, Ontario, K1T 3W5, Canada"
+          "displayName": "Bank Street, Leitrim, Gloucester-Southgate, Ottawa, Eastern Ontario, Ontario, K1T 3W5, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -2797,7 +3104,8 @@
           "houseNumber": null,
           "road": "Bank Street",
           "type": "highway/primary",
-          "displayName": "Bank Street, Old Ottawa South, Capital, Ottawa, Eastern Ontario, Ontario, K1H 7X5, Canada"
+          "displayName": "Bank Street, Old Ottawa South, Capital, Ottawa, Eastern Ontario, Ontario, K1H 7X5, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -2809,7 +3117,8 @@
           "houseNumber": null,
           "road": "Bank Street",
           "type": "highway/primary",
-          "displayName": "Bank Street, South Gloucester, Osgoode, Ottawa, Eastern Ontario, Ontario, K1X 1G8, Canada"
+          "displayName": "Bank Street, South Gloucester, Osgoode, Ottawa, Eastern Ontario, Ontario, K1X 1G8, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -2821,8 +3130,13 @@
           "houseNumber": null,
           "road": "Bank Street",
           "type": "highway/primary",
-          "displayName": "Bank Street, Leitrim, Gloucester-Southgate, Ottawa, Eastern Ontario, Ontario, K1T 3W5, Canada"
+          "displayName": "Bank Street, Leitrim, Gloucester-Southgate, Ottawa, Eastern Ontario, Ontario, K1T 3W5, Canada",
+          "source": "openstreetmap"
         }
+      },
+      {
+        "query": "ottawa: 5031 bank street",
+        "date": "2026-12-16"
       }
     ]
   },
@@ -2833,7 +3147,8 @@
       "houseNumber": "510",
       "road": "Brookside Drive",
       "type": "building/yes",
-      "displayName": "510, Brookside Drive, West Hills Plaza, Fulton Heights, Brookside West, Fredericton, City of Fredericton, York County, New Brunswick, E3G 8V1, Canada"
+      "displayName": "510, Brookside Drive, West Hills Plaza, Fulton Heights, Brookside West, Fredericton, City of Fredericton, York County, New Brunswick, E3G 8V1, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -2843,7 +3158,15 @@
     ]
   },
   "5104 kanata avenue, ottawa": {
-    "result": null,
+    "result": {
+      "lat": 45.323218884260655,
+      "lon": -75.9259056142818,
+      "houseNumber": "5104",
+      "road": "Kanata Ave",
+      "type": "address point/Subordinate",
+      "displayName": "5104 Kanata Ave, Kanata, Ottawa, Ontario",
+      "source": "ottawa"
+    },
     "tried": [
       {
         "query": "5104 Kanata Ave, Ottawa, Ontario, Canada",
@@ -2854,7 +3177,8 @@
           "houseNumber": null,
           "road": "Kanata Avenue",
           "type": "highway/tertiary",
-          "displayName": "Kanata Avenue, Kanata, Kanata North, Ottawa, Eastern Ontario, Ontario, K2T 0A4, Canada"
+          "displayName": "Kanata Avenue, Kanata, Kanata North, Ottawa, Eastern Ontario, Ontario, K2T 0A4, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -2866,7 +3190,8 @@
           "houseNumber": null,
           "road": "Kanata Avenue",
           "type": "highway/secondary",
-          "displayName": "Kanata Avenue, Kanata, Kanata North, Ottawa, Eastern Ontario, Ontario, K2T 1H6, Canada"
+          "displayName": "Kanata Avenue, Kanata, Kanata North, Ottawa, Eastern Ontario, Ontario, K2T 1H6, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -2878,7 +3203,8 @@
           "houseNumber": null,
           "road": "Kanata Avenue",
           "type": "highway/tertiary",
-          "displayName": "Kanata Avenue, Kanata, Kanata North, Ottawa, Eastern Ontario, Ontario, K2T 0A3, Canada"
+          "displayName": "Kanata Avenue, Kanata, Kanata North, Ottawa, Eastern Ontario, Ontario, K2T 0A3, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -2890,7 +3216,8 @@
           "houseNumber": null,
           "road": "Kanata Avenue",
           "type": "highway/tertiary",
-          "displayName": "Kanata Avenue, Kanata, Kanata North, Ottawa, Eastern Ontario, Ontario, K2T 0A3, Canada"
+          "displayName": "Kanata Avenue, Kanata, Kanata North, Ottawa, Eastern Ontario, Ontario, K2T 0A3, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -2902,7 +3229,8 @@
           "houseNumber": null,
           "road": "Kanata Avenue",
           "type": "highway/secondary",
-          "displayName": "Kanata Avenue, Kanata, Kanata North, Ottawa, Eastern Ontario, Ontario, K2T 1B9, Canada"
+          "displayName": "Kanata Avenue, Kanata, Kanata North, Ottawa, Eastern Ontario, Ontario, K2T 1B9, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -2914,7 +3242,8 @@
           "houseNumber": null,
           "road": "Kanata Avenue",
           "type": "highway/tertiary",
-          "displayName": "Kanata Avenue, Kanata, Kanata North, Ottawa, Eastern Ontario, Ontario, K2T 0A4, Canada"
+          "displayName": "Kanata Avenue, Kanata, Kanata North, Ottawa, Eastern Ontario, Ontario, K2T 0A4, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -2926,8 +3255,13 @@
           "houseNumber": null,
           "road": "Kanata Avenue",
           "type": "highway/secondary",
-          "displayName": "Kanata Avenue, Kanata, Kanata North, Ottawa, Eastern Ontario, Ontario, K2T 1H6, Canada"
+          "displayName": "Kanata Avenue, Kanata, Kanata North, Ottawa, Eastern Ontario, Ontario, K2T 1H6, Canada",
+          "source": "openstreetmap"
         }
+      },
+      {
+        "query": "ottawa: 5104 kanata avenue",
+        "date": "2026-12-16"
       }
     ]
   },
@@ -2938,7 +3272,8 @@
       "houseNumber": "52",
       "road": "Antares Drive",
       "type": "building/commercial",
-      "displayName": "Antares Plaza, 52, Antares Drive, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2E 7V2, Canada"
+      "displayName": "Antares Plaza, 52, Antares Drive, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2E 7V2, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -2954,7 +3289,8 @@
       "houseNumber": "5556",
       "road": "Manotick Main Street",
       "type": "building/yes",
-      "displayName": "5556, Manotick Main Street, Manotick, Rideau-Jock, Ottawa, Eastern Ontario, Ontario, K4M 1A3, Canada"
+      "displayName": "5556, Manotick Main Street, Manotick, Rideau-Jock, Ottawa, Eastern Ontario, Ontario, K4M 1A3, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -2970,7 +3306,8 @@
       "houseNumber": "575",
       "road": "Gladstone Avenue",
       "type": "amenity/restaurant",
-      "displayName": "Delina's, 575, Gladstone Avenue, Chinatown, Centretown, Somerset, Ottawa, Eastern Ontario, Ontario, K1R 5P2, Canada"
+      "displayName": "Delina's, 575, Gladstone Avenue, Chinatown, Centretown, Somerset, Ottawa, Eastern Ontario, Ontario, K1R 5P2, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -2986,7 +3323,8 @@
       "houseNumber": "5754",
       "road": "Hazeldean Road",
       "type": "building/yes",
-      "displayName": "5754, Hazeldean Road, Stittsville, Ottawa, Eastern Ontario, Ontario, K2S 2Z8, Canada"
+      "displayName": "5754, Hazeldean Road, Stittsville, Ottawa, Eastern Ontario, Ontario, K2S 2Z8, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -3002,7 +3340,8 @@
       "houseNumber": "605",
       "road": "Longfields Drive",
       "type": "building/retail",
-      "displayName": "605, Longfields Drive, Longfields, Barrhaven East, Nepean, Ottawa, Eastern Ontario, Ontario, K2J 4T1, Canada"
+      "displayName": "605, Longfields Drive, Longfields, Barrhaven East, Nepean, Ottawa, Eastern Ontario, Ontario, K2J 4T1, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -3018,7 +3357,8 @@
       "houseNumber": "6179",
       "road": "Perth Street",
       "type": "building/commercial",
-      "displayName": "6179, Perth Street, Rideau-Jock, Ottawa, Eastern Ontario, Ontario, K0A 2Z0, Canada"
+      "displayName": "6179, Perth Street, Rideau-Jock, Ottawa, Eastern Ontario, Ontario, K0A 2Z0, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -3034,7 +3374,8 @@
       "houseNumber": "654",
       "road": "Riverside Drive",
       "type": "building/commercial",
-      "displayName": "654, Riverside Drive, Lower St. Mary's, Barker's Point, Fredericton, City of Fredericton, York County, New Brunswick, E3B 4T5, Canada"
+      "displayName": "654, Riverside Drive, Lower St. Mary's, Barker's Point, Fredericton, City of Fredericton, York County, New Brunswick, E3B 4T5, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -3050,7 +3391,8 @@
       "houseNumber": "68",
       "road": "Wylie Avenue",
       "type": "amenity/fast_food",
-      "displayName": "Chili Craft Pizza, 68, Wylie Avenue, Fairfield Heights, Bay, Ottawa, Eastern Ontario, Ontario, K2B 7K4, Canada"
+      "displayName": "Chili Craft Pizza, 68, Wylie Avenue, Fairfield Heights, Bay, Ottawa, Eastern Ontario, Ontario, K2B 7K4, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -3066,7 +3408,8 @@
       "houseNumber": "7",
       "road": "Brookmount Street",
       "type": "amenity/restaurant",
-      "displayName": "Sunshine Diner, 7, Brookmount Street, Sunshine Gardens, Hill, Fredericton, City of Fredericton, York County, New Brunswick, E3B 2N3, Canada"
+      "displayName": "Sunshine Diner, 7, Brookmount Street, Sunshine Gardens, Hill, Fredericton, City of Fredericton, York County, New Brunswick, E3B 2N3, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -3082,7 +3425,8 @@
       "houseNumber": "70",
       "road": "Bongard Avenue",
       "type": "building/industrial",
-      "displayName": "70, Bongard Avenue, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2G 1E7, Canada"
+      "displayName": "70, Bongard Avenue, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2G 1E7, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -3098,7 +3442,8 @@
       "houseNumber": "706",
       "road": "Somerset Street West",
       "type": "amenity/restaurant",
-      "displayName": "Chili Chili Restaurant, 706, Somerset Street West, Chinatown, Centretown, Somerset, Ottawa, Eastern Ontario, Ontario, K1R 6P5, Canada"
+      "displayName": "Chili Chili Restaurant, 706, Somerset Street West, Chinatown, Centretown, Somerset, Ottawa, Eastern Ontario, Ontario, K1R 6P5, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -3114,7 +3459,8 @@
       "houseNumber": "732",
       "road": "Charlotte Street",
       "type": "amenity/arts_centre",
-      "displayName": "Charlotte Street Arts Centre, 732, Charlotte Street, Queen's Park, Town Plat, Fredericton, City of Fredericton, York County, New Brunswick, E3B 1M5, Canada"
+      "displayName": "Charlotte Street Arts Centre, 732, Charlotte Street, Queen's Park, Town Plat, Fredericton, City of Fredericton, York County, New Brunswick, E3B 1M5, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -3130,7 +3476,8 @@
       "houseNumber": "74",
       "road": "Boulevard Gréber",
       "type": "shop/craft",
-      "displayName": "À L'Échelle Du Monde, 74, Boulevard Gréber, Gatineau, Outaouais, Quebec, J8T 3P8, Canada"
+      "displayName": "À L'Échelle Du Monde, 74, Boulevard Gréber, Gatineau, Outaouais, Quebec, J8T 3P8, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -3146,7 +3493,8 @@
       "houseNumber": "77",
       "road": "Montréal Road",
       "type": "amenity/fast_food",
-      "displayName": "Aztec Tacos, 77, Montréal Road, Vanier, Rideau-Vanier, Ottawa, Eastern Ontario, Ontario, K1N 7W8, Canada"
+      "displayName": "Aztec Tacos, 77, Montréal Road, Vanier, Rideau-Vanier, Ottawa, Eastern Ontario, Ontario, K1N 7W8, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -3162,7 +3510,8 @@
       "houseNumber": "782",
       "road": "Eagleson Road",
       "type": "building/yes",
-      "displayName": "782, Eagleson Road, Kanata, Kanata South, Ottawa, Eastern Ontario, Ontario, K2M 0A7, Canada"
+      "displayName": "782, Eagleson Road, Kanata, Kanata South, Ottawa, Eastern Ontario, Ontario, K2M 0A7, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -3172,7 +3521,15 @@
     ]
   },
   "809 devon avenue, fredericton": {
-    "result": null,
+    "result": {
+      "lat": 45.962853531327674,
+      "lon": -66.62221949540812,
+      "houseNumber": "809",
+      "road": "DEVON Avenue",
+      "type": "civic address/Parcel",
+      "displayName": "809 DEVON Avenue, Fredericton, New Brunswick",
+      "source": "new-brunswick"
+    },
     "tried": [
       {
         "query": "809 Devon Ave, Fredericton, New Brunswick, E3A 3G9",
@@ -3183,7 +3540,8 @@
           "houseNumber": null,
           "road": "Devon Avenue",
           "type": "highway/residential",
-          "displayName": "Devon Avenue, Station Pointe, South Devon, Devon, Fredericton, City of Fredericton, York County, New Brunswick, E3A 2W7, Canada"
+          "displayName": "Devon Avenue, Station Pointe, South Devon, Devon, Fredericton, City of Fredericton, York County, New Brunswick, E3A 2W7, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -3195,7 +3553,8 @@
           "houseNumber": null,
           "road": "Devon Avenue",
           "type": "highway/residential",
-          "displayName": "Devon Avenue, Station Pointe, South Devon, Devon, Fredericton, City of Fredericton, York County, New Brunswick, E3A 2W7, Canada"
+          "displayName": "Devon Avenue, Station Pointe, South Devon, Devon, Fredericton, City of Fredericton, York County, New Brunswick, E3A 2W7, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -3207,7 +3566,8 @@
           "houseNumber": null,
           "road": "Devon Avenue",
           "type": "highway/residential",
-          "displayName": "Devon Avenue, Station Pointe, South Devon, Devon, Fredericton, City of Fredericton, York County, New Brunswick, E3A 2W7, Canada"
+          "displayName": "Devon Avenue, Station Pointe, South Devon, Devon, Fredericton, City of Fredericton, York County, New Brunswick, E3A 2W7, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -3219,7 +3579,8 @@
           "houseNumber": null,
           "road": "Devon Avenue",
           "type": "highway/residential",
-          "displayName": "Devon Avenue, Donevan, Oshawa, Durham Region, Ontario, L1H 8P9, Canada"
+          "displayName": "Devon Avenue, Donevan, Oshawa, Durham Region, Ontario, L1H 8P9, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -3231,8 +3592,13 @@
           "houseNumber": null,
           "road": "Devon Avenue",
           "type": "highway/residential",
-          "displayName": "Devon Avenue, Station Pointe, South Devon, Devon, Fredericton, City of Fredericton, York County, New Brunswick, E3A 2W7, Canada"
+          "displayName": "Devon Avenue, Station Pointe, South Devon, Devon, Fredericton, City of Fredericton, York County, New Brunswick, E3A 2W7, Canada",
+          "source": "openstreetmap"
         }
+      },
+      {
+        "query": "new-brunswick: 809 devon avenue",
+        "date": "2026-12-16"
       }
     ]
   },
@@ -3243,7 +3609,8 @@
       "houseNumber": "83",
       "road": "Holland Avenue",
       "type": "amenity/restaurant",
-      "displayName": "La Cabana, 83, Holland Avenue, Wellington Village, Hintonburg, Kitchissippi, Ottawa, Eastern Ontario, Ontario, K1Y 0Y1, Canada"
+      "displayName": "La Cabana, 83, Holland Avenue, Wellington Village, Hintonburg, Kitchissippi, Ottawa, Eastern Ontario, Ontario, K1Y 0Y1, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -3259,7 +3626,8 @@
       "houseNumber": "848",
       "road": "Merivale Road",
       "type": "shop/convenience",
-      "displayName": "MF Foodmart, 848, Merivale Road, Carlington, River, Ottawa, Eastern Ontario, Ontario, K1Z 6A1, Canada"
+      "displayName": "MF Foodmart, 848, Merivale Road, Carlington, River, Ottawa, Eastern Ontario, Ontario, K1Z 6A1, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -3275,7 +3643,8 @@
       "houseNumber": "86",
       "road": "Forward Avenue",
       "type": "building/commercial",
-      "displayName": "86, Forward Avenue, Mechanicsville, Hintonburg, Kitchissippi, Ottawa, Eastern Ontario, Ontario, K1Y 4M2, Canada"
+      "displayName": "86, Forward Avenue, Mechanicsville, Hintonburg, Kitchissippi, Ottawa, Eastern Ontario, Ontario, K1Y 4M2, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -3291,7 +3660,8 @@
       "houseNumber": "872",
       "road": "Regent Street",
       "type": "shop/convenience",
-      "displayName": "Regent Mart & Kitchen, 872, Regent Street, College Hill, Hill, Fredericton, City of Fredericton, York County, New Brunswick, E3B 5W7, Canada"
+      "displayName": "Regent Mart & Kitchen, 872, Regent Street, College Hill, Hill, Fredericton, City of Fredericton, York County, New Brunswick, E3B 5W7, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -3307,7 +3677,8 @@
       "houseNumber": "900",
       "road": "Hanwell Road",
       "type": "building/yes",
-      "displayName": "Carriage Place, 900, Hanwell Road, Bishop Heights, Hanwell, Fredericton, City of Fredericton, York County, New Brunswick, E3B 6A2, Canada"
+      "displayName": "Carriage Place, 900, Hanwell Road, Bishop Heights, Hanwell, Fredericton, City of Fredericton, York County, New Brunswick, E3B 6A2, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {
@@ -3317,7 +3688,15 @@
     ]
   },
   "943 carling avenue, ottawa": {
-    "result": null,
+    "result": {
+      "lat": 45.395555115342766,
+      "lon": -75.71340394425593,
+      "houseNumber": "943",
+      "road": "Carling Ave",
+      "type": "address point/Subordinate",
+      "displayName": "943 Carling Ave, Old Ottawa, Ottawa, Ontario",
+      "source": "ottawa"
+    },
     "tried": [
       {
         "query": "943 Carling Ave, Ottawa, Ontario, Canada",
@@ -3328,7 +3707,8 @@
           "houseNumber": null,
           "road": "Carling Avenue",
           "type": "highway/secondary",
-          "displayName": "Carling Avenue, Bay, Nepean, Ottawa, Eastern Ontario, Ontario, K2K 2A1, Canada"
+          "displayName": "Carling Avenue, Bay, Nepean, Ottawa, Eastern Ontario, Ontario, K2K 2A1, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -3340,7 +3720,8 @@
           "houseNumber": null,
           "road": "Carling Avenue",
           "type": "highway/secondary",
-          "displayName": "Carling Avenue, Rocky Point, Bay, Nepean, Ottawa, Eastern Ontario, Ontario, K2H 8R8, Canada"
+          "displayName": "Carling Avenue, Rocky Point, Bay, Nepean, Ottawa, Eastern Ontario, Ontario, K2H 8R8, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -3352,7 +3733,8 @@
           "houseNumber": null,
           "road": "Carling Avenue",
           "type": "highway/secondary",
-          "displayName": "Carling Avenue, Bayshore, Bay, Nepean, Ottawa, Eastern Ontario, Ontario, K2B 7K4, Canada"
+          "displayName": "Carling Avenue, Bayshore, Bay, Nepean, Ottawa, Eastern Ontario, Ontario, K2B 7K4, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -3364,7 +3746,8 @@
           "houseNumber": null,
           "road": "Carling Avenue",
           "type": "highway/secondary",
-          "displayName": "Carling Avenue, Bay, Nepean, Ottawa, Eastern Ontario, Ontario, K2H 8G1, Canada"
+          "displayName": "Carling Avenue, Bay, Nepean, Ottawa, Eastern Ontario, Ontario, K2H 8G1, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -3376,7 +3759,8 @@
           "houseNumber": null,
           "road": "Carling Avenue",
           "type": "highway/secondary",
-          "displayName": "Carling Avenue, Rocky Point, Bay, Nepean, Ottawa, Eastern Ontario, Ontario, K2H 8G1, Canada"
+          "displayName": "Carling Avenue, Rocky Point, Bay, Nepean, Ottawa, Eastern Ontario, Ontario, K2H 8G1, Canada",
+          "source": "openstreetmap"
         }
       },
       {
@@ -3388,8 +3772,13 @@
           "houseNumber": null,
           "road": "Carling Avenue",
           "type": "highway/secondary",
-          "displayName": "Carling Avenue, Rocky Point, Bay, Nepean, Ottawa, Eastern Ontario, Ontario, K2H 8R8, Canada"
+          "displayName": "Carling Avenue, Rocky Point, Bay, Nepean, Ottawa, Eastern Ontario, Ontario, K2H 8R8, Canada",
+          "source": "openstreetmap"
         }
+      },
+      {
+        "query": "ottawa: 943 carling avenue",
+        "date": "2026-12-16"
       }
     ]
   },
@@ -3400,7 +3789,8 @@
       "houseNumber": "956",
       "road": "Merivale Road",
       "type": "building/commercial",
-      "displayName": "956, Merivale Road, Carlington, River, Ottawa, Eastern Ontario, Ontario, K1Z 6A1, Canada"
+      "displayName": "956, Merivale Road, Carlington, River, Ottawa, Eastern Ontario, Ontario, K1Z 6A1, Canada",
+      "source": "openstreetmap"
     },
     "tried": [
       {

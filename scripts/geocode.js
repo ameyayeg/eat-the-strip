@@ -1,20 +1,26 @@
-// Looks up each restaurant's address with Nominatim (OpenStreetMap) and saves
-// the result in data/geocode-cache.json. Run it by hand, then commit the cache.
+// Finds a map position for each restaurant from its address and saves it in
+// data/geocode-cache.json, which the maps read (utils/location.js).
 //
-//   node scripts/geocode.js             look up what's missing, then report
-//   node scripts/geocode.js --report    report from the cache, no requests
-//   node scripts/geocode.js --dry-run   list the queries it would send
+//   npm run geocode                     look up what's missing, then report;
+//                                       commit the cache afterwards
+//   npm run geocode -- --report         report from the cache, no requests
+//   node scripts/geocode.js --build     used by Netlify before each build: at
+//                                       most 5 new addresses, never fails
 //
 // Pins only ever come from address text. The restaurant's name is never sent,
 // and a result only counts if it has the right building number and street and
 // is inside the city's box below. Anything else gets no pin.
+//
+// Sources: Nominatim (OpenStreetMap), then the official civic addresses of the
+// City of Ottawa and the Province of New Brunswick. Each result says which, and
+// the maps credit them (components/Map.js).
 //
 // data/geocode-cache.json is generated: never edit it by hand. It is stored by
 // address, so editing an address in the CMS leaves the old result behind.
 // data/address-aliases.json can give a restaurant better-formed address TEXT
 // for the lookup only: { "<post slug>": "185 Rue Principale, Gatineau, QC" }.
 //
-// Usage policy: https://operations.osmfoundation.org/policies/nominatim/
+// Nominatim's policy: https://operations.osmfoundation.org/policies/nominatim/
 // At most one request a second, one at a time, an identifying User-Agent, and
 // no query is ever sent twice, including ones that found nothing.
 const fs = require('fs')
@@ -28,7 +34,12 @@ const CACHE = path.join(ROOT, 'data/geocode-cache.json')
 const ALIASES = path.join(ROOT, 'data/address-aliases.json')
 const USER_AGENT =
   'eat-the-strip-geocoder/1.0 (https://eatthestrip.com; contact@eatthestrip.com)'
-const DELAY = 5000 // ms after each reply; the policy's limit is 1000
+const DELAY = 1500 // ms after each reply; the policy's limit is 1000
+const TIMEOUT = 10000
+const BUILD_LIMIT = 5
+// Netlify's Next.js runtime keeps .next/cache between builds, so an address
+// looked up in one build isn't looked up again in the next.
+const BUILD_CACHE = path.join(ROOT, '.next/cache/geocode-cache.json')
 
 const OTTAWA_GATINEAU = { south: 44.95, north: 45.65, west: -76.4, east: -75.2 }
 const BOUNDS = {
@@ -92,8 +103,21 @@ function variants({ number, street, fullStreet, town, city, province, postcode }
 
 const label = (query) => query.q || Object.values(query).join(', ')
 
-// Any error stops the run. Replies so far are saved, so a rerun carries on.
-async function search(query) {
+async function getJson(url) {
+  const response = await fetch(url, {
+    headers: { 'User-Agent': USER_AGENT, 'Accept-Language': 'en' },
+    signal: AbortSignal.timeout(TIMEOUT),
+  })
+  if (!response.ok) {
+    throw new Error(`${new URL(url).host} replied ${response.status}`)
+  }
+  const data = await response.json()
+  if (data.error) throw new Error(`${new URL(url).host}: ${data.error.message}`)
+  await wait(DELAY)
+  return data
+}
+
+async function nominatim(query) {
   const params = new URLSearchParams({
     ...query,
     ...(query.q ? {} : { country: 'Canada' }),
@@ -102,21 +126,9 @@ async function search(query) {
     countrycodes: 'ca',
     limit: '3',
   })
-  const response = await fetch(
-    `https://nominatim.openstreetmap.org/search?${params}`,
-    { headers: { 'User-Agent': USER_AGENT, 'Accept-Language': 'en' } }
+  const results = await getJson(
+    `https://nominatim.openstreetmap.org/search?${params}`
   )
-  if (!response.ok) {
-    const retry = response.headers.get('retry-after')
-    const body = (await response.text()).replace(/<[^>]*>|\s+/g, ' ').trim()
-    throw new Error(
-      `Nominatim replied ${response.status}${
-        retry ? `, retry after ${retry}` : ''
-      }: ${body.slice(0, 300)}\nStopped. Wait a while, then run it again.`
-    )
-  }
-  const results = await response.json()
-  await wait(DELAY)
   return results.map((result) => ({
     lat: Number(result.lat),
     lon: Number(result.lon),
@@ -124,7 +136,79 @@ async function search(query) {
     road: result.address?.road || null,
     type: `${result.category}/${result.type}`,
     displayName: result.display_name,
+    source: 'openstreetmap',
   }))
+}
+
+// Official civic addresses, by number; problems() then checks the street.
+const OFFICIAL = {
+  Ottawa: {
+    source: 'ottawa',
+    url: 'https://maps.ottawa.ca/arcgis/rest/services/Address_Information/MapServer/0/query',
+    where: (number, name) =>
+      `ADDRNUM = ${number} AND UPPER(ROAD_NAME) LIKE '${name}%'`,
+    read: (a) => ({
+      houseNumber: `${a.ADDRNUM}${a.QUALIFIER || ''}`,
+      road: a.FULL_ROADNAME_EN,
+      type: `address point/${a.ADDRTYPE}`,
+      displayName: `${a.FULL_ADDRESS_EN}, ${a.MUNICIPALITY}, Ottawa, Ontario`,
+    }),
+  },
+  Fredericton: {
+    source: 'new-brunswick',
+    url: 'https://geonb.snb.ca/arcgis/rest/services/GeoNB_DPS_Civic_Address/MapServer/0/query',
+    where: (number, name) =>
+      `CIVIC_NUM = ${number} AND UPPER(STREET) LIKE '${name}%'`,
+    read: (a) => ({
+      houseNumber: `${a.CIVIC_NUM}${a.NUM_SUFFIX || ''}`,
+      road: [a.STREET, a.ST_TYPE_E, a.ST_DIR_E].filter(Boolean).join(' '),
+      type: `civic address/${a.ADD_TYPE_E}`,
+      displayName: `${a.CIVIC_NUM} ${a.STREET} ${a.ST_TYPE_E}, ${a.COMMUNITY}, New Brunswick`,
+    }),
+  },
+}
+
+async function official({ source, url, where, read }, { number, fullStreet }) {
+  // The first word is enough to keep the reply short: "SAINT" for St. Mary's.
+  // Letters only, so nothing in an address can change the query.
+  const name = fullStreet.split(' ')[0].replace(/[^a-z]/g, '').toUpperCase()
+  const params = new URLSearchParams({
+    where: where(parseInt(number, 10), name),
+    outFields: '*',
+    outSR: '4326',
+    f: 'json',
+  })
+  const { features } = await getJson(`${url}?${params}`)
+  return features
+    .filter(({ geometry }) => geometry)
+    .map(({ attributes, geometry }) => ({
+      lat: geometry.y,
+      lon: geometry.x,
+      ...read(attributes),
+      source,
+    }))
+}
+
+// Every way to look an address up: Nominatim, then the official source, then
+// Nominatim with the address written other ways.
+function lookups(parsed) {
+  const [first, ...rest] = variants(parsed).map((query) => ({
+    query: label(query),
+    run: () => nominatim(query),
+  }))
+  const backup = OFFICIAL[parsed.city]
+  return [
+    first,
+    ...(backup
+      ? [
+          {
+            query: `${backup.source}: ${parsed.number} ${parsed.fullStreet}`,
+            run: () => official(backup, parsed),
+          },
+        ]
+      : []),
+    ...rest,
+  ]
 }
 
 const inBounds = ({ city }, { lat, lon }) => {
@@ -179,13 +263,13 @@ async function lookUp(parsed, entry, save) {
     delete earlier.returned
     save()
   }
-  for (const query of variants(parsed)) {
+  for (const { query, run } of lookups(parsed)) {
     if (entry.result) return
-    if (entry.tried.some((attempt) => attempt.query === label(query))) continue
-    const results = await search(query)
+    if (entry.tried.some((attempt) => attempt.query === query)) continue
+    const results = await run()
     const good = results.find((result) => !problems(parsed, result).length)
     entry.tried.push({
-      query: label(query),
+      query,
       date: new Date().toISOString().slice(0, 10),
       // What came back instead, for the "needs help" list.
       ...(!good && { returned: results[0] || null }),
@@ -258,14 +342,9 @@ function report(posts, cache) {
   )
 }
 
-async function main() {
-  const [mode] = process.argv.slice(2)
-  if (mode && !['--dry-run', '--report'].includes(mode)) {
-    throw new Error(`Unknown option ${mode}`)
-  }
+function readPosts() {
   const aliases = readJson(ALIASES)
-  const cache = readJson(CACHE)
-  const posts = fs
+  return fs
     .readdirSync(POSTS)
     .filter((file) => file.endsWith('.md'))
     .map((file) => {
@@ -277,30 +356,85 @@ async function main() {
         parsed: parseAddress(aliases[slug] || post.address),
       }
     })
-
-  if (mode !== '--report') {
-    // Fredericton is an archive, so its addresses go last.
-    const last = ({ parsed }) => (parsed?.city === 'Fredericton' ? 1 : 0)
-    for (const { parsed } of [...posts].sort((a, b) => last(a) - last(b))) {
-      if (!parsed) continue
-      const entry = cache[parsed.key] || { result: null, tried: [] }
-      if (entry.result) continue
-      if (mode === '--dry-run') {
-        variants(parsed).forEach((query) =>
-          console.log(`${parsed.key}  =>  ${label(query)}`)
-        )
-        continue
-      }
-      await lookUp(parsed, entry, () => {
-        cache[parsed.key] = entry
-        saveCache(cache)
-      })
-    }
-  }
-  if (mode !== '--dry-run') report(posts, cache)
 }
 
-main().catch((error) => {
-  console.error(error.message)
+// Addresses with no pin that still have a lookup left to try. Fredericton is
+// an archive, so it goes last.
+function pending(posts, cache) {
+  const todo = new Map()
+  posts.forEach(({ parsed }) => {
+    if (!parsed) return
+    const entry = cache[parsed.key] || { result: null, tried: [] }
+    const left = lookups(parsed).some(
+      ({ query }) => !entry.tried.some((attempt) => attempt.query === query)
+    )
+    if (!entry.result && left) todo.set(parsed.key, { parsed, entry })
+  })
+  const last = ({ parsed }) => (parsed.city === 'Fredericton' ? 1 : 0)
+  return [...todo.values()].sort((a, b) => last(a) - last(b))
+}
+
+// By hand: any error stops the run. What was found is saved, so running it
+// again carries on.
+async function run() {
+  const posts = readPosts()
+  const cache = readJson(CACHE)
+  for (const { parsed, entry } of pending(posts, cache)) {
+    await lookUp(parsed, entry, () => {
+      cache[parsed.key] = entry
+      saveCache(cache)
+    })
+  }
+  report(posts, cache)
+}
+
+// On Netlify: a problem only ever costs a pin, never the build.
+async function build() {
+  const posts = readPosts()
+  const cache = readJson(CACHE)
+  if (fs.existsSync(BUILD_CACHE)) {
+    Object.entries(readJson(BUILD_CACHE)).forEach(([key, entry]) => {
+      if (!cache[key]) cache[key] = entry
+    })
+  }
+  const todo = pending(posts, cache)
+  for (const { parsed, entry } of todo.slice(0, BUILD_LIMIT)) {
+    try {
+      await lookUp(parsed, entry, () => {
+        cache[parsed.key] = entry
+      })
+    } catch (error) {
+      console.warn(`Map: skipped ${parsed.key} (${error.message})`)
+    }
+  }
+  saveCache(cache)
+  fs.mkdirSync(path.dirname(BUILD_CACHE), { recursive: true })
+  fs.copyFileSync(CACHE, BUILD_CACHE)
+
+  const missing = posts.filter(
+    ({ parsed }) => !parsed || !cache[parsed.key]?.result
+  )
+  if (missing.length) {
+    console.warn(
+      `Map: no pin for ${missing.length} restaurants. Run "npm run geocode" for details.`
+    )
+    missing.forEach(({ title, address }) =>
+      console.warn(`  ${title}: ${address}`)
+    )
+  }
+}
+
+const [mode] = process.argv.slice(2)
+if (mode === '--build') {
+  build().catch((error) => console.warn(`Map: no lookups (${error.message})`))
+} else if (mode === '--report') {
+  report(readPosts(), readJson(CACHE))
+} else if (mode) {
+  console.error(`Unknown option ${mode}`)
   process.exit(1)
-})
+} else {
+  run().catch((error) => {
+    console.error(`${error.message}\nStopped. Wait a while, then run it again.`)
+    process.exit(1)
+  })
+}

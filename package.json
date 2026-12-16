@@ -5,7 +5,8 @@
   "scripts": {
     "dev": "next",
     "build": "next build",
-    "ci-build": "node ./scripts/optimize-images.js && next build",
+    "ci-build": "node ./scripts/optimize-images.js && node ./scripts/geocode.js --build && next build",
+    "geocode": "node ./scripts/geocode.js",
     "start": "next start",
     "export": "npm run build && next export"
   },
