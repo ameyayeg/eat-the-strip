@@ -1,0 +1,1575 @@
+{
+  "1 rideaucrest drive, ottawa": {
+    "query": "1 Rideaucrest Dr, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.2861291,
+      "lon": -75.718723,
+      "houseNumber": null,
+      "road": "Rideaucrest Drive",
+      "type": "highway/tertiary",
+      "displayName": "Rideaucrest Drive, Davidson Heights, Barrhaven East, Nepean, Ottawa, Eastern Ontario, Ontario, K2G 6A2, Canada"
+    }
+  },
+  "1009 merivale road, ottawa": {
+    "query": "1009 Merivale Rd, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3797382,
+      "lon": -75.7328069,
+      "houseNumber": "1009",
+      "road": "Merivale Road",
+      "type": "amenity/fast_food",
+      "displayName": "Pizzalicious, 1009, Merivale Road, Carlington, River, Ottawa, Eastern Ontario, Ontario, K1Z 6A5, Canada"
+    }
+  },
+  "101 schneider road, ottawa": {
+    "query": "101 Schneider Rd, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3393107,
+      "lon": -75.9020151,
+      "houseNumber": "101",
+      "road": "Schneider Road",
+      "type": "building/industrial",
+      "displayName": "101, Schneider Road, Kanata, Kanata North, Ottawa, Eastern Ontario, Ontario, K2K 1Y3, Canada"
+    }
+  },
+  "1012 merivale road, ottawa": {
+    "query": "1012 Merivale Rd, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3795391,
+      "lon": -75.7335692,
+      "houseNumber": "1012",
+      "road": "Merivale Road",
+      "type": "amenity/fast_food",
+      "displayName": "Maple Delight Pizza, 1012, Merivale Road, Carlington, River, Ottawa, Eastern Ontario, Ontario, K1Z 6A5, Canada"
+    }
+  },
+  "1034 pleasant park road, ottawa": {
+    "query": "1034 Pleasant Park Rd, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3953466,
+      "lon": -75.6216201,
+      "houseNumber": "1034",
+      "road": "Pleasant Park Road",
+      "type": "shop/convenience",
+      "displayName": "Quickie, 1034, Pleasant Park Road, Hawthorne Meadows, Alta Vista, Ottawa, Eastern Ontario, Ontario, K1G 3P8, Canada"
+    }
+  },
+  "1077 cyrville road, ottawa": {
+    "query": "1077 Cyrville Rd, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.4200215,
+      "lon": -75.6173013,
+      "houseNumber": null,
+      "road": "Cyrville Road",
+      "type": "highway/secondary",
+      "displayName": "Cyrville Road, Cyrville Industrial Area, Gloucester, Beacon Hill-Cyrville, Ottawa, Eastern Ontario, Ontario, K1B 3L9, Canada"
+    }
+  },
+  "1081 carling avenue, ottawa": {
+    "query": "1081 Carling Ave, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3909093,
+      "lon": -75.7236066,
+      "houseNumber": "1081",
+      "road": "Carling Avenue",
+      "type": "building/commercial",
+      "displayName": "Parkdale Medical Centre, 1081, Carling Avenue, Hintonburg, Kitchissippi, Ottawa, Eastern Ontario, Ontario, K1Y 4P6, Canada"
+    }
+  },
+  "1101 prince of wales drive, ottawa": {
+    "query": "1101 Prince of Wales Dr, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.377108,
+      "lon": -75.7052426,
+      "houseNumber": "1101",
+      "road": "Prince Of Wales Drive",
+      "type": "building/commercial",
+      "displayName": "1101, Prince Of Wales Drive, River, Ottawa, Eastern Ontario, Ontario, K2C 3V4, Canada"
+    }
+  },
+  "1104 klondike road, ottawa": {
+    "query": "1104 Klondike Rd, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3540863,
+      "lon": -75.933282,
+      "houseNumber": "1104",
+      "road": "Klondike Road",
+      "type": "amenity/dentist",
+      "displayName": "Anata Dental Clinic, 1104, Klondike Road, Morgan's Grant, Kanata, Kanata North, Ottawa, Eastern Ontario, Ontario, K2K 0G1, Canada"
+    }
+  },
+  "111 sherwood drive, ottawa": {
+    "query": "111 Sherwood Dr, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3962935,
+      "lon": -75.7133625,
+      "houseNumber": "111",
+      "road": "Sherwood Drive",
+      "type": "amenity/doctors",
+      "displayName": "Dr. L. Robinson, 111, Sherwood Drive, Civic Hospital, Hintonburg, Kitchissippi, Ottawa, Eastern Ontario, Ontario, K1V 1R6, Canada"
+    }
+  },
+  "1170 carling avenue, ottawa": {
+    "query": "1170 Carling Ave, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3878878,
+      "lon": -75.7292636,
+      "houseNumber": "1170",
+      "road": "Carling Avenue",
+      "type": "amenity/pub",
+      "displayName": "Bowman 's Bar & Grill, 1170, Carling Avenue, River, Ottawa, Eastern Ontario, Ontario, K1Z 7K5, Canada"
+    }
+  },
+  "1183 hunt club road, ottawa": {
+    "query": "1183 Hunt Club Rd, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3527512,
+      "lon": -75.651049,
+      "houseNumber": "1183",
+      "road": "Hunt Club Road",
+      "type": "amenity/restaurant",
+      "displayName": "Sona the Indian Kitchen, 1183, Hunt Club Road, South Keys, Gloucester-Southgate, Ottawa, Eastern Ontario, Ontario, L1V 8S4, Canada"
+    }
+  },
+  "1200 baseline road, ottawa": {
+    "query": "1200 Baseline Rd, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3646938,
+      "lon": -75.7300464,
+      "houseNumber": "1200",
+      "road": "Baseline Road",
+      "type": "shop/car",
+      "displayName": "Myers Chevrolet Buick GMC, 1200, Baseline Road, Skyline, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2E 5Z7, Canada"
+    }
+  },
+  "122 eddy street, gatineau": {
+    "query": "122 Eddy St, Gatineau, Quebec, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.4230101,
+      "lon": -75.7194445,
+      "houseNumber": null,
+      "road": "Eddy Street",
+      "type": "highway/secondary",
+      "displayName": "Eddy Street, Hull, Gatineau, Outaouais, Quebec, K1A 0N9, Canada"
+    }
+  },
+  "1224 shillington avenue, ottawa": {
+    "query": "1224 Shillington Ave, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3805678,
+      "lon": -75.7283346,
+      "houseNumber": "1224",
+      "road": "Shillington Avenue",
+      "type": "shop/convenience",
+      "displayName": "King Confectionary, 1224, Shillington Avenue, Carlington, River, Ottawa, Eastern Ontario, Ontario, K1Z 7Z4, Canada"
+    }
+  },
+  "1234 merivale road, ottawa": {
+    "query": "1234 Merivale Rd, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3100775,
+      "lon": -75.710038,
+      "houseNumber": null,
+      "road": "Merivale Road",
+      "type": "highway/secondary",
+      "displayName": "Merivale Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2E 7J8, Canada"
+    }
+  },
+  "126 gatineau avenue, gatineau": {
+    "query": "126 Av. Gatineau, Gatineau, Quebec, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.4838771,
+      "lon": -75.7183427,
+      "houseNumber": "126",
+      "road": "Avenue Gatineau",
+      "type": "shop/bakery",
+      "displayName": "La Balade des Douceurs, 126, Avenue Gatineau, Gatineau, Outaouais, Quebec, J8T 4J6, Canada"
+    }
+  },
+  "13 mann avenue, ottawa": {
+    "query": "13 Mann Ave, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.4201653,
+      "lon": -75.6744355,
+      "houseNumber": null,
+      "road": "Mann Avenue",
+      "type": "highway/tertiary",
+      "displayName": "Mann Avenue, Sandy Hill, Rideau-Vanier, Ottawa, Eastern Ontario, Ontario, K1N 7Z9, Canada"
+    }
+  },
+  "1309 carling avenue, ottawa": {
+    "query": "1309 Carling Ave, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3867965,
+      "lon": -75.7336509,
+      "houseNumber": "1309",
+      "road": "Carling Avenue",
+      "type": "building/apartments",
+      "displayName": "Rhythm, 1309, Carling Avenue, River, Ottawa, Eastern Ontario, Ontario, K1Z 1A2, Canada"
+    }
+  },
+  "1325 humber place, ottawa": {
+    "query": "1325 Humber Pl, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.402652,
+      "lon": -75.6058098,
+      "houseNumber": "1325",
+      "road": "Humber Place",
+      "type": "building/industrial",
+      "displayName": "1325, Humber Place, Sheffield Glen, Alta Vista, Ottawa, Eastern Ontario, Ontario, K1B 5K9, Canada"
+    }
+  },
+  "1335 carling avenue, ottawa": {
+    "query": "1335 Carling Ave, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3857824,
+      "lon": -75.7360608,
+      "houseNumber": "1335",
+      "road": "Carling Avenue",
+      "type": "building/commercial",
+      "displayName": "1335, Carling Avenue, River, Ottawa, Eastern Ontario, Ontario, K1Y 2G5, Canada"
+    }
+  },
+  "1374 baseline road, ottawa": {
+    "query": "1374 Baseline Rd, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3622338,
+      "lon": -75.7370136,
+      "houseNumber": "1374",
+      "road": "Baseline Road",
+      "type": "amenity/restaurant",
+      "displayName": "Green Papaya, 1374, Baseline Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2C 3G1, Canada"
+    }
+  },
+  "1387 carling avenue, ottawa": {
+    "query": "1387 Carling Ave, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.386375,
+      "lon": -75.7394928,
+      "houseNumber": "1387",
+      "road": "Carling Avenue",
+      "type": "amenity/fast_food",
+      "displayName": "Misto Find Food Shop & Eatery, 1387, Carling Avenue, Laurentian View, Westboro, Kitchissippi, Ottawa, Eastern Ontario, Ontario, K1Z 7L9, Canada"
+    }
+  },
+  "1400 cyrville road, ottawa": {
+    "query": "1400 Cyrville Rd, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.4208295,
+      "lon": -75.621106,
+      "houseNumber": "1400",
+      "road": "Cyrville Road",
+      "type": "amenity/restaurant",
+      "displayName": "Schnitzel Works, 1400, Cyrville Road, Cyrville Industrial Area, Gloucester, Beacon Hill-Cyrville, Ottawa, Eastern Ontario, Ontario, K1B 3L9, Canada"
+    }
+  },
+  "1430 prince of wales drive, ottawa": {
+    "query": "1430 Prince of Wales Dr, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.368503,
+      "lon": -75.7026565,
+      "houseNumber": "1430",
+      "road": "Prince Of Wales Drive",
+      "type": "amenity/dentist",
+      "displayName": "Dr. Serene Yu Family & Cosmetic Dentistry, 1430, Prince Of Wales Drive, Rideauview, River, Ottawa, Eastern Ontario, Ontario, K2C 1N6, Canada"
+    }
+  },
+  "1437 michael street, ottawa": {
+    "query": "1437 Michael St, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.415812,
+      "lon": -75.6281239,
+      "houseNumber": "1437",
+      "road": "Michael Street",
+      "type": "shop/butcher",
+      "displayName": "Adam's Sausages & Meat Products Inc, 1437, Michael Street, Cyrville Industrial Area, Beacon Hill-Cyrville, Ottawa, Eastern Ontario, Ontario, K1B 3R3, Canada"
+    }
+  },
+  "1465 merivale road, ottawa": {
+    "query": "1465 Merivale Rd, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3604358,
+      "lon": -75.7329474,
+      "houseNumber": "1465",
+      "road": "Merivale Road",
+      "type": "shop/supermarket",
+      "displayName": "Food Basics, 1465, Merivale Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2E 5N9, Canada"
+    }
+  },
+  "1487 merivale road, ottawa": {
+    "query": "1487 Merivale Rd, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3593346,
+      "lon": -75.7356836,
+      "houseNumber": "1487",
+      "road": "Merivale Road",
+      "type": "amenity/restaurant",
+      "displayName": "Sundari's Cuisine, 1487, Merivale Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2E 6Z5, Canada"
+    }
+  },
+  "1491 merivale road, ottawa": {
+    "query": "1491 Merivale Rd, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3100775,
+      "lon": -75.710038,
+      "houseNumber": null,
+      "road": "Merivale Road",
+      "type": "highway/secondary",
+      "displayName": "Merivale Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2E 7J8, Canada"
+    }
+  },
+  "1499 merivale road, ottawa": {
+    "query": "1499 Merivale Rd, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3581856,
+      "lon": -75.7365416,
+      "houseNumber": "1499",
+      "road": "Merivale Road",
+      "type": "amenity/restaurant",
+      "displayName": "Ng's Cuisine, 1499, Merivale Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2E 5P3, Canada"
+    }
+  },
+  "15 capella court, ottawa": {
+    "query": "15 Capella Ct, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3314395,
+      "lon": -75.7067023,
+      "houseNumber": "15",
+      "road": "Capella Court",
+      "type": "building/commercial",
+      "displayName": "15, Capella Court, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2E 7Z6, Canada"
+    }
+  },
+  "150 katimavik road, ottawa": {
+    "query": "150 Katimavik Rd, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3122997,
+      "lon": -75.8962695,
+      "houseNumber": "150",
+      "road": "Katimavik Road",
+      "type": "building/retail",
+      "displayName": "150, Katimavik Road, Katimavik, Kanata, Kanata South, Ottawa, Eastern Ontario, Ontario, K2K 2N2, Canada"
+    }
+  },
+  "1516 merivale road, ottawa": {
+    "query": "1516 Merivale Rd, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3562577,
+      "lon": -75.7375141,
+      "houseNumber": "1516",
+      "road": "Merivale Road",
+      "type": "leisure/amusement_arcade",
+      "displayName": "Crazy Bear, 1516, Merivale Road, City View, College, Nepean, Ottawa, Eastern Ontario, Ontario, K2G 3J6, Canada"
+    }
+  },
+  "1523 stittsville main street, ottawa": {
+    "query": "1523 Stittsville Main St, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.2580015,
+      "lon": -75.9202552,
+      "houseNumber": "1523",
+      "road": "Stittsville Main Street",
+      "type": "amenity/cafe",
+      "displayName": "Brews and Blues, 1523, Stittsville Main Street, Stittsville, Ottawa, Eastern Ontario, Ontario, K2S 1N4, Canada"
+    }
+  },
+  "1545 carling avenue, ottawa": {
+    "query": "1545 Carling Ave, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3822949,
+      "lon": -75.7450775,
+      "houseNumber": "1545",
+      "road": "Carling Avenue",
+      "type": "building/commercial",
+      "displayName": "1545, Carling Avenue, Westboro, Kitchissippi, Ottawa, Eastern Ontario, Ontario, K1Z 8R9, Canada"
+    }
+  },
+  "1549 bank street, ottawa": {
+    "query": "1549 Bank St, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.379925,
+      "lon": -75.6674205,
+      "houseNumber": "1549",
+      "road": "Bank Street",
+      "type": "amenity/fast_food",
+      "displayName": "Alnawaeer Sweets, 1549, Bank Street, Heron Park, Alta Vista, Ottawa, Eastern Ontario, Ontario, K1H 7Z6, Canada"
+    }
+  },
+  "1559 bank street, ottawa": {
+    "query": "1559 Bank St, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3798391,
+      "lon": -75.6674571,
+      "houseNumber": "1559",
+      "road": "Bank Street",
+      "type": "amenity/fast_food",
+      "displayName": "Yemen Gate, 1559, Bank Street, Heron Park, Alta Vista, Ottawa, Eastern Ontario, Ontario, K1H 7Z6, Canada"
+    }
+  },
+  "1563 bank street, ottawa": {
+    "query": "1563 Bank St, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3797963,
+      "lon": -75.6674754,
+      "houseNumber": "1563",
+      "road": "Bank Street",
+      "type": "amenity/fast_food",
+      "displayName": "Margo Express, 1563, Bank Street, Heron Park, Alta Vista, Ottawa, Eastern Ontario, Ontario, K1H 7Z6, Canada"
+    }
+  },
+  "1572 michael street, ottawa": {
+    "query": "1572 Michael St, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.411148,
+      "lon": -75.6263941,
+      "houseNumber": "1572",
+      "road": "Michael Street",
+      "type": "amenity/restaurant",
+      "displayName": "Cozy's Express, 1572, Michael Street, Alta Vista, Ottawa, Eastern Ontario, Ontario, K1B 3T3, Canada"
+    }
+  },
+  "1574 walkley road, ottawa": {
+    "query": "1574 Walkley Rd, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3766196,
+      "lon": -75.6469165,
+      "houseNumber": "1574",
+      "road": "Walkley Road",
+      "type": "building/commercial",
+      "displayName": "Walkley Square, 1574, Walkley Road, South Keys, Gloucester-Southgate, Ottawa, Eastern Ontario, Ontario, K1V 2P6, Canada"
+    }
+  },
+  "1581 bank street, ottawa": {
+    "query": "1581 Bank St, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3793975,
+      "lon": -75.6674182,
+      "houseNumber": "1581",
+      "road": "Bank Street",
+      "type": "building/commercial",
+      "displayName": "1581, Bank Street, Ridgemont, Alta Vista, Ottawa, Eastern Ontario, Ontario, K1H 7Z6, Canada"
+    }
+  },
+  "1600 merivale road, ottawa": {
+    "query": "1600 Merivale Rd, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3490391,
+      "lon": -75.7333115,
+      "houseNumber": "1600",
+      "road": "Merivale Road",
+      "type": "building/retail",
+      "displayName": "1600, Merivale Road, College, Nepean, Ottawa, Eastern Ontario, Ontario, K2G 5J8, Canada"
+    }
+  },
+  "1600 walkley road, ottawa": {
+    "query": "1600 Walkley Rd, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.376868,
+      "lon": -75.6459663,
+      "houseNumber": "1600",
+      "road": "Walkley Road",
+      "type": "amenity/fast_food",
+      "displayName": "Subtown, 1600, Walkley Road, South Keys, Gloucester-Southgate, Ottawa, Eastern Ontario, Ontario, K1V 2P6, Canada"
+    }
+  },
+  "1618 merivale road, ottawa": {
+    "query": "1618 Merivale Rd, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3224739,
+      "lon": -75.7171107,
+      "houseNumber": null,
+      "road": "Merivale Road",
+      "type": "highway/secondary",
+      "displayName": "Merivale Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2G 1G6, Canada"
+    }
+  },
+  "1638 bank street, ottawa": {
+    "query": "1638 Bank St, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.376955,
+      "lon": -75.6670536,
+      "houseNumber": "1638",
+      "road": "Bank Street",
+      "type": "amenity/restaurant",
+      "displayName": "Alhalabi Restaurant, 1638, Bank Street, Brookfield Gardens, Capital, Ottawa, Eastern Ontario, Ontario, K1V 6G1, Canada"
+    }
+  },
+  "1644 bank street, ottawa": {
+    "query": "1644 Bank St, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3756244,
+      "lon": -75.6674954,
+      "houseNumber": "1644",
+      "road": "Bank Street",
+      "type": "building/commercial",
+      "displayName": "1644, Bank Street, Brookfield Gardens, Capital, Ottawa, Eastern Ontario, Ontario, K1V 6G1, Canada"
+    }
+  },
+  "1690 montreal road, ottawa": {
+    "query": "1690 Montréal Rd, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.4460097,
+      "lon": -75.6124758,
+      "houseNumber": "1690",
+      "road": "Montréal Road",
+      "type": "amenity/restaurant",
+      "displayName": "King's Palace, 1690, Montréal Road, Rothwell Village, Gloucester, Beacon Hill-Cyrville, Ottawa, Eastern Ontario, Ontario, K1J 6N5, Canada"
+    }
+  },
+  "1696 carling avenue, ottawa": {
+    "query": "1696 Carling Ave, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3786013,
+      "lon": -75.7505128,
+      "houseNumber": "1696",
+      "road": "Carling Avenue",
+      "type": "amenity/fast_food",
+      "displayName": "Pita Bell Kebab, 1696, Carling Avenue, McKellar Heights, Bay, Westboro, Ottawa, Eastern Ontario, Ontario, K2A 1C7, Canada"
+    }
+  },
+  "1711 saint laurent boulevard, ottawa": {
+    "query": "1711 St. Laurent Blvd, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.4062649,
+      "lon": -75.6263648,
+      "houseNumber": "1711",
+      "road": "St-Laurent Boulevard",
+      "type": "shop/convenience",
+      "displayName": "Bienvenidos Latin Market, 1711, St-Laurent Boulevard, Alta Vista, Ottawa, Eastern Ontario, Ontario, K1G 3V4, Canada"
+    }
+  },
+  "1729 bank street, ottawa": {
+    "query": "1729 Bank St, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.374221,
+      "lon": -75.66461,
+      "houseNumber": "1729",
+      "road": "Bank Street",
+      "type": "building/commercial",
+      "displayName": "1729, Bank Street, Brookfield Gardens, Alta Vista, Ottawa, Eastern Ontario, Ontario, K1V 7Z4, Canada"
+    }
+  },
+  "174 colonnade road south, ottawa": {
+    "query": "174 Colonnade Rd S, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3430328,
+      "lon": -75.7137528,
+      "houseNumber": "174",
+      "road": "Colonnade Road South",
+      "type": "amenity/fast_food",
+      "displayName": "Noodle's Invitation, 174, Colonnade Road South, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2E 7J6, Canada"
+    }
+  },
+  "1766 carling avenue, ottawa": {
+    "query": "1766 Carling Ave, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3773089,
+      "lon": -75.7533736,
+      "houseNumber": "1766",
+      "road": "Carling Avenue",
+      "type": "amenity/restaurant",
+      "displayName": "Mr Khaman, 1766, Carling Avenue, McKellar Heights, Bay, Westboro, Ottawa, Eastern Ontario, Ontario, K2A 1C7, Canada"
+    }
+  },
+  "178 meadowlands drive west, ottawa": {
+    "query": "178 Meadowlands Dr W, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3422015,
+      "lon": -75.7554992,
+      "houseNumber": "178",
+      "road": "Meadowlands Drive West",
+      "type": "building/commercial",
+      "displayName": "178, Meadowlands Drive West, College, Nepean, Ottawa, Eastern Ontario, Ontario, K2G 2S3, Canada"
+    }
+  },
+  "1846 carling avenue, ottawa": {
+    "query": "1846 Carling Ave, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3758649,
+      "lon": -75.7564905,
+      "houseNumber": "1846",
+      "road": "Carling Avenue",
+      "type": "amenity/restaurant",
+      "displayName": "Everest Cuisine, 1846, Carling Avenue, McKellar Heights, Bay, Westboro, Ottawa, Eastern Ontario, Ontario, K2A 2M3, Canada"
+    }
+  },
+  "185 principale street, gatineau": {
+    "query": "185 Principale St, J9H 6J8, Canada",
+    "requests": 2,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.2550237,
+      "lon": -75.122125,
+      "houseNumber": null,
+      "road": "Principale Street",
+      "type": "highway/secondary",
+      "displayName": "Principale Street, St. Albert, The Nation, Prescott and Russell Counties, Eastern Ontario, Ontario, K0E 0E5, Canada"
+    }
+  },
+  "1884 merivale road, ottawa": {
+    "query": "1884 Merivale Rd, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3318951,
+      "lon": -75.7229667,
+      "houseNumber": "1884",
+      "road": "Merivale Road",
+      "type": "leisure/amusement_arcade",
+      "displayName": "Swinging Sticks, 1884, Merivale Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2G 1E6, Canada"
+    }
+  },
+  "1896 prince of wales drive, ottawa": {
+    "query": "1896 Prince of Wales Dr, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3536113,
+      "lon": -75.7052549,
+      "houseNumber": "1896",
+      "road": "Prince Of Wales Drive",
+      "type": "amenity/restaurant",
+      "displayName": "Broadway Bar&Grill, 1896, Prince Of Wales Drive, River, Ottawa, Eastern Ontario, Ontario, K2E 0B6, Canada"
+    }
+  },
+  "19 grenfell crescent, ottawa": {
+    "query": "19 Grenfell Crescent, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.323605,
+      "lon": -75.7222001,
+      "houseNumber": "19",
+      "road": "Grenfell Crescent",
+      "type": "building/commercial",
+      "displayName": "19, Grenfell Crescent, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2G 1G6, Canada"
+    }
+  },
+  "1900 innes road, ottawa": {
+    "query": "1900 Innes Rd, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.4173605,
+      "lon": -75.5970654,
+      "houseNumber": "1900",
+      "road": "Innes Road",
+      "type": "shop/houseware",
+      "displayName": "Chef's Depot, 1900, Innes Road, Gloucester, Beacon Hill-Cyrville, Ottawa, Eastern Ontario, Ontario, K1B 3R9, Canada"
+    }
+  },
+  "1940 bank street, ottawa": {
+    "query": "1940 Bank St, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3674945,
+      "lon": -75.662334,
+      "houseNumber": "1940",
+      "road": "Bank Street",
+      "type": "building/commercial",
+      "displayName": "1940, Bank Street, Ellwood, River, Ottawa, Eastern Ontario, Ontario, K1V 8A3, Canada"
+    }
+  },
+  "1950 merivale road, ottawa": {
+    "query": "1950 Merivale Rd, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3262725,
+      "lon": -75.7200215,
+      "houseNumber": "1950",
+      "road": "Merivale Road",
+      "type": "building/commercial",
+      "displayName": "1950, Merivale Road, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2G 1E9, Canada"
+    }
+  },
+  "2 ullswater drive, ottawa": {
+    "query": "2 Ullswater Dr, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3519686,
+      "lon": -75.840707,
+      "houseNumber": "2",
+      "road": "Ullswater Drive",
+      "type": "amenity/dentist",
+      "displayName": "Crystal Beach Dental, 2, Ullswater Drive, Rocky Point, Bay, Nepean, Ottawa, Eastern Ontario, Ontario, K2H 8G1, Canada"
+    }
+  },
+  "200 vanguard drive, ottawa": {
+    "query": "200 Vanguard Dr, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.4577345,
+      "lon": -75.4876514,
+      "houseNumber": "200",
+      "road": "Vanguard Drive",
+      "type": "amenity/restaurant",
+      "displayName": "Li's Fusion, 200, Vanguard Drive, Avalon, Orléans South-Navan, Ottawa, Eastern Ontario, Ontario, K4A 4X4, Canada"
+    }
+  },
+  "2003 saint joseph boulevard, ottawa": {
+    "query": "2003 St Joseph Blvd, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.4652344,
+      "lon": -75.5388879,
+      "houseNumber": "2003",
+      "road": "St. Joseph Boulevard",
+      "type": "building/commercial",
+      "displayName": "2003, St. Joseph Boulevard, Convent Glen South, Orléans, Orléans West-Innes, Ottawa, Eastern Ontario, Ontario, K1C 1E7, Canada"
+    }
+  },
+  "2012 tenth line road, ottawa": {
+    "query": "2012 Tenth Line Rd, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.4597894,
+      "lon": -75.4878283,
+      "houseNumber": "2012",
+      "road": "Tenth Line Road",
+      "type": "shop/swimming_pool",
+      "displayName": "Mermaid Pools and Hot Tubs, 2012, Tenth Line Road, Avalon, Orléans South-Navan, Ottawa, Eastern Ontario, Ontario, K4A 4X4, Canada"
+    }
+  },
+  "2020 lanthier drive, ottawa": {
+    "query": "2020 Lanthier Dr, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.4580073,
+      "lon": -75.4937202,
+      "houseNumber": "2020",
+      "road": "Lanthier Drive",
+      "type": "shop/supermarket",
+      "displayName": "Bulk Barn, 2020, Lanthier Drive, Avalon, Orléans South-Navan, Ottawa, Eastern Ontario, Ontario, K4A 3V4, Canada"
+    }
+  },
+  "2130 robertson road, ottawa": {
+    "query": "2130 Robertson Rd, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3205362,
+      "lon": -75.8350217,
+      "houseNumber": "2130",
+      "road": "Robertson Road",
+      "type": "shop/bakery",
+      "displayName": "Lebanese Food Centre & Bakery, 2130, Robertson Road, Westcliffe Estates, College, Nepean, Ottawa, Eastern Ontario, Ontario, K2H 5Z2, Canada"
+    }
+  },
+  "2136 saint joseph boulevard, ottawa": {
+    "query": "2136 St Joseph Blvd, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.4662845,
+      "lon": -75.5344385,
+      "houseNumber": "2136",
+      "road": "St. Joseph Boulevard",
+      "type": "amenity/restaurant",
+      "displayName": "Saigon Bistro, 2136, St. Joseph Boulevard, Chapel Hill North, Orléans, Orléans West-Innes, Ottawa, Eastern Ontario, Ontario, K1C 1E7, Canada"
+    }
+  },
+  "2186b lamira street, ottawa": {
+    "query": "2186B Lamira St, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3849371,
+      "lon": -75.6712887,
+      "houseNumber": "2186 B",
+      "road": "Lamira Street",
+      "type": "shop/bakery",
+      "displayName": "Alsafi Bakery, 2186 B, Lamira Street, Billings Bridge, Alta Vista, Ottawa, Eastern Ontario, Ontario, K1H 8N1, Canada"
+    }
+  },
+  "2208 saint joseph boulevard, ottawa": {
+    "query": "2208 St Joseph Blvd, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.4670963,
+      "lon": -75.5327247,
+      "houseNumber": "2208",
+      "road": "St. Joseph Boulevard",
+      "type": "shop/beauty",
+      "displayName": "Deddee Fresh, 2208, St. Joseph Boulevard, Orléans Village - Châteauneuf, Orléans, Orléans West-Innes, Ottawa, Eastern Ontario, Ontario, K1C 1C3, Canada"
+    }
+  },
+  "2241 saint laurent boulevard, ottawa": {
+    "query": "2241 St. Laurent Blvd, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3893659,
+      "lon": -75.617172,
+      "houseNumber": "2241",
+      "road": "St-Laurent Boulevard",
+      "type": "amenity/fast_food",
+      "displayName": "Milano Pizzeria, 2241, St-Laurent Boulevard, Alta Vista, Ottawa, Eastern Ontario, Ontario, K1G 5L2, Canada"
+    }
+  },
+  "2255 carling avenue, ottawa": {
+    "query": "2255 Carling Ave, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3688648,
+      "lon": -75.7747254,
+      "houseNumber": "2255",
+      "road": "Carling Avenue",
+      "type": "building/commercial",
+      "displayName": "2255, Carling Avenue, Woodpark, Bay, Ottawa, Eastern Ontario, Ontario, K2B 7G3, Canada"
+    }
+  },
+  "2280 carling avenue, ottawa": {
+    "query": "2280 Carling Ave, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3680428,
+      "lon": -75.7743247,
+      "houseNumber": "2280",
+      "road": "Carling Avenue",
+      "type": "shop/deli",
+      "displayName": "Stolichni Deli, 2280, Carling Avenue, Bay, Ottawa, Eastern Ontario, Ontario, K2B 7G3, Canada"
+    }
+  },
+  "2285 saint laurent boulevard, ottawa": {
+    "query": "2285 St. Laurent Blvd, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.385781,
+      "lon": -75.6133269,
+      "houseNumber": "2285",
+      "road": "St-Laurent Boulevard",
+      "type": "shop/car_repair",
+      "displayName": "New City Garage, 2285, St-Laurent Boulevard, Gloucester-Southgate, Ottawa, Eastern Ontario, Ontario, K1G 5L2, Canada"
+    }
+  },
+  "2297 saint joseph boulevard, ottawa": {
+    "query": "2297 St Joseph Blvd, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.4681837,
+      "lon": -75.5323616,
+      "houseNumber": "2297",
+      "road": "St. Joseph Boulevard",
+      "type": "building/commercial",
+      "displayName": "2297, St. Joseph Boulevard, Convent Glen South, Orléans, Orléans West-Innes, Ottawa, Eastern Ontario, Ontario, K1C 1C3, Canada"
+    }
+  },
+  "2335 saint laurent boulevard, ottawa": {
+    "query": "2335 St. Laurent Blvd, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3831105,
+      "lon": -75.6203196,
+      "houseNumber": "2335",
+      "road": "St-Laurent Boulevard",
+      "type": "amenity/place_of_worship",
+      "displayName": "Ottawa Islamic Centre & Assalam Mosque, 2335, St-Laurent Boulevard, Gloucester-Southgate, Ottawa, Eastern Ontario, Ontario, K1G 5L2, Canada"
+    }
+  },
+  "2350 stevenage drive, ottawa": {
+    "query": "2350 Stevenage Dr, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.379402,
+      "lon": -75.6087021,
+      "houseNumber": "2350",
+      "road": "Stevenage Drive",
+      "type": "building/industrial",
+      "displayName": "2350, Stevenage Drive, Hunt Club Park, Gloucester-Southgate, Ottawa, Eastern Ontario, Ontario, K1G 3W3, Canada"
+    }
+  },
+  "2401 bank street, ottawa": {
+    "query": "2401 Bank St, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3549055,
+      "lon": -75.6491061,
+      "houseNumber": "2401",
+      "road": "Bank Street",
+      "type": "building/commercial",
+      "displayName": "2401, Bank Street, South Keys, Gloucester-Southgate, Ottawa, Eastern Ontario, Ontario, K1V 8S1, Canada"
+    }
+  },
+  "2430 bank street, ottawa": {
+    "query": "2430 Bank Street, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3534122,
+      "lon": -75.6493701,
+      "houseNumber": "2430",
+      "road": "Bank Street",
+      "type": "amenity/clinic",
+      "displayName": "Southbank Medical Centre, 2430, Bank Street, South Keys, Gloucester-Southgate, Ottawa, Eastern Ontario, Ontario, K1V 8S1, Canada"
+    }
+  },
+  "2446 bank street, ottawa": {
+    "query": "2446 Bank St, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3525225,
+      "lon": -75.6453879,
+      "houseNumber": "2446",
+      "road": "Bank Street",
+      "type": "shop/greengrocer",
+      "displayName": "Produce Depot, 2446, Bank Street, South Keys, Gloucester-Southgate, Ottawa, Eastern Ontario, Ontario, K1V 1A4, Canada"
+    }
+  },
+  "2450 lancaster road, ottawa": {
+    "query": "2450 Lancaster Rd, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.4011705,
+      "lon": -75.6190057,
+      "houseNumber": "2450",
+      "road": "Lancaster Road",
+      "type": "building/commercial",
+      "displayName": "2450, Lancaster Road, Sheffield Glen, Alta Vista, Ottawa, Eastern Ontario, Ontario, K1G 3P8, Canada"
+    }
+  },
+  "2544 bank street, ottawa": {
+    "query": "2544 Bank St, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.353597,
+      "lon": -75.6413609,
+      "houseNumber": "2544",
+      "road": "Bank Street",
+      "type": "building/commercial",
+      "displayName": "2544, Bank Street, South Keys, Gloucester-Southgate, Ottawa, Eastern Ontario, Ontario, K1T 1M8, Canada"
+    }
+  },
+  "2590 carp road, ottawa": {
+    "query": "2590 Carp Rd, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.2970437,
+      "lon": -75.9765809,
+      "houseNumber": "2590",
+      "road": "Carp Road",
+      "type": "building/yes",
+      "displayName": "2590, Carp Road, West Carleton-March, Ottawa, Eastern Ontario, Ontario, K2T 0N2, Canada"
+    }
+  },
+  "261 centrepointe drive, ottawa": {
+    "query": "261 Centrepointe Dr, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3392614,
+      "lon": -75.7716376,
+      "houseNumber": "261",
+      "road": "Centrepointe Drive",
+      "type": "amenity/veterinary",
+      "displayName": "Centrepointe Animal Hospital, 261, Centrepointe Drive, Centrepointe, College, Nepean, Ottawa, Eastern Ontario, Ontario, K2G 6E8, Canada"
+    }
+  },
+  "2662 innes road, ottawa": {
+    "query": "2662 Innes Rd, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.4315605,
+      "lon": -75.5624437,
+      "houseNumber": "2662",
+      "road": "Innes Road",
+      "type": "amenity/fast_food",
+      "displayName": "Sushi 29, 2662, Innes Road, Blackburn Hamlet, Orléans West-Innes, Ottawa, Eastern Ontario, Ontario, K1B 3J7, Canada"
+    }
+  },
+  "2730 iris street, ottawa": {
+    "query": "2730 Iris St, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.347616,
+      "lon": -75.7868781,
+      "houseNumber": "2730",
+      "road": "Iris Street",
+      "type": "amenity/fast_food",
+      "displayName": "Supreme Kabob House, 2730, Iris Street, College, Ottawa, Eastern Ontario, Ontario, K2C 1E6, Canada"
+    }
+  },
+  "2786 lancaster road, ottawa": {
+    "query": "2786 Lancaster Rd, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3945159,
+      "lon": -75.6054496,
+      "houseNumber": "2786",
+      "road": "Lancaster Road",
+      "type": "shop/cannabis",
+      "displayName": "Pakalolo Cannabis, 2786, Lancaster Road, Alta Vista, Ottawa, Eastern Ontario, Ontario, K1B 4Z4, Canada"
+    }
+  },
+  "287 queen mary street, ottawa": {
+    "query": "287 Queen Mary St, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.425277,
+      "lon": -75.6531047,
+      "houseNumber": "287",
+      "road": "Queen Mary Street",
+      "type": "amenity/fast_food",
+      "displayName": "Soleil des Iles, 287, Queen Mary Street, Overbrook, Rideau-Rockcliffe, Ottawa, Eastern Ontario, Ontario, K1J 9L9, Canada"
+    }
+  },
+  "2900 gibford drive, ottawa": {
+    "query": "2900 Gibford Dr, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3426452,
+      "lon": -75.6687864,
+      "houseNumber": "2900",
+      "road": "Gibford Drive",
+      "type": "amenity/doctors",
+      "displayName": "Dr. Khaled Mahmoud Dahche, 2900, Gibford Drive, South Keys, Gloucester-Southgate, Ottawa, Eastern Ontario, Ontario, K1V 2L9, Canada"
+    }
+  },
+  "2916 carling avenue, ottawa": {
+    "query": "2916 Carling Ave, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3565614,
+      "lon": -75.8009085,
+      "houseNumber": "2916",
+      "road": "Carling Avenue",
+      "type": "amenity/fast_food",
+      "displayName": "Grab N' Eat, 2916, Carling Avenue, Fairfield Heights, Bay, Ottawa, Eastern Ontario, Ontario, K2B 6G2, Canada"
+    }
+  },
+  "2924 carling avenue, ottawa": {
+    "query": "2924 Carling Ave, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3564503,
+      "lon": -75.8012525,
+      "houseNumber": "2924",
+      "road": "Carling Avenue",
+      "type": "amenity/restaurant",
+      "displayName": "Thilaks, 2924, Carling Avenue, Fairfield Heights, Bay, Ottawa, Eastern Ontario, Ontario, K2B 7K1, Canada"
+    }
+  },
+  "3059 carling avenue, ottawa": {
+    "query": "3059 Carling Ave, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3545995,
+      "lon": -75.8073776,
+      "houseNumber": "3059",
+      "road": "Carling Avenue",
+      "type": "building/retail",
+      "displayName": "3059, Carling Avenue, Fairfield Heights, Bay, Ottawa, Eastern Ontario, Ontario, K2B 7K4, Canada"
+    }
+  },
+  "3098 carling avenue, ottawa": {
+    "query": "3098 Carling Ave, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3541039,
+      "lon": -75.8060343,
+      "houseNumber": "3098",
+      "road": "Carling Avenue",
+      "type": "building/retail",
+      "displayName": "LifeLabs, 3098, Carling Avenue, Fairfield Heights, Bay, Nepean, Ottawa, Eastern Ontario, Ontario, K2B 7K2, Canada"
+    }
+  },
+  "319 saint laurent boulevard, ottawa": {
+    "query": "319 St. Laurent Blvd, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.4502685,
+      "lon": -75.6517055,
+      "houseNumber": "319",
+      "road": "St-Laurent Boulevard",
+      "type": "amenity/restaurant",
+      "displayName": "Idriss Mediterranean Restaurant, 319, St-Laurent Boulevard, Rideau-Rockcliffe, Ottawa, Eastern Ontario, Ontario, K1K 4J6, Canada"
+    }
+  },
+  "329 march road, ottawa": {
+    "query": "329 March Rd, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3353802,
+      "lon": -75.9084464,
+      "houseNumber": "329",
+      "road": "March Road",
+      "type": "building/retail",
+      "displayName": "329, March Road, Kanata, Kanata North, Ottawa, Eastern Ontario, Ontario, K2K 2E1, Canada"
+    }
+  },
+  "332 greber boulevard, gatineau": {
+    "query": "332 Boulevard Gréber, Gatineau, Quebec, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.4780855,
+      "lon": -75.7015783,
+      "houseNumber": "332",
+      "road": "Boulevard Gréber",
+      "type": "building/retail",
+      "displayName": "332, Boulevard Gréber, Gatineau, Outaouais, Quebec, J8T 8H4, Canada"
+    }
+  },
+  "34 highbury park drive, ottawa": {
+    "query": "34 Highbury Park Dr, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.2774502,
+      "lon": -75.7485534,
+      "houseNumber": "34",
+      "road": "Highbury Park Drive",
+      "type": "building/retail",
+      "displayName": "34, Highbury Park Drive, Barrhaven East, Nepean, Ottawa, Eastern Ontario, Ontario, K2J 5V7, Canada"
+    }
+  },
+  "3625 rivergate way, ottawa": {
+    "query": "3625 Rivergate Way, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3458135,
+      "lon": -75.6926041,
+      "houseNumber": "3625",
+      "road": "Rivergate Way",
+      "type": "amenity/restaurant",
+      "displayName": "Vittoria Trattoria, 3625, Rivergate Way, River, Ottawa, Eastern Ontario, Ontario, K1V 1Z9, Canada"
+    }
+  },
+  "407 laurier avenue west, ottawa": {
+    "query": "407 Laurier Ave W, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.4177361,
+      "lon": -75.7023113,
+      "houseNumber": "407",
+      "road": "Laurier Avenue West",
+      "type": "amenity/food_court",
+      "displayName": "Minto Place Food Court, 407, Laurier Avenue West, Centretown, Somerset, Ottawa, Eastern Ontario, Ontario, K1R 5C1, Canada"
+    }
+  },
+  "471 terry fox drive, ottawa": {
+    "query": "471 Terry Fox Dr, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3124803,
+      "lon": -75.934087,
+      "houseNumber": "471",
+      "road": "Terry Fox Drive",
+      "type": "building/retail",
+      "displayName": "471, Terry Fox Drive, Kanata, Kanata North, Ottawa, Eastern Ontario, Ontario, K2T 0A4, Canada"
+    }
+  },
+  "474 hazeldean road, ottawa": {
+    "query": "474 Hazeldean Rd, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.297298,
+      "lon": -75.8877313,
+      "houseNumber": "474",
+      "road": "Hazeldean Road",
+      "type": "amenity/kindergarten",
+      "displayName": "The PlaySpace, 474, Hazeldean Road, Kanata, Kanata South, Ottawa, Eastern Ontario, Ontario, K2L 4E5, Canada"
+    }
+  },
+  "500 terminal avenue, ottawa": {
+    "query": "500 Terminal Ave, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.4144904,
+      "lon": -75.647239,
+      "houseNumber": "500",
+      "road": "Terminal Avenue",
+      "type": "shop/department_store",
+      "displayName": "Winners, 500, Terminal Avenue, Eastway Gardens, Alta Vista, Ottawa, Eastern Ontario, Ontario, K1G 0Z3, Canada"
+    }
+  },
+  "5031 bank street, ottawa": {
+    "query": "5031 Bank St, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3892642,
+      "lon": -75.6779113,
+      "houseNumber": null,
+      "road": "Bank Street",
+      "type": "highway/primary",
+      "displayName": "Bank Street, Old Ottawa South, Capital, Ottawa, Eastern Ontario, Ontario, K1H 7X5, Canada"
+    }
+  },
+  "5104 kanata avenue, ottawa": {
+    "query": "5104 Kanata Ave, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3204657,
+      "lon": -75.9273934,
+      "houseNumber": null,
+      "road": "Kanata Avenue",
+      "type": "highway/tertiary",
+      "displayName": "Kanata Avenue, Kanata, Kanata North, Ottawa, Eastern Ontario, Ontario, K2T 0A4, Canada"
+    }
+  },
+  "52 antares drive, ottawa": {
+    "query": "52 Antares Dr, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.33106,
+      "lon": -75.7106456,
+      "houseNumber": "52",
+      "road": "Antares Drive",
+      "type": "building/commercial",
+      "displayName": "Antares Plaza, 52, Antares Drive, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2E 7V2, Canada"
+    }
+  },
+  "5556 manotick main street, ottawa": {
+    "query": "5556 Manotick Main St, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.224165,
+      "lon": -75.6836507,
+      "houseNumber": "5556",
+      "road": "Manotick Main Street",
+      "type": "building/yes",
+      "displayName": "5556, Manotick Main Street, Manotick, Rideau-Jock, Ottawa, Eastern Ontario, Ontario, K4M 1A3, Canada"
+    }
+  },
+  "575 gladstone avenue, ottawa": {
+    "query": "575 Gladstone Ave, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.4094826,
+      "lon": -75.7007253,
+      "houseNumber": "575",
+      "road": "Gladstone Avenue",
+      "type": "amenity/restaurant",
+      "displayName": "Delina's, 575, Gladstone Avenue, Chinatown, Centretown, Somerset, Ottawa, Eastern Ontario, Ontario, K1R 5P2, Canada"
+    }
+  },
+  "5754 hazeldean road, ottawa": {
+    "query": "5754 Hazeldean Rd, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.2814054,
+      "lon": -75.9135136,
+      "houseNumber": "5754",
+      "road": "Hazeldean Road",
+      "type": "building/yes",
+      "displayName": "5754, Hazeldean Road, Stittsville, Ottawa, Eastern Ontario, Ontario, K2S 2Z8, Canada"
+    }
+  },
+  "605 longfields drive, ottawa": {
+    "query": "605 Longfields Dr, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.2850712,
+      "lon": -75.7453905,
+      "houseNumber": "605",
+      "road": "Longfields Drive",
+      "type": "building/retail",
+      "displayName": "605, Longfields Drive, Longfields, Barrhaven East, Nepean, Ottawa, Eastern Ontario, Ontario, K2J 4T1, Canada"
+    }
+  },
+  "6179 perth street, ottawa": {
+    "query": "6179 Perth St, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.194085,
+      "lon": -75.8430417,
+      "houseNumber": "6179",
+      "road": "Perth Street",
+      "type": "building/commercial",
+      "displayName": "6179, Perth Street, Rideau-Jock, Ottawa, Eastern Ontario, Ontario, K0A 2Z0, Canada"
+    }
+  },
+  "68 wylie avenue, ottawa": {
+    "query": "68 Wylie Ave, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3546852,
+      "lon": -75.8068956,
+      "houseNumber": "68",
+      "road": "Wylie Avenue",
+      "type": "amenity/fast_food",
+      "displayName": "Chili Craft Pizza, 68, Wylie Avenue, Fairfield Heights, Bay, Ottawa, Eastern Ontario, Ontario, K2B 7K4, Canada"
+    }
+  },
+  "70 bongard avenue, ottawa": {
+    "query": "70 Bongard Ave, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3313764,
+      "lon": -75.714393,
+      "houseNumber": "70",
+      "road": "Bongard Avenue",
+      "type": "building/industrial",
+      "displayName": "70, Bongard Avenue, Knoxdale-Merivale, Nepean, Ottawa, Eastern Ontario, Ontario, K2G 1E7, Canada"
+    }
+  },
+  "706 somerset street west, ottawa": {
+    "query": "706 Somerset St W, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.4107304,
+      "lon": -75.707152,
+      "houseNumber": "706",
+      "road": "Somerset Street West",
+      "type": "amenity/restaurant",
+      "displayName": "Chili Chili Restaurant, 706, Somerset Street West, Chinatown, Centretown, Somerset, Ottawa, Eastern Ontario, Ontario, K1R 6P5, Canada"
+    }
+  },
+  "74 greber boulevard, gatineau": {
+    "query": "74 Bd Gréber, Gatineau, Quebec, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.4637186,
+      "lon": -75.7010891,
+      "houseNumber": "74",
+      "road": "Boulevard Gréber",
+      "type": "shop/craft",
+      "displayName": "À L'Échelle Du Monde, 74, Boulevard Gréber, Gatineau, Outaouais, Quebec, J8T 3P8, Canada"
+    }
+  },
+  "77 montreal road, ottawa": {
+    "query": "77 Montréal Rd, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.4338324,
+      "lon": -75.6677215,
+      "houseNumber": "77",
+      "road": "Montréal Road",
+      "type": "amenity/fast_food",
+      "displayName": "Aztec Tacos, 77, Montréal Road, Vanier, Rideau-Vanier, Ottawa, Eastern Ontario, Ontario, K1N 7W8, Canada"
+    }
+  },
+  "782 eagleson road, ottawa": {
+    "query": "782 Eagleson Rd, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.2805297,
+      "lon": -75.865176,
+      "houseNumber": "782",
+      "road": "Eagleson Road",
+      "type": "building/yes",
+      "displayName": "782, Eagleson Road, Kanata, Kanata South, Ottawa, Eastern Ontario, Ontario, K2M 0A7, Canada"
+    }
+  },
+  "83 holland avenue, ottawa": {
+    "query": "83 Holland Ave, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.4009365,
+      "lon": -75.7323327,
+      "houseNumber": "83",
+      "road": "Holland Avenue",
+      "type": "amenity/restaurant",
+      "displayName": "La Cabana, 83, Holland Avenue, Wellington Village, Hintonburg, Kitchissippi, Ottawa, Eastern Ontario, Ontario, K1Y 0Y1, Canada"
+    }
+  },
+  "848 merivale road, ottawa": {
+    "query": "848 Merivale Rd, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3852615,
+      "lon": -75.7326685,
+      "houseNumber": "848",
+      "road": "Merivale Road",
+      "type": "shop/convenience",
+      "displayName": "MF Foodmart, 848, Merivale Road, Carlington, River, Ottawa, Eastern Ontario, Ontario, K1Z 6A1, Canada"
+    }
+  },
+  "86 forward avenue, ottawa": {
+    "query": "86 Forward Ave, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.4093374,
+      "lon": -75.7333799,
+      "houseNumber": "86",
+      "road": "Forward Avenue",
+      "type": "building/commercial",
+      "displayName": "86, Forward Avenue, Mechanicsville, Hintonburg, Kitchissippi, Ottawa, Eastern Ontario, Ontario, K1Y 4M2, Canada"
+    }
+  },
+  "943 carling avenue, ottawa": {
+    "query": "943 Carling Ave, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.3466069,
+      "lon": -75.8768647,
+      "houseNumber": null,
+      "road": "Carling Avenue",
+      "type": "highway/secondary",
+      "displayName": "Carling Avenue, Bay, Nepean, Ottawa, Eastern Ontario, Ontario, K2K 2A1, Canada"
+    }
+  },
+  "956 merivale road, ottawa": {
+    "query": "956 Merivale Rd, Ottawa, Ontario, Canada",
+    "requests": 1,
+    "date": "2026-12-16",
+    "result": {
+      "lat": 45.381539,
+      "lon": -75.7335256,
+      "houseNumber": "956",
+      "road": "Merivale Road",
+      "type": "building/commercial",
+      "displayName": "956, Merivale Road, Carlington, River, Ottawa, Eastern Ontario, Ontario, K1Z 6A1, Canada"
+    }
+  }
+}
