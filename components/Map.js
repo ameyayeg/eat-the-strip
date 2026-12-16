@@ -2,7 +2,7 @@ import { MapContainer, Marker, TileLayer, Popup } from 'react-leaflet'
 import 'leaflet/dist/leaflet.css'
 import L from 'leaflet'
 import Link from 'next/link'
-import { useMemo } from 'react'
+import { Fragment, useMemo } from 'react'
 import styles from './Map.module.css'
 
 const iconOptions = {
@@ -40,8 +40,9 @@ function groupByPosition(places) {
 }
 
 // places: [{ slug, name, lat, lon, source, closed }], from utils/location.js.
-// A pin is grey when every place there is marked closed.
-export default function RestaurantMap({ places }) {
+// A pin is grey when every place there is marked closed. Group wraps the pins
+// (components/ClusterMap.js).
+export default function RestaurantMap({ places, Group = Fragment }) {
   const groups = useMemo(() => groupByPosition(places), [places])
   const credits = Object.keys(CREDITS).filter((source) =>
     places.some((place) => place.source === source)
@@ -68,34 +69,43 @@ export default function RestaurantMap({ places }) {
           attribution='© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
           url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
         />
-        {groups.map(([key, group]) => (
-          <Marker
-            key={key}
-            position={[group[0].lat, group[0].lon]}
-            icon={group.every(({ closed }) => closed) ? greyIcon : icon}
-            alt={group.map(({ name }) => name).join(', ')}
-          >
-            <Popup maxWidth={240} minWidth={160}>
-              {group.length > 1 && (
-                <strong className={styles.count}>
-                  {group.length} restaurants here
-                </strong>
-              )}
-              <ul className={styles.list}>
-                {group.map(({ slug, name, closed }) => (
-                  <li key={slug}>
-                    <Link href={`/blog/${slug}`}>
-                      <a className={styles.link}>
-                        <span className={styles.name}>{name}</span>
-                        {closed && <span className={styles.closed}>Closed</span>}
-                      </a>
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </Popup>
-          </Marker>
-        ))}
+        <Group>
+          {groups.map(([key, group]) => {
+            const allClosed = group.every(({ closed }) => closed)
+            return (
+              <Marker
+                // Leaflet only reads most options once, so a pin that gains or
+                // loses a restaurant is made again.
+                key={`${key} ${group.length}`}
+                position={[group[0].lat, group[0].lon]}
+                icon={allClosed ? greyIcon : icon}
+                alt={group.map(({ name }) => name).join(', ')}
+                restaurants={group.length}
+                allClosed={allClosed}
+              >
+                <Popup maxWidth={240} minWidth={160}>
+                  {group.length > 1 && (
+                    <strong className={styles.count}>
+                      {group.length} restaurants here
+                    </strong>
+                  )}
+                  <ul className={styles.list}>
+                    {group.map(({ slug, name, closed }) => (
+                      <li key={slug}>
+                        <Link href={`/blog/${slug}`}>
+                          <a className={styles.link}>
+                            <span className={styles.name}>{name}</span>
+                            {closed && <span className={styles.closed}>Closed</span>}
+                          </a>
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </Popup>
+              </Marker>
+            )
+          })}
+        </Group>
       </MapContainer>
       {credits.length > 0 && (
         <p className={styles.credit}>

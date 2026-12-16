@@ -21,7 +21,7 @@ export async function getStaticProps() {
   return { props: { places } }
 }
 
-const MapWithNoSSR = dynamic(() => import('../../components/Map'), {
+const MapWithNoSSR = dynamic(() => import('../../components/ClusterMap'), {
   ssr: false,
 })
 

@@ -3,6 +3,29 @@
   opacity: 0.75;
 }
 
+.cluster {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ee802f;
+  border: 3px solid #fff;
+  border-radius: 50%;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.5);
+  color: #111;
+  font-family: var(--font-family-roboto);
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
 .count {
   display: block;
   margin-bottom: 0.25rem;
