@@ -281,33 +281,10 @@ async function lookUp(parsed, entry, save) {
   }
 }
 
-// Only for comparing with the coordinates in the posts, until those go.
-function fromOldPin({ positives, negatives }, { lat, lon }) {
-  if (positives == null || negatives == null) return null
-  const rad = Math.PI / 180
-  const x = (lon - negatives) * rad * Math.cos(((lat + positives) / 2) * rad)
-  return Math.round(6371000 * Math.hypot(x, (lat - positives) * rad))
-}
-
 function report(posts, cache) {
-  const help = []
-  const away = []
-  posts.forEach((post) => {
-    const entry = post.parsed && cache[post.parsed.key]
-    if (entry && entry.result) {
-      away.push({ post, entry, metres: fromOldPin(post, entry.result) })
-    } else help.push({ post, entry })
-  })
-
-  console.log('\nFAR FROM THE OLD PIN (over 150 m)')
-  away
-    .filter(({ metres }) => metres > 150)
-    .sort((a, b) => b.metres - a.metres)
-    .forEach(({ post, entry, metres }) =>
-      console.log(
-        `  ${metres} m  ${post.title} | ${post.address} | ${entry.result.displayName} (${entry.result.lat}, ${entry.result.lon})`
-      )
-    )
+  const help = posts
+    .map((post) => ({ post, entry: post.parsed && cache[post.parsed.key] }))
+    .filter(({ entry }) => !entry || !entry.result)
 
   console.log('\nNEEDS HELP (no pin)')
   help.forEach(({ post, entry }) => {
@@ -334,13 +311,10 @@ function report(posts, cache) {
     }
   })
 
-  const metres = away.map((item) => item.metres).sort((a, b) => a - b)
   console.log(
-    `\n${posts.length} restaurants: ${away.length} with a pin, ${
-      help.length
-    } need help. From the old pin: median ${
-      metres[Math.floor(metres.length / 2)]
-    } m, 90th percentile ${metres[Math.floor(metres.length * 0.9)]} m`
+    `\n${posts.length} restaurants: ${
+      posts.length - help.length
+    } with a pin, ${help.length} need help`
   )
 }
 
