@@ -13,7 +13,10 @@
 //
 // Sources: Nominatim (OpenStreetMap), then the official civic addresses of the
 // City of Ottawa and the Province of New Brunswick. Each result says which, and
-// the maps credit them (components/Map.js).
+// the maps credit them (components/MapCredit.js).
+//
+// How it all fits together, and what to do after adding a restaurant:
+// docs/maps.md.
 //
 // data/geocode-cache.json is generated: never edit it by hand. It is stored by
 // address, so editing an address in the CMS leaves the old result behind.
@@ -383,36 +386,55 @@ async function build() {
       if (!cache[key]) cache[key] = entry
     })
   }
+  const hasPin = ({ parsed }) => Boolean(parsed && cache[parsed.key]?.result)
+  const saved = posts.filter(hasPin).length
   const todo = pending(posts, cache)
+  const overLimit = new Set(
+    todo.slice(BUILD_LIMIT).map(({ parsed }) => parsed.key)
+  )
+  const errors = {}
   for (const { parsed, entry } of todo.slice(0, BUILD_LIMIT)) {
     try {
       await lookUp(parsed, entry, () => {
         cache[parsed.key] = entry
       })
     } catch (error) {
-      console.warn(`Map: skipped ${parsed.key} (${error.message})`)
+      errors[parsed.key] = error.message
     }
   }
   saveCache(cache)
   fs.mkdirSync(path.dirname(BUILD_CACHE), { recursive: true })
   fs.copyFileSync(CACHE, BUILD_CACHE)
 
-  const missing = posts.filter(
-    ({ parsed }) => !parsed || !cache[parsed.key]?.result
+  // Each restaurant counts once: saved, new, skipped or failed.
+  const missing = posts.filter((post) => !hasPin(post))
+  const skipped = missing.filter(
+    ({ parsed }) => parsed && overLimit.has(parsed.key)
   )
-  if (missing.length) {
+  const failed = missing.filter((post) => !skipped.includes(post))
+  console.log(
+    `Geocode: ${posts.length} addresses, ${saved} saved, ${
+      posts.length - saved - missing.length
+    } new lookups, ${skipped.length} skipped, ${failed.length} failed`
+  )
+  skipped.forEach(({ title, address }) =>
     console.warn(
-      `Map: no pin for ${missing.length} restaurants. Run "npm run geocode" for details.`
+      `Geocode: skipped: ${title}, ${address} (limit of ${BUILD_LIMIT} lookups per build)`
     )
-    missing.forEach(({ title, address }) =>
-      console.warn(`  ${title}: ${address}`)
-    )
-  }
+  )
+  failed.forEach(({ title, address, parsed }) => {
+    const reason = !parsed
+      ? 'address could not be read'
+      : errors[parsed.key] || 'no matching building'
+    console.warn(`Geocode: failed: ${title}, ${address} (${reason})`)
+  })
 }
 
 const [mode] = process.argv.slice(2)
 if (mode === '--build') {
-  build().catch((error) => console.warn(`Map: no lookups (${error.message})`))
+  build().catch((error) =>
+    console.warn(`Geocode: stopped (${error.message})`)
+  )
 } else if (mode === '--report') {
   report(readPosts(), readJson(CACHE))
 } else if (mode) {
