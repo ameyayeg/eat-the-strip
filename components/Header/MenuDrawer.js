@@ -30,26 +30,35 @@ const MenuDrawer = ({ id, open, onClose, returnFocusTo }) => {
       // Lock page scrolling (this also works for touch scrolling on iPhones):
       // pin the page where it is, keep the scrollbar's space so nothing
       // jumps, and put the scroll position back when the menu closes.
+      // Pin Next.js's wrapper, never <body>: a full-screen Google ad opened
+      // from a menu link saves the body's position and puts it back after the
+      // menu has closed, which left the whole site pinned and narrow.
+      const wrapper = document.getElementById('__next')
+      const page = wrapper.style
       const scrollY = window.scrollY
       const scrollbar = window.innerWidth - document.documentElement.clientWidth
-      const body = document.body.style
       const saved = {
-        position: body.position,
-        top: body.top,
-        width: body.width,
-        paddingRight: body.paddingRight,
+        position: page.position,
+        top: page.top,
+        width: page.width,
+        paddingRight: page.paddingRight,
+        zIndex: page.zIndex,
       }
-      body.position = 'fixed'
-      body.top = `-${scrollY}px`
-      body.width = '100%'
-      if (scrollbar > 0) body.paddingRight = `${scrollbar}px`
+      // Its place on screen, which includes any space an ad adds above it.
+      page.top = `${wrapper.getBoundingClientRect().top}px`
+      page.position = 'fixed'
+      page.width = '100%'
+      // The panel's own level (MenuDrawer.module.css), so the open menu still
+      // covers anything beside the wrapper at a lower level, such as ads.
+      page.zIndex = '1100'
+      if (scrollbar > 0) page.paddingRight = `${scrollbar}px`
       const first = panel.current && panel.current.querySelector('nav a')
       if (first) first.focus()
 
       const release = trapFocus(panel.current, onClose)
       return () => {
         release()
-        Object.assign(body, saved)
+        Object.assign(page, saved)
         window.scrollTo(0, scrollY)
       }
     }
