@@ -9,10 +9,8 @@ author: Danielle Jeffery
 date: October 23, 2023 10:02 PM
 thumbnail: /uploads/img_2318.jpeg
 closed: true
-positives: 45.326035303411004
 image: /uploads/img_2309.jpeg
 rating: 5
-negatives: -75.71985668128269
 ---
 
 We usually drive to Montreal to buy a specific type of kebab from the Indian subcontinent.

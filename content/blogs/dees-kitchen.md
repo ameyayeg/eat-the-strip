@@ -8,8 +8,6 @@ author: Ameya Charnalia
 date: March 13, 2026 9:31 PM
 thumbnail: /uploads/img_1134.jpeg
 closed: false
-positives: 45.936454327769866
-negatives: -66.60945032946209
 image: /uploads/img_1124.jpeg
 ---
 Just off Riverside Drive, a little removed from the busier parts of the city, sits Dee’s Kitchen. From the outside it’s easy to miss, another modest storefront in a quiet strip of businesses. But the moment you step inside, the smell tells you exactly where you are. Rich spices hang in the air, the unmistakable aroma of Nigerian cooking drifting from the kitchen.

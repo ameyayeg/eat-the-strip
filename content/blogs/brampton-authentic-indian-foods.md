@@ -13,8 +13,6 @@ author: Ameya Charnalia
 date: May 26, 2024 8:28 PM
 thumbnail: /uploads/img_4411.jpeg
 rating: 5
-positives: 45.342216620123345
-negatives: -75.75553872071636
 image: /uploads/img_4408.jpeg
 ---
 Ravinder moved to Canada around the same time I arrived here to study at university. While we both were disappointed with the lack of authentic Punjabi fare in the Ottawa area, only one of us decided to do something about it.

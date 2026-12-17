@@ -14,8 +14,6 @@ author: Ameya Charnalia
 date: July 8, 2024 7:52 PM
 thumbnail: /uploads/img_5425.jpeg
 rating: 4
-positives: 45.466306753719834
-negatives: -75.53446341080655
 image: /uploads/img_5430.jpeg
 ---
 It was in the spring of 2023, not too long after we launched Eat the Strip, that one of our readers wrote to us to check out Saigon Bistro.

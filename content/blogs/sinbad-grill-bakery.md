@@ -11,8 +11,6 @@ author: Ameya Charnalia
 date: September 7, 2026 10:41 PM
 thumbnail: /uploads/img_3024.jpeg
 closed: false
-positives: 45.38583456319106
-negatives: -75.6135190406005
 image: /uploads/img_3016.jpeg
 youtube: https://www.youtube.com/shorts/fIXqfYzc5kE
 cbc: https://www.cbc.ca/listen/live-radio/1-100-ottawa-morning/clip/16237623-eat-strip-sinbad-grill-and-bakery

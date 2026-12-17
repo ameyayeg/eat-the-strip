@@ -8,8 +8,6 @@ author: Ameya Charnalia
 date: November 4, 2025 10:25 AM
 thumbnail: /uploads/img_0263.jpeg
 closed: false
-positives: 45.91922120569853
-negatives: -66.62012422523459
 image: /uploads/img_0256.jpeg
 ---
 Freddy Bean Roasters sits in a quiet commercial plaza on Wilsey Road, a few minutes down from Maybee Brewing Company—a good spot to grab a lager on a warm afternoon. Inside, sunlight fills the space. Jazz hums softly through the speakers, framed comic book covers line the walls, and a few small tables sit beneath a row of leafy plants on the window sills. The wood-panelled counter up front is dotted with cookies and Halloween décor, giving the place a cozy, lived-in feel.

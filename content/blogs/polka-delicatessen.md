@@ -12,8 +12,6 @@ author: Ameya Charnalia
 date: January 31, 2025 8:05 PM
 thumbnail: /uploads/img_7505.jpeg
 closed: false
-positives: 45.376596110450535
-negatives: -75.64696305071382
 image: /uploads/img_7497.jpeg
 cbc: https://www.cbc.ca/listen/live-radio/1-100-ottawa-morning/clip/16126127-eat-strip-polka-delicatessen
 cbcAudio: https://mp3.cbc.ca/radio/2025/02/05/dave-SXNRXx1w-20250205.mp3

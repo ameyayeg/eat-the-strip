@@ -12,8 +12,6 @@ author: Ameya Charnalia
 date: June 1, 2023 10:55 AM
 thumbnail: /uploads/img_0505.jpeg
 rating: 4
-positives: 45.35412103290675
-negatives: -75.80604494722232
 image: /uploads/img_0510.jpeg
 ---
 Growing up in a Delhi neighbourhood with a large Afghan refugee population, I grew accustomed to Afghan shops and restaurants on nearly every street corner. 

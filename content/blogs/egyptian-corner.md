@@ -13,8 +13,6 @@ author: Ameya Charnalia
 date: July 16, 2025 6:07 PM
 thumbnail: /uploads/img_9223.jpeg
 closed: false
-positives: 45.379753780666505
-negatives: -75.66783704753352
 image: /uploads/img_9219.jpeg
 youtube: https://www.youtube.com/shorts/X69FxGO3k8s
 cbc: https://www.cbc.ca/listen/live-radio/1-100-ottawa-morning/clip/16159526-eat-strip-egyptian-corner

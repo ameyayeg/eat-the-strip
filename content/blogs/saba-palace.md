@@ -13,8 +13,6 @@ author: Ameya Charnalia
 date: November 1, 2026 12:15 PM
 thumbnail: /uploads/img_3809.jpeg
 closed: false
-positives: 45.29745813694996
-negatives: -75.57965028614917
 image: /uploads/img_3800.jpeg
 youtube: https://www.youtube.com/shorts/eSPCM0TA3Gg
 cbc: https://www.cbc.ca/listen/live-radio/1-100-ottawa-morning/clip/16247191-eat-strip-saba-palace

@@ -8,8 +8,6 @@ author: Ameya Charnalia
 date: October 8, 2025 11:05 PM
 thumbnail: /uploads/1946.png
 closed: false
-positives: 45.97544668264364
-negatives: -66.6457385763276
 image: /uploads/img_0008.jpeg
 ---
 You wouldn’t know it was there unless you were bowling a Wednesday league, grabbing beers with friends, or grew up on Fredericton’s North Side. But tucked just off Main Street, behind a wide façade that once promised little more than coffee and candlepin, sits a place that’s slowly turning into one of the city’s best-kept burger secrets. It’s called The Drome—and it might just be serving one of the best smash burgers in town.

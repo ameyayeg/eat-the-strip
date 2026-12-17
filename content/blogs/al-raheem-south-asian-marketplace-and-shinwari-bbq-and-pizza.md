@@ -12,8 +12,6 @@ author: Danielle Jeffery
 date: April 20, 2023 4:54 PM
 thumbnail: /uploads/img_9637.jpeg
 rating: 4
-positives: 45.27738348871281
-negatives: -75.74861785342175
 image: /uploads/img_9788.jpg
 ---
 There’s this amazing pizza place in Edinburgh called Pizza Pakwan that we went to three times in two weeks during our trip to Scotland in 2022.

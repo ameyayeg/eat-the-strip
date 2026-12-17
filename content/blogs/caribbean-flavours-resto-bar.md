@@ -9,10 +9,8 @@ author: Danielle Jeffery
 date: August 27, 2023 5:43 PM
 thumbnail: /uploads/img_1593.jpeg
 closed: true
-positives: 45.381931752109665
 image: /uploads/img_1589.jpeg
 rating: 5
-negatives: -75.73220634631873
 ---
 Caribbean Flavours Resto-Bar is a new delight in our neighbourhood, having opened less than three months ago. If you’re driving south on Merivale Road from Carling Avenue, you could blink and miss it, but the colourful sign will hopefully catch your eye.
 

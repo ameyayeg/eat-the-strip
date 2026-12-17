@@ -8,8 +8,6 @@ author: Ameya Charnalia
 date: December 11, 2025 3:38 PM
 thumbnail: /uploads/img_0490.jpeg
 closed: false
-positives: 45.95145461686585
-negatives: -66.68583948333735
 image: /uploads/img_0486.jpeg
 ---
 I walk into the mall and follow the scent, letting it guide me down a hallway to an industrial-style space across from the Riverview Ford Lincoln, where two women greet me warmly. One of them, Omowale—also known as Moe—runs the place, and her friend helps out behind the counter. The room is simple but clean, a Christmas tree tucked by the entrance, a few tables lining the space, and stools along small ledges on either side. At the back, the kitchen is large but quiet; both women are behind the counter, lifting the lids off buffet-style trays to reveal sizzling curries and glistening fried rice, steam curling into the air and carrying rich, inviting aromas that make it impossible not to take notice.

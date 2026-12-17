@@ -9,8 +9,6 @@ author: Ameya Charnalia
 date: June 1, 2025 8:50 PM
 thumbnail: /uploads/img_8790.jpeg
 closed: true
-positives: 45.356508016378214
-negatives: -75.80124308030582
 image: /uploads/img_8788.jpeg
 cbc: https://www.cbc.ca/listen/live-radio/1-100-ottawa-morning/clip/16151260-eat-strip-thilaks
 cbcAudio: https://mp3.cbc.ca/radio/2025/06/09/dave-2Ftbz6jI-20250609.mp3

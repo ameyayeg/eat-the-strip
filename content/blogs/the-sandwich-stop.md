@@ -10,8 +10,6 @@ author: Ameya Charnalia
 date: March 7, 2025 2:17 PM
 thumbnail: /uploads/img_7834.jpeg
 closed: false
-positives: 45.38608714903148
-negatives: -75.6135722824768
 image: /uploads/img_7826.jpeg
 youtube: https://www.youtube.com/shorts/WpVIqU72BkI
 cbc: https://www.cbc.ca/listen/live-radio/1-100-ottawa-morning/clip/16133452-eat-strip-the-sandwich-stop

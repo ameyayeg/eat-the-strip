@@ -16,8 +16,6 @@ author: Ameya Charnalia
 date: November 8, 2026 11:12 PM
 thumbnail: /uploads/img_3887.jpeg
 closed: false
-positives: 45.28496019933394
-negatives: -75.74534055402862
 image: /uploads/img_3877.jpeg
 youtube: https://www.youtube.com/shorts/otcAfwuEiOc
 cbc: https://www.cbc.ca/listen/live-radio/1-100-ottawa-morning/clip/16248962-eat-strip-spiceylon

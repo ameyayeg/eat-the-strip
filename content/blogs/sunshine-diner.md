@@ -8,8 +8,6 @@ author: Ameya Charnalia
 date: April 1, 2026 1:30 PM
 thumbnail: /uploads/img_1239.jpeg
 closed: false
-positives: 45.96376447159832
-negatives: -66.66237332820496
 image: /uploads/sunshine_diner_exterior.jpeg
 ---
 There are places you walk into and immediately know what you’re getting. And then there are places like Sunshine Diner, tucked just off Brookmount, where it takes a few minutes before you realize what makes it special.

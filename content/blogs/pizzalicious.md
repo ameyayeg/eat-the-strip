@@ -14,8 +14,6 @@ author: Ameya Charnalia
 date: March 9, 2024 11:28 AM
 thumbnail: /uploads/img_3913.jpeg
 rating: 4
-positives: 45.3797638761685
-negatives: -75.73282306415233
 image: /uploads/img_3833.jpeg
 ---
 Everywhere you look there seems to be a new pizza place popping up along Merivale Road.

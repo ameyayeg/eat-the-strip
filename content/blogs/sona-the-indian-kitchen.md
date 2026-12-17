@@ -13,8 +13,6 @@ author: Ameya Charnalia
 date: February 28, 2024 9:16 AM
 thumbnail: /uploads/img_3868.jpeg
 rating: 5
-positives: 45.352690571495984
-negatives: -75.6509608190292
 image: /uploads/img_3864.jpeg
 ---
 A taste of the homeland is never too far away in Ottawa.

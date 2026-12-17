@@ -12,8 +12,6 @@ author: Ameya Charnalia
 date: July 15, 2024 9:16 PM
 thumbnail: /uploads/img_5503.jpeg
 rating: 5
-positives: 45.28123541288158
-negatives: -75.91307093384637
 image: /uploads/img_5496.jpeg
 ---
 In late June we received an email from one of our readers recommending we make a trip to Stittsville to try a new sushi place that was getting people in the area talking.

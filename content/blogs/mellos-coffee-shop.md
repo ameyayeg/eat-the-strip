@@ -12,8 +12,6 @@ author: Ameya Charnalia
 date: February 9, 2024 1:37 PM
 thumbnail: /uploads/img_3680.jpeg
 rating: 4
-positives: 45.35650205795099
-negatives: -75.73752963345004
 image: /uploads/img_3682.jpeg
 ---
 Restaurants are popping up at such a dizzying pace on Merivale Road, south of Carling Avenue, that we can barely keep up. That said, there are some eateries in the neighbourhood that have withstood the test of time. We recently took a trip down Merivale Road—and memory lane—to pay homage to one such spot.

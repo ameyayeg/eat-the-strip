@@ -10,8 +10,6 @@ author: Danielle Jeffery
 date: April 16, 2023 6:17 PM
 thumbnail: /uploads/img_9681.jpeg
 rating: 5
-positives: 45.45807455626994
-negatives: -75.48657975449736
 image: /uploads/img_9682.jpeg
 ---
 Middle Eastern meat pies have become a staple for us since we were introduced to them a few years ago. 

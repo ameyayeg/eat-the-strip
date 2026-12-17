@@ -10,8 +10,6 @@ author: Ameya Charnalia
 date: June 18, 2025 3:25 PM
 thumbnail: /uploads/img_8929.jpeg
 closed: false
-positives: 45.45971812971373
-negatives: -75.48765077041287
 image: /uploads/img_8933.jpeg
 youtube: https://www.youtube.com/shorts/LYblyvMOjl8
 cbc: https://www.cbc.ca/listen/live-radio/1-100-ottawa-morning/clip/16154544-eat-strip-shawarma-chef

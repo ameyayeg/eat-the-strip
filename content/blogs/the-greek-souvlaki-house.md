@@ -10,8 +10,6 @@ author: Ameya Charnalia
 date: January 21, 2025 9:21 PM
 thumbnail: /uploads/img_7451.jpeg
 closed: false
-positives: 45.34568020142882
-negatives: -75.69238826774793
 image: /uploads/img_7446.jpeg
 cbc: https://www.cbc.ca/listen/live-radio/1-100-ottawa-morning/clip/16123399-eat-strip-the-greek-souvlaki-house
 cbcAudio: https://mp3.cbc.ca/radio/2025/01/24/dave-Dk1r5laL-20250124.mp3

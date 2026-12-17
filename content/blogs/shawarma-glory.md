@@ -9,8 +9,6 @@ author: Ameya Charnalia
 date: April 1, 2025 2:47 PM
 thumbnail: /uploads/img_8046.jpeg
 closed: true
-positives: 45.38677884612121
-negatives: -75.73552259603272
 image: /uploads/img_8044.jpeg
 cbc: https://www.cbc.ca/listen/live-radio/1-100-ottawa-morning/clip/16147441-eat-strip-shawarma-glory
 cbcAudio: https://mp3.cbc.ca/radio/2025/05/21/dave-dLHpahrH-20250521.mp3

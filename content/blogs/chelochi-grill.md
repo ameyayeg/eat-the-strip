@@ -10,8 +10,6 @@ author: Ameya Charnalia
 date: October 9, 2023 12:16 AM
 thumbnail: /uploads/img_2081.jpeg
 rating: 4
-positives: 45.34369952024933
-negatives: -75.66830911534338
 image: /uploads/img_2073.jpeg
 ---
 Persian food has always beckoned to me as someone who grew up in South Asia because of a shared culinary heritage between the Middle East and the Indian subcontinent. 

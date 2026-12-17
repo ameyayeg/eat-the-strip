@@ -8,8 +8,6 @@ author: Ameya Charnalia
 date: November 28, 2025 6:39 PM
 thumbnail: /uploads/img_0423.jpeg
 closed: true
-positives: 45.921285958358915
-negatives: -66.62152503006949
 image: /uploads/img_0412.jpeg
 ---
 I take the bus into the south end of the city and walk the last five minutes into the industrial park on Hubbard, the kind of spot where garages and shipping depots cluster in long rows, quiet in the cooling light of a Friday evening. Maissa sits tucked between them, unassuming from the outside, but the second I step through the door I’m met by a wave of warmth. Abdenour greets me with a smile big enough to feel like sunlight, and to the right the counter is lined with trays of kalb el louz and baklava behind glass, bright and sticky under the lights. On the left, half a dozen tables sit beneath green walls dotted with images of stone streets and houses from a casbah—worn stairways, old masonry, corners that feel lived-in. When I mention I’ve actually visited his region, Kabylie, the whole staff lights up. They laugh, shake my hand, shake it again. There’s a kind of joy in the room that doesn’t need explaining.

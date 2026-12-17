@@ -12,8 +12,6 @@ author: Ameya Charnalia
 date: April 6, 2024 8:00 PM
 thumbnail: /uploads/img_3037.jpeg
 rating: 5
-positives: 45.43154656012042
-negatives: -75.56254058126046
 image: /uploads/img_4304.jpeg
 ---
 A lot of Eat the Strip readers have written to us about good sushi joints recently.

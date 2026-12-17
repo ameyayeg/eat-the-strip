@@ -12,8 +12,6 @@ author: Ameya Charnalia
 date: June 16, 2024 2:40 PM
 thumbnail: /uploads/img_5161.jpeg
 rating: 5
-positives: 45.32362235797245
-negatives: -75.72229894504227
 image: /uploads/img_5164.jpeg
 ---
 If it’s not already abundantly clear, there’s a special place in my heart for takeout joints that operate in industrial parks, sandwiched between business that usually have less to do with food and more to do with car parts. 

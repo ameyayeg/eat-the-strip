@@ -11,8 +11,6 @@ author: Ameya Charnalia
 date: February 3, 2024 5:08 PM
 thumbnail: /uploads/img_3667.jpeg
 rating: 5
-positives: 45.38597259308045
-negatives: -75.6138570378635
 image: /uploads/img_3662.jpeg
 ---
 We drove southeast toward city limits, hungry to try some legendary chicken wraps we had read about online.

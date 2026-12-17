@@ -12,8 +12,6 @@ author: Ameya Charnalia
 date: May 13, 2024 5:23 PM
 thumbnail: /uploads/img_4853.jpeg
 rating: 5
-positives: 45.468188371165446
-negatives: -75.5321904260548
 image: /uploads/img_4839.jpeg
 ---
 A nice evening with friends discussing Jamaican cuisine left us with, well, a hankering for Caribbean food.

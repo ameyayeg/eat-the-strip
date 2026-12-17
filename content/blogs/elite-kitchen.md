@@ -10,8 +10,6 @@ author: Ameya Charnalia
 date: October 22, 2026 6:45 PM
 thumbnail: /uploads/img_3630.jpeg
 closed: false
-positives: 45.41743122410865
-negatives: -75.70276844110641
 image: /uploads/img_3639.jpeg
 youtube: https://www.youtube.com/shorts/om7wHu6W8Ek
 cbc: https://www.cbc.ca/listen/live-radio/1-100-ottawa-morning/clip/16245751-eat-strip-elite-kitchen

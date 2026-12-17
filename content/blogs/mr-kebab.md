@@ -10,8 +10,6 @@ author: Ameya Charnalia
 date: July 14, 2025 8:15 PM
 thumbnail: /uploads/img_9202.jpeg
 closed: false
-positives: 45.379917019951314
-negatives: -75.66741492944877
 image: /uploads/img_9195.jpeg
 youtube: https://www.youtube.com/shorts/lDkgFgiFqGw
 cbc: https://www.cbc.ca/listen/live-radio/1-100-ottawa-morning/clip/16158159-eat-strip-mr-kabab

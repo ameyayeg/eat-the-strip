@@ -8,8 +8,6 @@ author: Ameya Charnalia
 date: February 1, 2026 10:49 AM
 thumbnail: /uploads/img_0842.jpeg
 closed: false
-positives: 45.95692952634133
-negatives: -66.65693574723902
 image: /uploads/img_0831.jpeg
 ---
 Claudine’s Eatery sits on Dundonald Street in a space that immediately feels lived-in, the kind of place that’s been busy for years and plans to stay that way. We walk in to warm wooden panelling and a room that’s humming at 2 p.m. on a Saturday, every one of the dozen-plus tables spoken for.

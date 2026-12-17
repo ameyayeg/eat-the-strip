@@ -10,10 +10,8 @@ author: Ameya Charnalia
 date: July 21, 2024 12:49 PM
 thumbnail: /uploads/img_5532.jpeg
 closed: false
-positives: 45.36808029289358
 image: /uploads/img_5526.jpeg
 rating: 5
-negatives: -75.77434192560283
 ---
 UPDATE: Please note that as of February 2025 this restaurant is under new ownership.
 

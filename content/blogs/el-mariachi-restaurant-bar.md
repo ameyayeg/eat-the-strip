@@ -8,8 +8,6 @@ author: Ameya Charnalia
 date: September 6, 2025 8:59 PM
 thumbnail: /uploads/img_9772.jpeg
 closed: false
-positives: 45.93845812851497
-negatives: -66.63264752821995
 image: /uploads/img_9762.jpeg
 ---
 You wouldn’t know it was there unless you happened to get lost behind the old Chatham Hall, tucked off Forest Hill Road in Skyline Acres. But turn past the bend and the brick apartments, and you’ll see it: a splash of orange on the front of an otherwise ordinary building. Inside, El Mariachi is spacious but warm—plastic-covered tables in all different colours, tabla lotería cards under the glass, and three TVs showing NCAA football like it's a Saturday in Guadalajara. A large Mexican flag hangs proudly at the front, in front of a fully stocked bar. Jorge Medina croons softly through the speakers. There’s no rush, no hustle. Just a sense that this place knows exactly what it’s doing.

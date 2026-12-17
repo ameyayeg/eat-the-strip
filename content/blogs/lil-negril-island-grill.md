@@ -12,8 +12,6 @@ author: Ameya Charnalia
 date: July 23, 2025 11:51 AM
 thumbnail: /uploads/img_9300.jpeg
 closed: false
-positives: 45.33884965690112
-negatives: -75.77152947702194
 image: /uploads/img_9294.jpeg
 youtube: https://www.youtube.com/shorts/JfV9y4Exwq8
 cbc: https://www.cbc.ca/listen/live-radio/1-100-ottawa-morning/clip/16162449-eat-strip-lil-negril-island-grill

@@ -10,8 +10,6 @@ author: Ameya Charnalia
 date: August 29, 2026 8:14 PM
 thumbnail: /uploads/img_2924.jpeg
 closed: false
-positives: 45.33139751005434
-negatives: -75.71466823119073
 image: /uploads/img_2916.jpeg
 youtube: https://www.youtube.com/shorts/j4MMyGv-5wk
 cbc: https://www.cbc.ca/listen/live-radio/1-100-ottawa-morning/clip/16235070-eat-strip-areebas-kitchen

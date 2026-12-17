@@ -13,8 +13,6 @@ author: Ameya Charnalia
 date: September 13, 2024 12:45 PM
 thumbnail: /uploads/img_6091.jpeg
 closed: false
-positives: 45.38338060081857
-negatives: -75.6208804900113
 image: /uploads/img_6090.jpeg
 ---
 When Ahmed Abdulkadir is not busy brokering peace deals in conflict zones, he’s busy making some of the best Somali flatbread in town at his family-run restaurant.

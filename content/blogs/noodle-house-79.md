@@ -10,8 +10,6 @@ author: Sophia Lindfield
 date: July 18, 2023 9:08 AM
 thumbnail: /uploads/img_1172.jpeg
 rating: 5
-positives: 45.34968812010214
-negatives: -75.73359238465835
 image: /uploads/img_1180.jpeg
 ---
 The LRT was down. A common enough experience for all of us living in Ottawa, but my friend Emma happened to be visiting from Halifax and was shocked at the two packed-to-the-windshield buses that we used to travel from downtown to Merivale and our ultimate destination of Noodle House 79.

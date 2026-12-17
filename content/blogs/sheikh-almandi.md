@@ -10,8 +10,6 @@ author: Danielle Jeffery
 date: April 14, 2024 5:11 PM
 thumbnail: /uploads/img_4313.jpeg
 rating: 5
-positives: 45.354724890656385
-negatives: -75.80738979375323
 image: /uploads/img_4310.jpeg
 ---
 Not long ago, a long-time reader recommended an Iraqi spot in the west-end. 

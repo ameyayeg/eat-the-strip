@@ -10,8 +10,6 @@ author: Ameya Charnalia
 date: February 20, 2025 6:17 PM
 thumbnail: /uploads/img_7705.jpeg
 closed: false
-positives: 45.22416731210643
-negatives: -75.68359109386164
 image: /uploads/img_7704.jpeg
 youtube: https://www.youtube.com/shorts/BA-Md90vXPs
 cbc: https://www.cbc.ca/listen/live-radio/1-100-ottawa-morning/clip/16130764-eat-strip-the-olive-branch

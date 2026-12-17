@@ -16,8 +16,6 @@ author: Ameya Charnalia
 date: October 20, 2024 1:40 PM
 thumbnail: /uploads/img_6361.jpeg
 closed: false
-positives: 45.409455624076564
-negatives: -75.70077253263544
 image: /uploads/img_6360.jpeg
 ---
 I often get a hankering for Ethiopian food.

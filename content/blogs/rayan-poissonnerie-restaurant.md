@@ -10,8 +10,6 @@ author: Ameya Charnalia
 date: February 15, 2025 1:20 PM
 thumbnail: /uploads/img_7650.jpeg
 closed: false
-positives: 45.458168825050414
-negatives: -75.4935186795191
 image: /uploads/img_7637.jpeg
 cbc: https://www.cbc.ca/listen/live-radio/1-100-ottawa-morning/clip/16129553-eat-strip-rayan-poissonnerie-restaurant
 cbcAudio: https://mp3.cbc.ca/radio/2025/02/21/dave-VNLUAcgv-20250221.mp3

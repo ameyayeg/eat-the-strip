@@ -19,8 +19,6 @@ author: Ameya Charnalia
 date: November 30, 2026 5:00 PM
 thumbnail: /uploads/img_4165.jpeg
 closed: false
-positives: 45.37593662924421
-negatives: -75.66768101114737
 image: /uploads/img_4156.jpeg
 youtube: https://www.youtube.com/shorts/SF4AcGXuCs0
 cbc: https://www.cbc.ca/listen/live-radio/1-100-ottawa-morning/clip/16252583-eat-strip-alhuda-restaurant

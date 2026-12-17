@@ -13,8 +13,6 @@ date: August 15, 2023 10:57 AM
 thumbnail: /uploads/bf77f226-6a89-4646-8c80-06252126aad5.jpg
 closed: true
 rating: 5
-positives: 45.446079040635894
-negatives: -75.61256189635766
 image: /uploads/0d96444b-e94f-49ab-b42d-4eb4feb14aa0.jpg
 ---
 There is something special about being taken out for dinner when you need a little bit of cheering up. After a long, excruciating day of car hunting last year, this is how we discovered Chahaya Malaysia. While this esteemed establishment has been in Ottawa for many years—starting in the Glebe long ago before moving to Montreal Road—we were only lucky enough to discover it recently. Yet, the clientele has remained loyal and travel the extra mile for the sole Malaysian restaurant in Ottawa.

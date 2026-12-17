@@ -12,8 +12,6 @@ author: Ameya Charnalia
 date: August 4, 2023 11:56 AM
 thumbnail: /uploads/img_1336.jpeg
 rating: 4
-positives: 45.339702874428085
-negatives: -75.77183916137567
 image: /uploads/img_1331.jpeg
 ---
 A journey west can often lead you east.

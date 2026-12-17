@@ -12,8 +12,6 @@ author: Danielle Jeffery
 date: June 15, 2023 11:43 AM
 thumbnail: /uploads/img_0648.jpeg
 rating: 4
-positives: 45.35526688565678
-negatives: -75.80701253068783
 image: /uploads/img_0636.jpeg
 ---
 Saturdays in our household are busy. More so after running a 6-km mud race. 

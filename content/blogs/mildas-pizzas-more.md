@@ -8,8 +8,6 @@ author: Ameya Charnalia
 date: May 31, 2026 1:28 PM
 thumbnail: /uploads/img_1678.jpeg
 closed: false
-positives: 45.955874261760904
-negatives: -66.63921921166356
 image: /uploads/img_1670.jpeg
 ---
 You can smell Milda’s before you see it.

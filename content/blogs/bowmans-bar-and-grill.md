@@ -10,8 +10,6 @@ author: Ameya Charnalia
 date: October 20, 2023 4:25 PM
 thumbnail: /uploads/img_2304.jpeg
 rating: 4
-positives: 45.387893692965555
-negatives: -75.72933072074467
 image: /uploads/img_2300.jpeg
 ---
 When it comes to local watering holes, we’re not exactly spoiled for choice in Ottawa’s west-end Carlington neighbourhood.

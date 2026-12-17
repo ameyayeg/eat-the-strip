@@ -10,8 +10,6 @@ author: Ameya Charnalia
 date: October 3, 2026 1:20 PM
 thumbnail: /uploads/img_3419.jpeg
 closed: false
-positives: 45.280575112490894
-negatives: -75.86504579058625
 image: /uploads/img_3411.jpeg
 youtube: https://www.youtube.com/shorts/dZpbPrr02Gg
 cbc: https://www.cbc.ca/listen/live-radio/1-100-ottawa-morning/clip/16242885-eat-strip-saboroso-bistro

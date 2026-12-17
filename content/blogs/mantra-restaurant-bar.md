@@ -8,8 +8,6 @@ author: Ameya Charnalia
 date: April 2, 2026 11:10 PM
 thumbnail: /uploads/img_1260.jpeg
 closed: false
-positives: 45.96024079208989
-negatives: -66.66073304110128
 image: /uploads/img_1251.jpeg
 ---
 There are places that ease you in slowly, and then there are places like Mantra, where the setting catches you a little off guard before the food has a chance to.

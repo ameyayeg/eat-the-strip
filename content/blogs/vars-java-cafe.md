@@ -8,8 +8,6 @@ author: Ameya Charnalia
 date: February 16, 2026 3:29 PM
 thumbnail: /uploads/img_0929.jpeg
 closed: false
-positives: 45.93014083459135
-negatives: -66.62952093770082
 image: /uploads/img_0934.jpeg
 ---
 I walked over to Vars & Java on one of those beautiful February days that feels warmer than it has any right to. The sun was out, the air deceptively mild, though we all know there are colder days ahead before spring properly settles in. Still, in Fredericton, you take those days when you can get them. Nolan and Meagan, who live just a few doors down from me, joined me for the outing. I’ve been meaning to visit for months. Living in Skyline Acres can sometimes feel like being in a bit of a café desert, so having a spot like this in walking distance is something of a godsend.

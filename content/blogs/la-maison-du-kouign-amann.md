@@ -10,8 +10,6 @@ author: Ameya Charnalia
 date: November 17, 2024 2:07 PM
 thumbnail: /uploads/img_6653.jpeg
 closed: false
-positives: 45.33915451340836
-negatives: -75.90211705957627
 image: /uploads/img_6650.jpeg
 ---
 My friend and former colleague Cynthia took me to Kanata to surprise me with some delicious baked treats back when we were in the throes of the pandemic.

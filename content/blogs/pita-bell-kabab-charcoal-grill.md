@@ -12,8 +12,6 @@ author: Sergio Gonzalez
 date: April 8, 2023 10:13 AM
 thumbnail: /uploads/img_9607.jpeg
 rating: 5
-positives: 45.37927803150858
-negatives: -75.75052016984671
 image: /uploads/a6a588b1-38d3-405f-addb-c3dd0ea31dd0.jpeg
 ---
 A hidden gem, if I’ve ever seen one.

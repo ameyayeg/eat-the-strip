@@ -8,8 +8,6 @@ author: Ameya Charnalia
 date: February 5, 2026 8:00 PM
 thumbnail: /uploads/img_0862.jpeg
 closed: false
-positives: 45.93176055691103
-negatives: -66.66297899010968
 image: /uploads/img_0855.jpeg
 ---
 I walk into Thai Manao on a Thursday just after 5 p.m., the sun already starting to dip behind the buildings that line this stretch of uptown Fredericton. The restaurant sits tucked between big chain spots in a strip mall, the kind of place you might drive past without a second thought, but the smell hits immediately when I open the door — savoury, peppery, unmistakably promising. Inside, apart from me, it looks like the owners and their family are gathered around a table beneath a TV quietly showing golf, cooking meat on a tabletop gas barbecue. The scene instantly reminds me of Korean and northeastern Chinese barbecue joints I’ve spent a lot of time in back in Ontario. The dining room itself is modest: three booths, two tables, high ceilings that hint at an industrial past, paper lanterns hanging overhead, and floor-to-ceiling blinds covering half the walls.

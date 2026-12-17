@@ -14,8 +14,6 @@ author: Ameya Charnalia
 date: July 2, 2025 9:45 AM
 thumbnail: /uploads/img_9031.jpeg
 closed: false
-positives: 45.35417826840961
-negatives: -75.9332134575913
 image: /uploads/img_9025.jpeg
 youtube: https://www.youtube.com/shorts/50ucNk_Do7s
 cbc: https://www.cbc.ca/listen/live-radio/1-100-ottawa-morning/clip/16156856-eat-strip-hyderabad-biryani-point

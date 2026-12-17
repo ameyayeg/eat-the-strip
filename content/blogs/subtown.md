@@ -10,8 +10,6 @@ author: Ameya Charnalia
 date: November 19, 2024 4:47 PM
 thumbnail: /uploads/img_6676.jpg
 closed: false
-positives: 45.376894282980174
-negatives: -75.64593259899777
 image: /uploads/img_6675.jpg
 cbc: https://www.cbc.ca/listen/live-radio/1-100-ottawa-morning/clip/16113420-eat-strip-checks-sub-town
 cbcAudio: https://mp3.cbc.ca/radio/2024/12/04/dave-SGOvq0A9-20241204.mp3

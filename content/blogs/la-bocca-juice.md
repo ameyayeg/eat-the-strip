@@ -12,8 +12,6 @@ author: Ameya Charnalia
 date: December 18, 2023 6:46 PM
 thumbnail: /uploads/img_2895.jpeg
 rating: 4
-positives: 45.35280993393506
-negatives: -75.64554174082542
 image: /uploads/img_2900.jpeg
 ---
 A few months ago, I discovered La Bocca Juice, a Lebanese dessert shop located in the Towngate Shopping Centre on Bank Street.

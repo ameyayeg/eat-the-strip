@@ -8,8 +8,6 @@ author: Ameya Charnalia
 date: May 5, 2026 2:50 PM
 thumbnail: /uploads/img_1541.jpeg
 closed: false
-positives: 45.99178375160535
-negatives: -66.6483613472258
 image: /uploads/img_1535.jpeg
 ---
 There are places that feel like they’ve always been part of the routine, even if you’ve never actually stopped in. You drive past them, clock the sign without really taking it in, and then one day something shifts—you pull in, step inside, and realize you’ve been missing something that’s been there the whole time.

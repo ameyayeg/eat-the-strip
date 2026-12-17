@@ -10,8 +10,6 @@ author: Ameya Charnalia
 date: March 11, 2024 6:09 PM
 thumbnail: /uploads/img_3943.jpeg
 rating: 5
-positives: 45.37592180640232
-negatives: -75.75662082270426
 image: /uploads/img_3941.jpeg
 ---
 There’s nothing like hot momos to warm you up on a cold day.

@@ -10,8 +10,6 @@ author: Amy Rawding
 date: January 10, 2024 6:17 PM
 thumbnail: /uploads/412445461_183209961515898_1189941648172768853_n-2.jpg
 rating: 4
-positives: 45.38568032031804
-negatives: -75.73596898070429
 image: /uploads/415861284_900400788154012_6854990487637391704_n-2.jpg
 ---
 When you’ve been baking for 15 years and finally open shop, you’re going to be pretty excited.

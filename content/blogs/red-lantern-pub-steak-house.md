@@ -8,8 +8,6 @@ author: Ameya Charnalia
 date: April 11, 2026 12:50 PM
 thumbnail: /uploads/img_1322.jpeg
 closed: false
-positives: 45.977100592955054
-negatives: -66.6524170796544
 image: /uploads/img_1314.jpeg
 ---
 There’s a certain kind of place you don’t really notice until you do—and then you realize it’s been there the whole time, doing exactly what it’s always done.

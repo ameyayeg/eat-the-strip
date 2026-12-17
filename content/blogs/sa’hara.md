@@ -12,8 +12,6 @@ author: Ameya Charnalia
 date: November 12, 2026 9:02 PM
 thumbnail: /uploads/img_3922.jpeg
 closed: false
-positives: 45.35311677907988
-negatives: -75.64701275482031
 image: /uploads/img_3911.jpeg
 youtube: https://www.youtube.com/shorts/C9WFXBcxMng
 cbc: https://www.cbc.ca/listen/live-radio/1-100-ottawa-morning/clip/16249837-eat-strip-sahara

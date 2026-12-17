@@ -8,8 +8,6 @@ author: Ameya Charnalia
 date: September 30, 2025 3:03 PM
 thumbnail: /uploads/img_9956.jpeg
 closed: false
-positives: 45.96277702263993
-negatives: -66.6222001046427
 image: /uploads/img_9947.jpeg
 ---
 You wouldn’t know it was there unless you were crossing the bridge into Devon, maybe heading to Canadian Tire or taking the long way home through Gibson Street. But on the corner of Gibson and Devon Avenue, tucked behind a red-painted exterior that’s seen better days, you’ll find a spot that feels like it’s been waiting for you for decades.

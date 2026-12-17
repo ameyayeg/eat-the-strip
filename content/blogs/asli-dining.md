@@ -10,10 +10,8 @@ author: Ameya Charnalia
 date: August 8, 2023 12:17 PM
 thumbnail: /uploads/img_1414.jpeg
 closed: false
-positives: 45.40166042100117
 image: /uploads/img_1428.jpeg
 rating: 5
-negatives: -75.61992332098549
 ---
 UPDATE: Please note that as of July 2026, Asli Dining has changed locations. The article below was written in 2023 when the restaurant was at its previous location. While the address and coordinates have been updated, the text of the article remains unchanged.
 

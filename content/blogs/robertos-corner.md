@@ -10,8 +10,6 @@ author: Ameya Charnalia
 date: July 23, 2023 10:29 PM
 thumbnail: /uploads/img_1232.jpeg
 rating: 4
-positives: 45.396045350590015
-negatives: -75.62137660793651
 image: /uploads/img_1227.jpeg
 ---
 A lunchtime line-up for an Italian sandwich at the back of a gas station is always a good sign.

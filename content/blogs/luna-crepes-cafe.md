@@ -10,8 +10,6 @@ author: Ameya Charnalia
 date: March 14, 2025 5:15 PM
 thumbnail: /uploads/img_7895.jpeg
 closed: false
-positives: 45.33547477094133
-negatives: -75.90855467055428
 image: /uploads/img_7892.jpeg
 youtube: https://www.youtube.com/shorts/VYaFH2qcql0
 cbc: https://www.cbc.ca/listen/live-radio/1-100-ottawa-morning/clip/16137599-eat-strip-luna-crepes-cafe

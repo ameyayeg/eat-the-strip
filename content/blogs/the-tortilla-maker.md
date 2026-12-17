@@ -12,8 +12,6 @@ author: Ameya Charnalia
 date: August 11, 2024 2:41 PM
 thumbnail: /uploads/img_5735.jpeg
 closed: false
-positives: 45.46507519137122
-negatives: -75.53891568382956
 image: /uploads/img_5733.jpeg
 ---
 It was around Thanksgiving last year that Eat the Strip reader Diodora suggested we head to Orléans to check out a Mexican takeout joint specializing in tortillas and salsas. 

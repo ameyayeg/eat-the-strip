@@ -10,8 +10,6 @@ author: Ameya Charnalia
 date: January 13, 2025 5:39 PM
 thumbnail: /uploads/img_7391.jpeg
 closed: false
-positives: 45.384916729154504
-negatives: -75.67124259243604
 image: /uploads/img_7388.jpeg
 cbc: https://www.cbc.ca/listen/live-radio/1-100-ottawa-morning/clip/16122195-eat-strip-mr.-samoona-grill-and
 cbcAudio: https://mp3.cbc.ca/radio/2025/01/20/dave-vNdZjI5L-20250120.mp3
