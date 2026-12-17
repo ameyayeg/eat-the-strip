@@ -10,8 +10,6 @@ author: Ameya Charnalia
 date: September 17, 2026 7:30 PM
 thumbnail: /uploads/brisket.jpeg
 closed: false
-positives: 45.35199978492008
-negatives: -75.84075264721702
 image: /uploads/img_3172.jpeg
 youtube: https://www.youtube.com/shorts/qG_MlArIUxY
 cbc: https://www.cbc.ca/listen/live-radio/1-100-ottawa-morning/clip/16239012-eat-strip-uncle-carmines

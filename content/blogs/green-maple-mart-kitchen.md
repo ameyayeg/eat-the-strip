@@ -12,8 +12,6 @@ author: Ameya Charnalia
 date: July 20, 2026 5:58 PM
 thumbnail: /uploads/img_2292.jpeg
 closed: false
-positives: 45.40938086601598
-negatives: -75.73333403311952
 image: /uploads/greenmaplemart-kitchenexterior.jpeg
 youtube: https://www.youtube.com/shorts/TX1Ptu7jpaY
 ---

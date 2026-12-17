@@ -12,8 +12,6 @@ author: Ameya Charnalia
 date: December 29, 2024 8:43 PM
 thumbnail: /uploads/img_7268.jpeg
 closed: false
-positives: 45.41450180179047
-negatives: -75.64838569612094
 image: /uploads/img_7267.jpeg
 cbc: https://www.cbc.ca/listen/live-radio/1-100-ottawa-morning/clip/16118490-eat-strip-chickpeas
 cbcAudio: https://mp3.cbc.ca/radio/2025/01/02/dave-WCZdoo55-20250102.mp3

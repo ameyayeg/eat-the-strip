@@ -8,8 +8,6 @@ author: Ameya Charnalia
 date: August 22, 2025 6:37 PM
 thumbnail: /uploads/img_9647.jpeg
 closed: false
-positives: 45.93677931188311
-negatives: -66.633766527608
 image: /uploads/img_9640.jpeg
 ---
 Tucked in a Skyline Acres plaza in Fredericton, wedged between a low-slung motel and a pizzeria and not far from the campuses of the University of New Brunswick and Saint Thomas University, Tokyo Ramen is the kind of place you could miss if you weren’t looking for it. But once you’ve been, it’s hard to forget. Even before you step through the door, the air smells like something good is happening inside. Broth and sizzling meat, ginger and garlic, steam and soul. The kind of smells that stick to your clothes—in the best way.

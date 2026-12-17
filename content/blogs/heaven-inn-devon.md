@@ -8,8 +8,6 @@ author: Ameya Charnalia
 date: June 4, 2026 4:00 PM
 thumbnail: /uploads/img_1764.jpeg
 closed: false
-positives: 45.97218488444035
-negatives: -66.63519263739832
 image: /uploads/img_1754.jpeg
 ---
 One of my favourite things about doing Eat the Strip is visiting places that don't fit neatly into a category.

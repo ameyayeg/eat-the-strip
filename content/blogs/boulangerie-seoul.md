@@ -8,8 +8,6 @@ author: Ameya Charnalia
 date: February 27, 2026 12:33 PM
 thumbnail: /uploads/img_1030.jpeg
 closed: false
-positives: 45.96501279318951
-negatives: -66.76771665889297
 image: /uploads/img_1012.jpeg
 ---
 On a bright, sun-soaked morning, I set out with my friends Jacob, Alex, and Zach—all four of us currently navigating the Bachelor of Education program at Saint Thomas University—to a place that has become something of a legend within our cohort. If you ask around, you’ll hear whispers that Jacob must secretly be on payroll at Boulangerie Seoul. Since September, he’s raved about it with near-religious devotion and has even been known to distribute the bakery’s business cards like party favours. Growing up in Fredericton, he calls it “it’s my favourite gem in Fredericton and I love sharing it with people,” and after this visit, it’s hard to argue with him.

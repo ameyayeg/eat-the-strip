@@ -13,7 +13,10 @@
 //
 // Sources: Nominatim (OpenStreetMap), then the official civic addresses of the
 // City of Ottawa and the Province of New Brunswick. Each result says which, and
-// the maps credit them (components/Map.js).
+// the maps credit them (components/MapCredit.js).
+//
+// How it all fits together, and what to do after adding a restaurant:
+// docs/maps.md.
 //
 // data/geocode-cache.json is generated: never edit it by hand. It is stored by
 // address, so editing an address in the CMS leaves the old result behind.
@@ -281,33 +284,10 @@ async function lookUp(parsed, entry, save) {
   }
 }
 
-// Only for comparing with the coordinates in the posts, until those go.
-function fromOldPin({ positives, negatives }, { lat, lon }) {
-  if (positives == null || negatives == null) return null
-  const rad = Math.PI / 180
-  const x = (lon - negatives) * rad * Math.cos(((lat + positives) / 2) * rad)
-  return Math.round(6371000 * Math.hypot(x, (lat - positives) * rad))
-}
-
 function report(posts, cache) {
-  const help = []
-  const away = []
-  posts.forEach((post) => {
-    const entry = post.parsed && cache[post.parsed.key]
-    if (entry && entry.result) {
-      away.push({ post, entry, metres: fromOldPin(post, entry.result) })
-    } else help.push({ post, entry })
-  })
-
-  console.log('\nFAR FROM THE OLD PIN (over 150 m)')
-  away
-    .filter(({ metres }) => metres > 150)
-    .sort((a, b) => b.metres - a.metres)
-    .forEach(({ post, entry, metres }) =>
-      console.log(
-        `  ${metres} m  ${post.title} | ${post.address} | ${entry.result.displayName} (${entry.result.lat}, ${entry.result.lon})`
-      )
-    )
+  const help = posts
+    .map((post) => ({ post, entry: post.parsed && cache[post.parsed.key] }))
+    .filter(({ entry }) => !entry || !entry.result)
 
   console.log('\nNEEDS HELP (no pin)')
   help.forEach(({ post, entry }) => {
@@ -334,13 +314,10 @@ function report(posts, cache) {
     }
   })
 
-  const metres = away.map((item) => item.metres).sort((a, b) => a - b)
   console.log(
-    `\n${posts.length} restaurants: ${away.length} with a pin, ${
-      help.length
-    } need help. From the old pin: median ${
-      metres[Math.floor(metres.length / 2)]
-    } m, 90th percentile ${metres[Math.floor(metres.length * 0.9)]} m`
+    `\n${posts.length} restaurants: ${
+      posts.length - help.length
+    } with a pin, ${help.length} need help`
   )
 }
 
@@ -409,36 +386,55 @@ async function build() {
       if (!cache[key]) cache[key] = entry
     })
   }
+  const hasPin = ({ parsed }) => Boolean(parsed && cache[parsed.key]?.result)
+  const saved = posts.filter(hasPin).length
   const todo = pending(posts, cache)
+  const overLimit = new Set(
+    todo.slice(BUILD_LIMIT).map(({ parsed }) => parsed.key)
+  )
+  const errors = {}
   for (const { parsed, entry } of todo.slice(0, BUILD_LIMIT)) {
     try {
       await lookUp(parsed, entry, () => {
         cache[parsed.key] = entry
       })
     } catch (error) {
-      console.warn(`Map: skipped ${parsed.key} (${error.message})`)
+      errors[parsed.key] = error.message
     }
   }
   saveCache(cache)
   fs.mkdirSync(path.dirname(BUILD_CACHE), { recursive: true })
   fs.copyFileSync(CACHE, BUILD_CACHE)
 
-  const missing = posts.filter(
-    ({ parsed }) => !parsed || !cache[parsed.key]?.result
+  // Each restaurant counts once: saved, new, skipped or failed.
+  const missing = posts.filter((post) => !hasPin(post))
+  const skipped = missing.filter(
+    ({ parsed }) => parsed && overLimit.has(parsed.key)
   )
-  if (missing.length) {
+  const failed = missing.filter((post) => !skipped.includes(post))
+  console.log(
+    `Geocode: ${posts.length} addresses, ${saved} saved, ${
+      posts.length - saved - missing.length
+    } new lookups, ${skipped.length} skipped, ${failed.length} failed`
+  )
+  skipped.forEach(({ title, address }) =>
     console.warn(
-      `Map: no pin for ${missing.length} restaurants. Run "npm run geocode" for details.`
+      `Geocode: skipped: ${title}, ${address} (limit of ${BUILD_LIMIT} lookups per build)`
     )
-    missing.forEach(({ title, address }) =>
-      console.warn(`  ${title}: ${address}`)
-    )
-  }
+  )
+  failed.forEach(({ title, address, parsed }) => {
+    const reason = !parsed
+      ? 'address could not be read'
+      : errors[parsed.key] || 'no matching building'
+    console.warn(`Geocode: failed: ${title}, ${address} (${reason})`)
+  })
 }
 
 const [mode] = process.argv.slice(2)
 if (mode === '--build') {
-  build().catch((error) => console.warn(`Map: no lookups (${error.message})`))
+  build().catch((error) =>
+    console.warn(`Geocode: stopped (${error.message})`)
+  )
 } else if (mode === '--report') {
   report(readPosts(), readJson(CACHE))
 } else if (mode) {

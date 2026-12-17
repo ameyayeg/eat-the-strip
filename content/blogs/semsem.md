@@ -20,8 +20,6 @@ author: Kapil Mehra
 date: July 1, 2023 12:37 PM
 thumbnail: /uploads/img_0804.jpeg
 rating: 5
-positives: 45.353343395096076
-negatives: -75.64877463562419
 image: /uploads/img_0796.jpeg
 ---
 Leaving the BBQ joints of Austin behind, I found myself standing outside an unassuming gem of a restaurant in Ottawa during my weekend visit to my high-school friend, Ameya. 

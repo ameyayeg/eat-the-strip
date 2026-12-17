@@ -13,8 +13,6 @@ author: Ameya Charnalia
 date: June 9, 2024 4:44 PM
 thumbnail: /uploads/img_5128.jpeg
 rating: 5
-positives: 45.450251151418094
-negatives: -75.65171488403213
 image: /uploads/img_5120.jpeg
 ---
 Idirss Mediterranean is one of those few restaurants that succeed in serving you amazing food all while capturing your imagination and transporting you to a distant land while you slowly slip into a food coma.

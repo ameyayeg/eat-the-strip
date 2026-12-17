@@ -12,8 +12,6 @@ author: Neha Charnalia
 date: March 18, 2024 10:52 AM
 thumbnail: /uploads/img_4044.jpeg
 rating: 5
-positives: 45.360162491963194
-negatives: -75.7334904844544
 image: /uploads/img_4037.jpeg
 ---
 I don’t know about you, but there are times I just crave true comfort food—wontons, buns and noodle soup. 

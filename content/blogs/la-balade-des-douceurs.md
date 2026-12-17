@@ -10,8 +10,6 @@ author: Ameya Charnalia
 date: June 15, 2025 5:50 PM
 thumbnail: /uploads/img_8898.jpeg
 closed: false
-positives: 45.48388360738812
-negatives: -75.7184325113917
 image: /uploads/img_8896.jpeg
 youtube: https://www.youtube.com/shorts/qCmpKLp7rcA
 cbc: https://www.cbc.ca/listen/live-radio/1-100-ottawa-morning/clip/16153170-eat-strip-la-balade-des-douceurs

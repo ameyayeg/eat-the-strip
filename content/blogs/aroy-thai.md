@@ -10,8 +10,6 @@ author: Ameya Charnalia
 date: July 15, 2026 4:19 PM
 thumbnail: /uploads/img_2240.jpeg
 closed: false
-positives: 45.28479494862988
-negatives: -75.72246890614088
 image: /uploads/img_2225.jpeg
 youtube: https://www.youtube.com/shorts/oyJuC8ZQmxc
 cbc: https://www.cbc.ca/listen/live-radio/1-100-ottawa-morning/clip/16227606-eat-strip-aroy-thai

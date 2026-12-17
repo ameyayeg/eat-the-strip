@@ -10,8 +10,6 @@ author: Ameya Charnalia
 date: April 21, 2024 2:30 PM
 thumbnail: /uploads/img_4645.jpeg
 rating: 5
-positives: 45.35820523234158
-negatives: -75.73656658134885
 image: /uploads/img_4640.jpeg
 ---
 It’s no secret, Ng’s Cuisine serves some of the best Chinese food in Ottawa.

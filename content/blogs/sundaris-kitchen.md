@@ -10,8 +10,6 @@ author: Ameya Charnalia
 date: June 10, 2023 11:33 AM
 thumbnail: /uploads/img_0597.jpeg
 rating: 5
-positives: 45.359483143186864
-negatives: -75.7356967188819
 image: /uploads/img_0604.jpeg
 ---
 I knew Sundari’s Kitchen was doing something special when I spotted the menu during an Eat the Strip outing at an adjacent strip mall gem.

@@ -10,8 +10,6 @@ author: Ameya Charnalia
 date: August 31, 2026 2:28 PM
 thumbnail: /uploads/img_2949.jpeg
 closed: false
-positives: 45.364427005866546
-negatives: -75.7302687692877
 image: /uploads/screenshot-2026-08-31-at-14.28.05.png
 youtube: https://www.youtube.com/shorts/CJNXEjsOFEc
 cbc: https://www.cbc.ca/listen/live-radio/1-100-ottawa-morning/clip/16236231-eat-strip-caddy-cafe

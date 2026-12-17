@@ -8,8 +8,6 @@ author: Ameya Charnalia
 date: May 21, 2026 6:03 PM
 thumbnail: /uploads/img_1625.jpeg
 closed: false
-positives: 45.96040326137835
-negatives: -66.65662363434848
 image: /uploads/img_1630.jpeg
 ---
 Fredericton has a funny way of hiding some of its best food. Sometimes it’s tucked beside a gas station, behind an unassuming strip mall façade, or buried in a part of town you only end up in for one oddly specific errand. Country Fried might be one of the more literal examples of this.

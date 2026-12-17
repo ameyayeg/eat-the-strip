@@ -10,8 +10,6 @@ author: Ameya Charnalia
 date: January 19, 2024 12:22 PM
 thumbnail: /uploads/img_3111.jpeg
 rating: 5
-positives: 45.386360809709075
-negatives: -75.73952343516964
 image: /uploads/img_3108.jpeg
 ---
 I decided to stop by Misto Fine Food Shop on a recent visit to a nearby business.

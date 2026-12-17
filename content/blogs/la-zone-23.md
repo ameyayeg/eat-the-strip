@@ -17,8 +17,6 @@ author: Ameya Charnalia
 date: November 19, 2026 1:11 PM
 thumbnail: /uploads/img_4036.jpeg
 closed: false
-positives: 45.4212888239172
-negatives: -75.67211824723928
 image: /uploads/img_4019.jpeg
 youtube: https://www.youtube.com/shorts/u27n3Tx6dO8
 cbc: https://www.cbc.ca/listen/live-radio/1-100-ottawa-morning/clip/16251261-eat-strip-la-zone-23

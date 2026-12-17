@@ -12,8 +12,6 @@ author: Ameya Charnalia
 date: August 24, 2026 3:39 PM
 thumbnail: /uploads/img_2885.jpeg
 closed: false
-positives: 45.379883071764965
-negatives: -75.60894179909275
 image: /uploads/img_2871.jpeg
 youtube: https://www.youtube.com/shorts/brWDQsftQBU
 cbc: https://www.cbc.ca/listen/live-radio/1-100-ottawa-morning/clip/16234288-eat-strip-gorditas-la-mexican

@@ -8,8 +8,6 @@ author: Ameya Charnalia
 date: September 22, 2025 7:35 PM
 thumbnail: /uploads/img_9868.jpeg
 closed: false
-positives: 45.94573212765913
-negatives: -66.65150371165737
 image: /uploads/img_9863.jpeg
 ---
 You wouldn’t know it was there unless you were running errands down Regent Street, maybe picking up something quick before heading to UNB or St. Thomas. From the outside, Kadiwa Filipino Asian Grocery Store looks like any other corner shop on Fredericton’s south side. But step inside, and you’ll see why it’s not just a convenience store—it’s something far more special.

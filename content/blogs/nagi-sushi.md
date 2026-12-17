@@ -13,8 +13,6 @@ author: Ameya Charnalia
 date: February 27, 2025 3:39 PM
 thumbnail: /uploads/img_7768.jpeg
 closed: false
-positives: 45.467137853475414
-negatives: -75.53262212239974
 image: /uploads/img_7764.jpeg
 youtube: https://www.youtube.com/shorts/dEbqvuSpx-M
 cbc: https://www.cbc.ca/listen/live-radio/1-100-ottawa-morning/clip/16131887-eat-strip-nagi-sushi

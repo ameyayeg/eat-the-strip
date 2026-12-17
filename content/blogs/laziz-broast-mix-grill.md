@@ -10,8 +10,6 @@ author: Danielle Jeffery
 date: May 11, 2025 9:06 AM
 thumbnail: /uploads/processed-541c3a99-da32-4d77-b0c5-9934f9756957.jpeg
 closed: false
-positives: 45.418179934645
-negatives: -75.59580645590988
 image: /uploads/processed-77ac18c0-0081-436d-a729-dd5f07045660.jpeg
 ---
 Tucked into a low-key commercial plaza off Ogilvie, Laziz Broast & Mix Grill might not jump out at you—until you catch a whiff of sizzling meat and see the line of regulars ducking in and out. With a glowing 4.5-star average on Google and a menu that mixes Afghan, Pakistani and Middle Eastern staples, this spot is clearly doing something right.

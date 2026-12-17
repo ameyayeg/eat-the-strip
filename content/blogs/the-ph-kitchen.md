@@ -10,8 +10,6 @@ author: Ameya Charnalia
 date: October 1, 2026 2:10 PM
 thumbnail: /uploads/img_3388.jpeg
 closed: false
-positives: 45.35656648311456
-negatives: -75.8008827533784
 image: /uploads/img_3378.jpeg
 youtube: https://www.youtube.com/shorts/bVqw1gE_3-s
 cbc: https://www.cbc.ca/listen/live-radio/1-100-ottawa-morning/clip/16241720-eat-strip-the-ph-kitchen

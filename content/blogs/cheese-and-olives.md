@@ -10,8 +10,6 @@ author: Ameya Charnalia
 date: March 20, 2025 3:57 PM
 thumbnail: /uploads/img_7936.jpeg
 closed: false
-positives: 45.35289424121975
-negatives: -75.65099849470742
 image: /uploads/img_7927.jpeg
 youtube: https://www.youtube.com/shorts/1ChwxKNz01Q
 cbc: https://www.cbc.ca/listen/live-radio/1-100-ottawa-morning/clip/16136225-eat-strip-cheese-olives

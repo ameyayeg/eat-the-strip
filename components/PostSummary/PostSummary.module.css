@@ -1,13 +1,61 @@
 /* The address under the title, linked to Google Maps: the same italic text,
-   with a map pin and the site's green link underline. */
+   with a map pin and the site's green link underline, which is always there so
+   it looks tappable on touch screens. On hover and keyboard focus an orange
+   line draws across the green one, the text warms and the pin lifts. The lines
+   are backgrounds, so nothing moves, and on a wrapped address the orange runs
+   along the first line and then the next. */
 .addressLink {
+  padding-bottom: 2px;
+  background: linear-gradient(#ee802f, #ee802f) 0 100% / 0 2px no-repeat,
+    linear-gradient(#78c0a8, #78c0a8) 0 100% / 100% 2px no-repeat;
+  border-radius: 2px;
   color: inherit;
-  border-bottom: 2px solid #78c0a8;
+  transition: background-size 0.25s ease, color 0.2s ease;
 }
 
 .addressPin {
   margin-right: 0.15em;
   vertical-align: -0.125em;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+/* Text: a darker shade of the brand orange, which is too pale to read as text
+   on the page's grey (this is 5.3:1). */
+.addressLink:focus-visible {
+  background-size: 100% 2px, 100% 2px;
+  color: #a84600;
+}
+
+.addressLink:focus-visible .addressPin {
+  color: #ee802f;
+  transform: translateY(-2px);
+}
+
+/* Only with a real pointer, so it doesn't stick after a tap. */
+@media (hover: hover) {
+  .addressLink:hover {
+    background-size: 100% 2px, 100% 2px;
+    color: #a84600;
+  }
+
+  .addressLink:hover .addressPin {
+    color: #ee802f;
+    transform: translateY(-2px);
+  }
+}
+
+/* Colours only: the line changes colour at once and the pin stays put. */
+@media (prefers-reduced-motion: reduce) {
+  .addressLink {
+    transition: color 0.2s ease;
+  }
+
+  .addressPin,
+  .addressLink:hover .addressPin,
+  .addressLink:focus-visible .addressPin {
+    transform: none;
+    transition: color 0.2s ease;
+  }
 }
 
 .plain a,

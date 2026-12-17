@@ -12,8 +12,6 @@ author: Ameya Charnalia
 date: September 9, 2024 12:30 PM
 thumbnail: /uploads/img_6019.jpeg
 closed: false
-positives: 45.35483038579354
-negatives: -75.64920599265069
 image: /uploads/img_6017.jpeg
 ---
 When we got wind of the fact that a restaurant in Ottawa’s south end may have received the blessings of the Thai embassy as authentic Thai cooking, we knew we had to visit.

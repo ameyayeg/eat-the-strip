@@ -9,8 +9,6 @@ author: Ameya Charnalia
 date: June 6, 2025 5:28 PM
 thumbnail: /uploads/img_8829.jpeg
 closed: true
-positives: 45.25802475482014
-negatives: -75.92024280601392
 image: /uploads/img_8822.jpeg
 cbc: https://www.cbc.ca/listen/live-radio/1-100-ottawa-morning/clip/16152252-eat-strip-brews-blues
 cbcAudio: https://mp3.cbc.ca/radio/2025/06/13/dave-gEpjyUuf-20250613.mp3

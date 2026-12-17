@@ -10,8 +10,6 @@ author: Ameya Charnalia
 date: November 1, 2024 1:23 PM
 thumbnail: /uploads/img_6451.jpeg
 closed: false
-positives: 45.39543286692537
-negatives: -75.7135319990155
 image: /uploads/img_6450.jpeg
 ---
 Scouring strip malls can sometimes lead to gastronomic gold.

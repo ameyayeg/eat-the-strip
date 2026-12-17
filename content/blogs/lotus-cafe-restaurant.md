@@ -8,8 +8,6 @@ author: Ameya Charnalia
 date: April 25, 2026 11:09 AM
 thumbnail: /uploads/img_1430.jpeg
 closed: false
-positives: 45.95020079070061
-negatives: -66.6889063245576
 image: /uploads/img_1422.jpeg
 ---
 There are places that don’t quite announce themselves. You pass them a few times, maybe register the sign without really reading it, and then eventually something makes you turn in.

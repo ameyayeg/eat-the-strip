@@ -10,8 +10,6 @@ author: Ameya Charnalia
 date: August 23, 2023 11:44 AM
 thumbnail: /uploads/img_1530.jpeg
 rating: 4
-positives: 45.41178987088686
-negatives: -75.62619433668581
 image: /uploads/img_1523.jpeg
 ---
 I’m not the first to crave an old-fashioned breakfast after a late night out, nor will I be the last. Fortunately, there are plenty of Eat the Strip readers who recommend strip-mall eateries that rise to the occasion. 

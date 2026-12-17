@@ -10,8 +10,6 @@ author: Danielle Jeffery
 date: August 23, 2024 11:15 PM
 thumbnail: /uploads/img_5815.jpeg
 closed: false
-positives: 45.36221795418059
-negatives: -75.73701865675285
 image: /uploads/img_5808.jpeg
 ---
 I have been wanting to feature Baa Desi Dine ever since my partner brought home a takeout anda shami burger and beef kebab wrap. 

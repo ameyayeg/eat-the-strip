@@ -12,8 +12,6 @@ author: Ameya Charnalia
 date: February 12, 2024 9:47 PM
 thumbnail: /uploads/img_3757.jpeg
 rating: 5
-positives: 45.40632561986471
-negatives: -75.62641814720678
 image: /uploads/img_3760.jpeg
 ---
 We glanced at the clock and realized we’d make it to Bienvenidos Latin Market half an hour before closing if we got out of the door right away.

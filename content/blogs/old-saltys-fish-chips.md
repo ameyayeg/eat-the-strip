@@ -8,8 +8,6 @@ author: Ameya Charnalia
 date: March 21, 2026 10:55 PM
 thumbnail: /uploads/img_1186.jpeg
 closed: false
-positives: 45.90577944591101
-negatives: -66.58077400926615
 image: /uploads/img_1179.jpeg
 ---
 Just past the busier stretches of Fredericton, where the city begins to thin into something quieter and more industrial, sits Old Salty's Fish & Chips. It’s the kind of place you could drive by without much notice—low-slung, unassuming, tucked among working businesses—but on a rainy Friday in March, the glow from inside tells a different story.

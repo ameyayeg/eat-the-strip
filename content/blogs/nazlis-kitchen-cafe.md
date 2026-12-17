@@ -12,8 +12,6 @@ author: Ameya Charnalia
 date: March 25, 2024 10:44 PM
 thumbnail: /uploads/img_4113.jpeg
 rating: 5
-positives: 45.29704564492568
-negatives: -75.97654776293474
 image: /uploads/img_4106.jpeg
 ---
 Next time you’re on the highway and see the exit to Carp, take it—your belly won’t regret it.

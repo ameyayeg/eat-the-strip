@@ -12,8 +12,6 @@ author: Ameya Charnalia
 date: September 19, 2024 3:57 PM
 thumbnail: /uploads/img_6138.jpg
 closed: false
-positives: 45.37423611247048
-negatives: -75.66460504815994
 image: /uploads/img_6141.jpg
 ---
 Our group of five arrived around dinnertime at Saffron Kabab Restaurant’s Bank Street location, just as the smell of marinated meats being grilled began to waft from the kitchen.

@@ -8,8 +8,6 @@ author: Ameya Charnalia
 date: October 26, 2025 5:45 PM
 thumbnail: /uploads/img_0162.jpeg
 closed: true
-positives: 45.958984763050324
-negatives: -66.65643305889635
 image: /uploads/img_0158.jpeg
 ---
 It’s a cloudy afternoon when Marc and I pull into the Exhibition Grounds. The air smells of sizzling meat and sesame oil drifting across the lot, and the sky hangs low enough to blur the tops of the barns. We get there just before 2 p.m., in time to snag an order of jeyuk before it sells out. Marc goes for the dakgalbi.

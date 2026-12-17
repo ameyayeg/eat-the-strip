@@ -19,8 +19,6 @@ author: Ameya Charnalia
 date: December 3, 2026 3:19 PM
 thumbnail: /uploads/img_4203.jpeg
 closed: false
-positives: 45.353638244962795
-negatives: -75.70498181600337
 image: /uploads/img_4191.jpeg
 youtube: https://www.youtube.com/shorts/vvqoHDRV8lw
 cbc: https://www.cbc.ca/listen/live-radio/1-100-ottawa-morning/clip/16253987-eat-strip-naru-korean-banchan-and-meat

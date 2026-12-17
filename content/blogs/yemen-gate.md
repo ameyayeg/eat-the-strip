@@ -10,8 +10,6 @@ author: Ameya Charnalia
 date: July 22, 2025 10:14 AM
 thumbnail: /uploads/img_9288.jpeg
 closed: false
-positives: 45.379891664967225
-negatives: -75.66751409447912
 image: /uploads/img_9284.jpeg
 youtube: https://www.youtube.com/shorts/H0kQecNMSPI
 cbc: https://www.cbc.ca/listen/live-radio/1-100-ottawa-morning/clip/16160844-eat-strip-yemen-gate

@@ -8,8 +8,6 @@ author: Ameya Charnalia
 date: June 12, 2026 7:19 PM
 thumbnail: /uploads/img_1823.jpeg
 closed: false
-positives: 45.78155847325581
-negatives: -66.63381097176661
 image: /uploads/469286774_622167716832643_600491975989735022_n.jpg
 ---
 There are some restaurants you discover because everyone is talking about them. Others you find because they occupy a busy corner downtown or sit along a major highway. And then there are places like Uncle Pete's Diner.

@@ -8,8 +8,6 @@ author: Ameya Charnalia
 date: November 23, 2025 7:51 PM
 thumbnail: /uploads/img_0319.jpeg
 closed: true
-positives: 45.89989698547267
-negatives: -66.59046398570251
 image: /uploads/img_0312.jpeg
 ---
 We pull into the quiet commercial pocket on Urquhart Crescent about half an hour before closing, classic form for us. It’s a warm Saturday afternoon, sun catching in the dust above the parking lot, and as soon as we step inside, the room opens up in lime green. Murals stretch across the walls in soft florals and warm yellows, the kind of artwork that immediately softens your shoulders. Isa pauses and says the mural is beautiful, pointing out the flowers and light scattered across it. The whole space feels lived-in, personal, like someone invited you into the warmest part of their home.

@@ -12,8 +12,6 @@ author: Ameya Charnalia
 date: April 18, 2025 8:51 AM
 thumbnail: /uploads/img_8288.jpeg
 closed: false
-positives: 45.368712483148876
-negatives: -75.77448409760026
 image: /uploads/img_8279.jpeg
 youtube: https://www.youtube.com/shorts/w5V9o3fHE3A
 ---

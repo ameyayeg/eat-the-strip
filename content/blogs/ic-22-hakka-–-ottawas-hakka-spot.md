@@ -10,8 +10,6 @@ author: Ameya Charnalia
 date: May 27, 2025 6:47 PM
 thumbnail: /uploads/img_8758.jpeg
 closed: false
-positives: 45.38544938046622
-negatives: -75.73261577055602
 image: /uploads/img_8749.jpeg
 youtube: https://www.youtube.com/shorts/KorZOPzw8tw
 cbc: https://www.cbc.ca/listen/live-radio/1-100-ottawa-morning/clip/16149383-eat-strip-ic-22-hakka

@@ -10,8 +10,6 @@ author: Ameya Charnalia
 date: March 19, 2023 1:11 PM
 thumbnail: /uploads/img_9269.jpeg
 rating: 4
-positives: 45.37036784475336
-negatives: -75.73315426271334
 image: /uploads/img_9258.jpeg
 ---
 For our first Eat the Strip adventure, it was fitting that we chose something close to home.

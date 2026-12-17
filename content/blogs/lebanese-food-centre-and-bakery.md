@@ -18,8 +18,6 @@ author: Ameya Charnalia
 date: December 11, 2026 4:51 PM
 thumbnail: /uploads/img_4322.jpeg
 closed: false
-positives: 45.32059592706064
-negatives: -75.83500244404343
 image: /uploads/lebanesefoodcentreexterior.jpeg
 ---
 There are certain kinds of places that immediately catch our attention at Eat the Strip. They're often tucked into suburban plazas, sometimes alongside businesses you'd never expect to find them beside, and they tend to have one thing in common: a grocery store with a hot food counter. It's a combination that has become something of a specialty for us, and when Sergio and I pulled into a plaza in Bells Corners on a Friday in December, Lebanese Food Centre and Bakery was exactly the kind of place we were hoping to find.

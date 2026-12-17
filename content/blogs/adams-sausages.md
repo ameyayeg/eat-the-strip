@@ -10,8 +10,6 @@ author: Ameya Charnalia
 date: March 21, 2025 1:59 PM
 thumbnail: /uploads/img_7950.jpeg
 closed: false
-positives: 45.41599251477779
-negatives: -75.62843684234059
 image: /uploads/img_7941.jpeg
 youtube: https://www.youtube.com/shorts/h_D0FoOGfL8
 ---

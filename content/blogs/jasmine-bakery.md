@@ -12,8 +12,6 @@ author: Ameya Charnalia
 date: February 24, 2024 1:45 PM
 thumbnail: /uploads/img_3842.jpeg
 rating: 5
-positives: 45.34778878275861
-negatives: -75.78654770072824
 image: /uploads/img_3845.jpeg
 ---
 It was a busy work week and all I could think of was meat pies to kick off the weekend. 

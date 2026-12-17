@@ -10,8 +10,6 @@ author: Ameya Charnalia
 date: August 4, 2024 3:44 PM
 thumbnail: /uploads/img_5672.jpeg
 closed: false
-positives: 45.42528714755712
-negatives: -75.6530638213347
 image: /uploads/img_5678.jpeg
 ---
 Soleil des Iles is a no-nonsense Haitian restaurant tucked away in a gem of a strip mall in Vanier.

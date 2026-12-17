@@ -10,8 +10,6 @@ author: Ameya Charnalia
 date: January 26, 2025 7:00 PM
 thumbnail: /uploads/img_7470.jpeg
 closed: false
-positives: 45.19414572024822
-negatives: -75.84277434717669
 image: /uploads/img_7467.jpeg
 cbc: https://www.cbc.ca/listen/live-radio/1-100-ottawa-morning/clip/16124435-eat-strip-blue-diamond-bar-and-grill
 cbcAudio: https://mp3.cbc.ca/radio/2025/01/29/dave-IXbWAnH4-20250129.mp3

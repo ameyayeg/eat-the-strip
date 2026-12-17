@@ -13,8 +13,6 @@ author: Ameya Charnalia
 date: April 30, 2024 8:00 PM
 thumbnail: /uploads/img_4779.jpeg
 rating: 4
-positives: 45.39089163449975
-negatives: -75.72347151166389
 image: /uploads/img_4774.jpeg
 ---
 Merivale Road has been dubbed an emerging little South Asia in Ottawa.

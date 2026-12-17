@@ -11,8 +11,6 @@ date: September 12, 2023 2:01 PM
 thumbnail: /uploads/img_1826.jpeg
 closed: true
 rating: 5
-positives: 45.381670115201885
-negatives: -75.73351317291204
 image: /uploads/img_1589.jpeg
 ---
 There’s something special brewing at a small strip mall located next to a gas station on Merivale Road and Anna Avenue.

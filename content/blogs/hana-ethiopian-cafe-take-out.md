@@ -8,8 +8,6 @@ author: Ameya Charnalia
 date: August 29, 2025 5:42 PM
 thumbnail: /uploads/img_9703.jpeg
 closed: false
-positives: 45.97825642382979
-negatives: -66.65395668220894
 image: /uploads/img_9702.jpeg
 ---
 You wouldn’t know it was there unless you were looking. A row of low, unassuming buildings off a main thoroughfare on the north side—just off Main Street—where the strip mall feels more like a cluster of neighbours than a commercial hub. But inside, Hana Ethiopian Cafe & Take-Out hums with heat and soul.

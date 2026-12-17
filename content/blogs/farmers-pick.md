@@ -10,8 +10,6 @@ author: Ameya Charnalia
 date: June 26, 2025 11:56 AM
 thumbnail: /uploads/img_8950.jpeg
 closed: false
-positives: 45.36878673811034
-negatives: -75.70312535478645
 image: /uploads/img_8941.jpeg
 youtube: https://www.youtube.com/shorts/lP3JzcUN6YY
 cbc: https://www.cbc.ca/listen/live-radio/1-100-ottawa-morning/clip/16155574-eat-strip-farmers-pick

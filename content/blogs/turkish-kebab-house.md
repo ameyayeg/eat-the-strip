@@ -12,8 +12,6 @@ author: Marianne Jeffery
 date: September 24, 2023 10:11 PM
 thumbnail: /uploads/img_1959.jpeg
 rating: 5
-positives: 45.3126186036702
-negatives: -75.9335219950061
 image: /uploads/img_1954.jpeg
 ---
 Walking into the Turkish Kebab House in Kanata, you are immediately welcomed with the smiles from the owners, their families and around two dozen staff who work together to bring you authentic Turkish meats grilled on charcoal. 

@@ -12,8 +12,6 @@ author: Ameya Charnalia
 date: October 4, 2024 10:24 PM
 thumbnail: /uploads/img_6298.jpeg
 closed: false
-positives: 45.394603489856955
-negatives: -75.60548400501112
 image: /uploads/img_6307.jpeg
 ---
 We were told to take a healthy appetite to Yummy Touch Kitchen, a Middle Eastern restaurant that opened around a year ago in southeast Ottawa.

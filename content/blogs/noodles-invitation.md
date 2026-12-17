@@ -11,8 +11,6 @@ author: Ameya Charnalia
 date: December 12, 2023 7:51 PM
 thumbnail: /uploads/img_2877.jpeg
 rating: 5
-positives: 45.3436934028287
-negatives: -75.71348459262121
 image: /uploads/img_2881.jpeg
 ---
 I’d spent several months thinking of an email we received in September about a Chinese restaurant in a south-end industrial park.

@@ -10,8 +10,6 @@ author: Ameya Charnalia
 date: March 20, 2023 1:59 PM
 thumbnail: /uploads/img_9296.jpeg
 rating: 4
-positives: 45.47812054792318
-negatives: -75.70149848457321
 image: /uploads/img_9283.jpeg
 ---
 Everybody has their favourite shawarma place in Ottawa-Gatineau.

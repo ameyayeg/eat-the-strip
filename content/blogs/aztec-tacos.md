@@ -12,8 +12,6 @@ author: Ameya Charnalia
 date: July 29, 2025 10:31 AM
 thumbnail: /uploads/img_9339.jpeg
 closed: false
-positives: 45.43385228711342
-negatives: -75.66766082609887
 image: /uploads/img_9328.jpeg
 youtube: https://www.youtube.com/shorts/j0yARydBSK4
 cbc: https://www.cbc.ca/listen/live-radio/1-100-ottawa-morning/clip/16163742-eat-strip-aztec-tacos

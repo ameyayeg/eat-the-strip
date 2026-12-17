@@ -10,8 +10,6 @@ author: Ameya Charnalia
 date: June 23, 2024 10:11 PM
 thumbnail: /uploads/img_5235.jpeg
 rating: 4
-positives: 45.396078948603375
-negatives: -75.71339494510715
 image: /uploads/img_5230.jpeg
 ---
 Imagine walking into a small convenience store and seeing a lineup snaking around the aisles, leading up to a deli counter at the back.

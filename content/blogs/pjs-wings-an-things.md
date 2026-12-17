@@ -8,8 +8,6 @@ author: Ameya Charnalia
 date: October 19, 2025 6:44 PM
 thumbnail: /uploads/pjs_buffalowings.jpeg
 closed: false
-positives: 45.982550634727644
-negatives: -66.66283433439979
 image: /uploads/pjs_exterior.jpeg
 ---
 Some places announce themselves with neon signs and sleek branding. PJ’s Wings and Things does it with the smell of smoked meat and fryer oil drifting into the parking lot. It’s the kind of place that doesn’t need to shout to be heard—just a steady stream of regulars, a deck full of chatter, and a reputation built one perfectly crisped wing at a time.

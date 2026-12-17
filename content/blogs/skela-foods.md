@@ -12,8 +12,6 @@ author: Ameya Charnalia
 date: April 30, 2023 11:59 PM
 thumbnail: /uploads/img_0090.jpeg
 rating: 4
-positives: 45.332082811491325
-negatives: -75.72383686931217
 image: /uploads/img_0083.jpeg
 ---
 Move aside donair, there’s a new sheriff in town.

@@ -101,18 +101,6 @@ collections:
         }
       - { label: 'Featured Image', name: 'thumbnail', widget: 'image' }
       - { label: 'Closed', name: 'closed', widget: 'boolean', default: false }
-      - {
-          label: 'Positive coordinates',
-          name: 'positives',
-          widget: 'number',
-          value_type: 'float',
-        }
-      - {
-          label: 'Negative coordinates',
-          name: 'negatives',
-          widget: 'number',
-          value_type: 'float',
-        }
       - { label: 'Body', name: 'body', widget: 'markdown' }
       - { label: 'Secondary image', name: 'image', widget: 'image' }
       - {

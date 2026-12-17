@@ -10,8 +10,6 @@ author: Ameya Charnalia
 date: August 18, 2024 3:34 PM
 thumbnail: /uploads/img_5775.jpeg
 closed: false
-positives: 45.33186347096579
-negatives: -75.706489111662
 image: /uploads/img_5774.jpeg
 ---
 While getting older surely means fewer nights out, the desire to get a nice greasy spoon  breakfast the morning after a night out hasn’t diminished.

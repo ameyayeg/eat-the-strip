@@ -10,8 +10,6 @@ author: Ameya Charnalia
 date: March 28, 2025 2:48 PM
 thumbnail: /uploads/img_7999.jpeg
 closed: true
-positives: 45.377454819172605
-negatives: -75.75342282377888
 image: /uploads/img_7994.jpeg
 ---
 Nestled beside a Tim Hortons on Carling Avenue, Namaste Ottawa offers a taste of the unexpected, bringing the bold flavours of Bihar to the city.

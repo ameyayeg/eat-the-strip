@@ -12,8 +12,6 @@ author: Danielle Jeffery
 date: October 14, 2024 11:29 AM
 thumbnail: /uploads/img_6332.jpeg
 closed: false
-positives: 45.38236996047108
-negatives: -75.74507729723975
 image: /uploads/img_6329.jpeg
 ---
 Grounded Kitchen, Coffee & Bar has always exuded good vibes, right from the moment I first handed in a resume, to the first day on the job, and now as a returning customer.

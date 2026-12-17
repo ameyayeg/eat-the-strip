@@ -10,10 +10,8 @@ author: Ameya Charnalia
 date: August 18, 2023 3:31 PM
 thumbnail: /uploads/img_1508.jpeg
 closed: true
-positives: 45.400934637368
 image: /uploads/img_1500.jpeg
 rating: 4
-negatives: -75.73238914078321
 ---
 UPDATE: Please note that as of February 2025 this restaurant has moved to a new location. The address has been updated, but note that elements of the article may, as such, be out of date.
 

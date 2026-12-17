@@ -14,8 +14,6 @@ author: Ameya Charnalia
 date: October 19, 2026 10:51 AM
 thumbnail: /uploads/img_3538.jpeg
 closed: false
-positives: 45.32347613906119
-negatives: -75.92611706135449
 image: /uploads/jadeyiscover.png
 youtube: https://www.youtube.com/shorts/TkOuYUnP_Lk
 cbc: https://www.cbc.ca/listen/live-radio/1-100-ottawa-morning/clip/16244324-eat-strip-jade-yis-kitchen

@@ -12,8 +12,6 @@ author: Ameya Charnalia
 date: January 4, 2024 2:16 PM
 thumbnail: /uploads/img_3100.jpeg
 rating: 5
-positives: 45.36754548056111
-negatives: -75.66210811634055
 image: /uploads/img_3087.jpeg
 ---
 

@@ -8,8 +8,6 @@ author: Ameya Charnalia
 date: September 13, 2025 6:12 PM
 thumbnail: /uploads/img_9808.jpeg
 closed: false
-positives: 45.95511169669663
-negatives: -66.64952497817957
 image: /uploads/img_9802.jpeg
 ---
 You wouldn’t know it was there unless you wandered into the basement of a brown brick building just off York Street—one of those multi-use spots that looks more like a place you’d pick up a passport than a plate of food. But go down the stairs and you’ll find it: a bright, soulful space filled with Senegalese art, warm conversation, and the unmistakable aroma of something good being made with care. This is Food by Fatou, and if you’re lucky enough to stumble in, you won’t forget it.

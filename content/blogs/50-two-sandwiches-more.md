@@ -10,10 +10,8 @@ author: Sergio Gonzalez
 date: March 22, 2023 4:31 PM
 thumbnail: /uploads/25ca145b-c46d-422e-9330-8d64505ab299.jpeg
 closed: false
-positives: 45.3315751984632
 image: /uploads/40abe6da-80e0-4d80-99ba-d29a279e54f1.jpeg
 rating: 5
-negatives: -75.7105558789824
 ---
 
 Hidden away in a strip mall deep within an ocean of business parks, 50 Two Sandwiches & More stands in a class of its own. There’s always a line, and never a dissatisfied customer.

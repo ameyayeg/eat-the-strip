@@ -10,8 +10,6 @@ author: Ameya Charnalia
 date: March 13, 2025 3:49 PM
 thumbnail: /uploads/img_7876.jpeg
 closed: false
-positives: 45.326035303411004
-negatives: -75.71985668128269
 image: /uploads/img_7862.jpeg
 youtube: https://www.youtube.com/shorts/FLLbY6pu_6c
 cbc: https://www.cbc.ca/listen/live-radio/1-100-ottawa-morning/clip/16134839-eat-strip-desi-takeout
