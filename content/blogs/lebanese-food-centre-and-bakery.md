@@ -19,6 +19,9 @@ date: December 11, 2026 4:51 PM
 thumbnail: /uploads/img_4322.jpeg
 closed: false
 image: /uploads/lebanesefoodcentreexterior.jpeg
+youtube: https://youtube.com/shorts/VT1nzPnFVfM?si=S6b4zuSkc2od9k99
+cbc: https://www.cbc.ca/listen/live-radio/1-100-ottawa-morning/clip/16255419-eat-strip-lebanese-food-centre-bakery
+cbcAudio: https://mp3.cbc.ca/radio/2026/12/16/dave-12om70J9-20261216.mp3
 ---
 There are certain kinds of places that immediately catch our attention at Eat the Strip. They're often tucked into suburban plazas, sometimes alongside businesses you'd never expect to find them beside, and they tend to have one thing in common: a grocery store with a hot food counter. It's a combination that has become something of a specialty for us, and when Sergio and I pulled into a plaza in Bells Corners on a Friday in December, Lebanese Food Centre and Bakery was exactly the kind of place we were hoping to find.
 
