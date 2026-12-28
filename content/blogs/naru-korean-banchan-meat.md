@@ -8,7 +8,7 @@ area: Nepean
 price: Under $15
 dietary:
   - Vegan options
-favourite: false
+favourite: true
 mustOrder:
   - Tonkatsu bento
   - Original kimbap
