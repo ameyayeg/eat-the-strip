@@ -19,6 +19,9 @@ date: December 18, 2026 11:38 AM
 thumbnail: /uploads/img_4423.jpeg
 closed: false
 image: /uploads/img_4403.jpeg
+youtube: https://youtube.com/shorts/Le0bmWLbt8c?si=zdEToPfK_cn-X6RG
+cbc: https://www.cbc.ca/listen/live-radio/1-100-ottawa-morning/clip/16256834-eat-strip-mills-kitchen
+cbcAudio: https://mp3.cbc.ca/radio/2026/12/23/dave-IbzPHXoC-20261223.mp3
 ---
 Some of Ottawa's best food comes from places you wouldn't necessarily think to look. Mills Kitchen, tucked inside a commercial kitchen in an industrial park off Boyd Avenue, is a case in point.
 
